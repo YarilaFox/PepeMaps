@@ -1,4 +1,4 @@
-﻿import { useCallback, useEffect, useId, useMemo, useRef, useState } from "react"
+﻿import { useCallback, useEffect, useMemo, useRef, useState } from "react"
 import L from "leaflet"
 import "leaflet/dist/leaflet.css"
 import { getShareVersion } from "../lib/share-version.js"
@@ -366,55 +366,6 @@ function getMarkerGlyph(type) {
     default:
       return `<svg viewBox="0 0 16 16" aria-hidden="true"><path d="${MAP_PIN_PATH}" fill="currentColor"/></svg>`
   }
-}
-
-function UnavailableFarmsChip({ label }) {
-  const tooltipId = useId()
-  const chipRef = useRef(null)
-  const shakeRef = useRef(null)
-  const [tooltipDismissed, setTooltipDismissed] = useState(false)
-
-  useEffect(() => {
-    const dismissOnEscape = (event) => {
-      if (event.key === "Escape" && chipRef.current?.matches(":hover, :focus-within")) {
-        setTooltipDismissed(true)
-      }
-    }
-
-    document.addEventListener("keydown", dismissOnEscape)
-    return () => document.removeEventListener("keydown", dismissOnEscape)
-  }, [])
-
-  const onActivationAttempt = (event) => {
-    shakeRef.current?.cancel()
-    if (window.matchMedia("(prefers-reduced-motion: no-preference)").matches) {
-      shakeRef.current = event.currentTarget.animate(
-        [0, -7, 7, -5, 5, -2, 2, 0].map((x) => ({ transform: `translateX(${x}px)` })),
-        { duration: 400, easing: "ease-out" }
-      )
-    }
-  }
-
-  return (
-    <span
-      ref={chipRef}
-      className="pepe-farms-chip"
-      data-tooltip-dismissed={tooltipDismissed}
-      onPointerEnter={() => setTooltipDismissed(false)}
-      onFocus={() => setTooltipDismissed(false)}
-    >
-      <button
-        type="button"
-        className="pepe-chip pepe-chip--unavailable"
-        aria-disabled="true"
-        aria-describedby={tooltipId}
-        onClick={onActivationAttempt}
-      >
-        {label}
-      </button>
-      <span id={tooltipId} role="tooltip" className="pepe-farms-tooltip">Временно недоступна</span>
-    </span>
-  )
 }
 
 function ContributorBadge({ badge }) {
@@ -1808,9 +1759,7 @@ export default function PepeMapsSite() {
             <div className="pepe-filter-group">
               <span className="pepe-filter-label">Миры:</span>
               <div className="pepe-chip-row">
-                {catalog.worlds.map((world) => world.id === "farms" ? (
-                  <UnavailableFarmsChip key={world.id} label={world.label} />
-                ) : (
+                {catalog.worlds.map((world) => (
                   <button
                     key={world.id}
                     type="button"
