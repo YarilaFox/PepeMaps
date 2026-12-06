@@ -1,4 +1,4 @@
-import { loadShareContext, renderShareHtml, renderShareImage } from "../lib/share-preview.js"
+import { loadShareContext, renderShareHtml, renderShareImage, SHARE_IMAGE_TYPE } from "../lib/share-preview.js"
 
 export async function handleShareImage(req, res) {
   if (req.method !== "GET") return res.status(405).end()
@@ -8,7 +8,7 @@ export async function handleShareImage(req, res) {
     if (!context) return res.status(404).end()
 
     const image = await renderShareImage(context)
-    res.setHeader("Content-Type", "image/jpeg")
+    res.setHeader("Content-Type", SHARE_IMAGE_TYPE)
     res.setHeader("Cache-Control", "public, s-maxage=604800, stale-while-revalidate=86400")
     return res.status(200).send(image)
   } catch (error) {

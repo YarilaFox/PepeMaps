@@ -42,9 +42,9 @@
       "id": "farms",
       "label": "Фермы",
       "shortLabel": "Ферм",
-      "status": "unavailable",
-      "manifestPath": "/maps/farms/manifest.json",
-      "markersPath": "/maps/farms/markers.json",
+      "status": "active",
+      "manifestPath": "/maps/farms/season11/manifest.json",
+      "markersPath": "/maps/farms/season11/markers.json",
       "dimensions": [
         { "id": "overworld", "label": "Верхний", "enabled": true },
         { "id": "nether", "label": "Ад", "enabled": false, "manifestPath": "/maps/farms/tiles/nether/manifest.json" },

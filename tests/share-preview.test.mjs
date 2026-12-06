@@ -73,24 +73,55 @@ test("HTML exposes Discord JSON and rectangular image before browser redirect", 
     manifest: { generatedAt: "2026-10-05T12:00:00Z" }
   }
   const html = renderShareHtml({ headers: { host: "maps.foxes.my" }, query: {} }, context)
-  const match = html.match(/<script id="discord:component-embed"[^>]*>(.*?)<\/script>/)
+  const match = html.match(/<script id="discord:component-embed" type="application\/json">(.*?)<\/script>/)
   assert.ok(match)
   const embed = JSON.parse(match[1])
   assert.equal(embed.component.type, 17)
   assert.match(embed.component.components[0].content, /^### \[PepeMaps/)
   assert.equal(embed.component.components[1].items[0].media.url.includes("x=128&z=-640"), true)
-  assert.match(embed.component.components[1].items[0].media.url, /v=2026-10-05T12%3A00%3A00Z-2/)
+  assert.match(embed.component.components[1].items[0].media.url, /v=2026-10-05T12%3A00%3A00Z-3/)
   assert.match(embed.component.components[0].content, /PepeLand/)
   assert.match(embed.component.components[2].content, /YarilaFox/)
-  assert.match(html, /og:image:width" content="1200"/)
-  assert.match(html, /og:image:height" content="630"/)
+  assert.match(html, /og:image:type" content="image\/webp"/)
+  assert.match(html, /og:image:width" content="1600"/)
+  assert.match(html, /og:image:height" content="840"/)
   assert.match(html, /window.location.replace\("https:\/\/maps.foxes.my\/build_1\?dimension=overworld&x=80&z=-620"\)/)
 })
 
-test("tile crop fills the full non-square JPEG", async () => {
-  const tile = await sharp({
-    create: { width: 1024, height: 1024, channels: 3, background: "#e00000" }
-  }).png().toBuffer()
+test("Discord heading accepts only a valid custom emoji token", (t) => {
+  const configured = process.env.SHARE_DISCORD_EMOJI
+  t.after(() => {
+    if (configured === undefined) delete process.env.SHARE_DISCORD_EMOJI
+    else process.env.SHARE_DISCORD_EMOJI = configured
+  })
+  const context = {
+    worldId: "build_1", dimensionId: "overworld", x: 80, z: -620,
+    world: { shortLabel: "МП1" }, dimension: { label: "Верхний" }, manifest: {}
+  }
+  const getHeading = () => {
+    const html = renderShareHtml({ headers: { host: "maps.foxes.my" }, query: {} }, context)
+    const payload = html.match(/<script id="discord:component-embed"[^>]*>(.*?)<\/script>/)[1]
+    assert.ok(!payload.includes("<"))
+    return JSON.parse(payload).component.components[0].content
+  }
+  for (const emoji of ["<:pepemaps:123456789012345678>", "<a:pepemaps:123456789012345678>"]) {
+    process.env.SHARE_DISCORD_EMOJI = emoji
+    assert.ok(getHeading().startsWith(`### ${emoji} [PepeMaps`))
+  }
+  process.env.SHARE_DISCORD_EMOJI = "not an emoji"
+  assert.ok(getHeading().startsWith("### [PepeMaps"))
+})
+
+test("share preview doubles source pixels without changing their colors", async () => {
+  const red = [224, 8, 17]
+  const blue = [10, 21, 230]
+  const pixels = Buffer.alloc(1024 * 1024 * 3)
+  for (let z = 0; z < 1024; z++) {
+    for (let x = 0; x < 1024; x++) {
+      pixels.set((x + z) % 2 ? blue : red, (z * 1024 + x) * 3)
+    }
+  }
+  const tile = await sharp(pixels, { raw: { width: 1024, height: 1024, channels: 3 } }).png().toBuffer()
   const previousFetch = globalThis.fetch
   globalThis.fetch = async () => new Response(tile, { headers: { "content-type": "image/png" } })
 
@@ -103,11 +134,16 @@ test("tile crop fills the full non-square JPEG", async () => {
         tiles: [{ x: 0, z: 0, src: "/maps/build_1/tiles/overworld/test.png" }]
       }
     })
-    const { data, info } = await sharp(image).raw().toBuffer({ resolveWithObject: true })
-    assert.equal(info.width, 1200)
-    assert.equal(info.height, 630)
-    const lastPixel = data.subarray((info.width * info.height - 1) * info.channels)
-    assert.ok(lastPixel[0] > 190 && lastPixel[1] < 40 && lastPixel[2] < 40)
+    assert.equal((await sharp(image).metadata()).format, "webp")
+    const { data, info } = await sharp(image).removeAlpha().raw().toBuffer({ resolveWithObject: true })
+    assert.equal(info.width, 1600)
+    assert.equal(info.height, 840)
+    const pixel = (x, z) => [...data.subarray((z * info.width + x) * 3, (z * info.width + x + 1) * 3)]
+    assert.deepEqual(pixel(0, 0), red)
+    assert.deepEqual(pixel(1, 1), red)
+    assert.deepEqual(pixel(2, 1), blue)
+    assert.deepEqual(pixel(1, 2), blue)
+    assert.deepEqual(pixel(1599, 839), red)
   } finally {
     globalThis.fetch = previousFetch
   }
@@ -136,7 +172,7 @@ test("season 11 share image loads tiles from its versioned map directory", async
         tiles: [{ x: 0, z: 0, src: "/maps/build_1/season11/tiles/overworld/0_0_x0_z0.png" }]
       }
     })
-    const pixel = await sharp(image).extract({ left: 600, top: 315, width: 1, height: 1 }).raw().toBuffer()
+    const pixel = await sharp(image).extract({ left: 800, top: 420, width: 1, height: 1 }).raw().toBuffer()
     assert.deepEqual(fetched, [expectedPath])
     assert.ok(pixel[0] > 190 && pixel[1] < 40 && pixel[2] < 40)
   } finally {

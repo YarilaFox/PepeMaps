@@ -11,6 +11,7 @@ const catalog = JSON.parse(await readFile(path.join(publicDir, "maps/catalog.jso
 for (const [worldId, tileCount, minX, minZ, size] of [
   ["build_1", 16, -2048, -2048, 4096],
   ["build_2", 25, -2560, -2560, 5120],
+  ["farms", 25, -2560, -2560, 5120],
   ["trade", 9, -1536, -1536, 3072]
 ]) {
   test(`${worldId} season 11 overworld has complete, full-resolution tiles`, async () => {
@@ -96,11 +97,11 @@ test("Nether and End are unavailable in every world", () => {
   }
 })
 
-test("only MP1, MP2, and trade are available in season 11", () => {
+test("MP1, MP2, farms, and trade are available in season 11", () => {
   assert.equal(catalog.defaultWorldId, "build_1")
   assert.deepEqual(
     catalog.worlds.filter((world) => world.status === "active").map((world) => world.id),
-    ["build_1", "build_2", "trade"]
+    ["build_1", "build_2", "farms", "trade"]
   )
   assert.ok(catalog.worlds.every((world) => world.dimensions.every((dimension) => dimension.id !== "pale")))
 })
