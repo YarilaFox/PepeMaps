@@ -1,5 +1,7 @@
 # Map assets and attribution
 
+The Minecraft inventory icons in `public/icons/minecraft/` are derived from Mojang's Java Edition 26.3 assets, rendered with [Rendermite](https://github.com/nodecraft/rendermite) 1.16.0 and converted to SVG pixel paths. Russian catalog names come from the game's language file. Minecraft artwork is not licensed under the project's Apache-2.0 license.
+
 The `public/maps/` directory contains original PepeMaps map tiles, markers, and overviews. `public/pepe-brand-icon.svg` is a brand asset. The viewer also depicts Minecraft worlds and builds by other people.
 
 These assets are included to reproduce the existing site. Their inclusion here does **not** mean that the Apache-2.0 license in `LICENSE` covers them. Access to an image on a public website is not a license to redistribute or modify it.

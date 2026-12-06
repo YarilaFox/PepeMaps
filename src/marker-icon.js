@@ -5,6 +5,7 @@ const SVG_PATH_DATA = /^[Mm][MmZzLlHhVvCcSsQqTtAaEe0-9.,+\s-]*$/
 export function getMarkerIconSource(value, accent) {
   const icon = typeof value === "string" ? value.trim() : ""
   if (!icon || /<!DOCTYPE/i.test(icon)) return ""
+  if (/^\/icons\/minecraft\/[a-z0-9_]+\.svg$/.test(icon)) return icon
 
   let svg = icon
   if (!SVG_START.test(icon)) {

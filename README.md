@@ -43,6 +43,8 @@ Use `npm run maps:overview -- --world build_1 --world trade` to refresh only tho
 
 ### Custom marker icons
 
+Open `/icons/minecraft/index.html` on the running site to search the Java 26.3 inventory by Russian name or item ID and copy a marker field, for example `"icon": "/icons/minecraft/iron_ingot.svg"`. These files load on demand; the map does not download the catalog. Blocks without inventory renders are not listed.
+
 The `icon` field in a marker's JSON accepts a complete SVG as a string. To copy a ready-to-paste JSON field from an SVG already in the Windows clipboard, run this from the project directory:
 
 ```powershell

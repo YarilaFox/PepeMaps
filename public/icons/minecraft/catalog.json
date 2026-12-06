@@ -1,0 +1,8290 @@
+{
+  "version": "26.3",
+  "items": [
+    {
+      "id": "abandoned_camp_map",
+      "name": "Карта заброшенного лагеря",
+      "kind": "item"
+    },
+    {
+      "id": "acacia_boat",
+      "name": "Акациевая лодка",
+      "kind": "item"
+    },
+    {
+      "id": "acacia_button",
+      "name": "Акациевая кнопка",
+      "kind": "block"
+    },
+    {
+      "id": "acacia_chest_boat",
+      "name": "Акациевая грузовая лодка",
+      "kind": "item"
+    },
+    {
+      "id": "acacia_door",
+      "name": "Акациевая дверь",
+      "kind": "block"
+    },
+    {
+      "id": "acacia_fence",
+      "name": "Акациевый забор",
+      "kind": "block"
+    },
+    {
+      "id": "acacia_fence_gate",
+      "name": "Акациевые ворота",
+      "kind": "block"
+    },
+    {
+      "id": "acacia_hanging_sign",
+      "name": "Акациевая подвесная табличка",
+      "kind": "block"
+    },
+    {
+      "id": "acacia_leaves",
+      "name": "Акациевые листья",
+      "kind": "block"
+    },
+    {
+      "id": "acacia_log",
+      "name": "Акациевое бревно",
+      "kind": "block"
+    },
+    {
+      "id": "acacia_planks",
+      "name": "Акациевые доски",
+      "kind": "block"
+    },
+    {
+      "id": "acacia_pressure_plate",
+      "name": "Акациевая нажимная пластина",
+      "kind": "block"
+    },
+    {
+      "id": "acacia_sapling",
+      "name": "Саженец акации",
+      "kind": "block"
+    },
+    {
+      "id": "acacia_shelf",
+      "name": "Акациевая полка",
+      "kind": "block"
+    },
+    {
+      "id": "acacia_sign",
+      "name": "Акациевая табличка",
+      "kind": "block"
+    },
+    {
+      "id": "acacia_slab",
+      "name": "Акациевая плита",
+      "kind": "block"
+    },
+    {
+      "id": "acacia_stairs",
+      "name": "Акациевые ступеньки",
+      "kind": "block"
+    },
+    {
+      "id": "acacia_trapdoor",
+      "name": "Акациевый люк",
+      "kind": "block"
+    },
+    {
+      "id": "acacia_wood",
+      "name": "Акациевая древесина",
+      "kind": "block"
+    },
+    {
+      "id": "activator_rail",
+      "name": "Активирующие рельсы",
+      "kind": "block"
+    },
+    {
+      "id": "allay_spawn_egg",
+      "name": "Яйцо призыва тихони",
+      "kind": "item"
+    },
+    {
+      "id": "allium",
+      "name": "Лук-батун",
+      "kind": "block"
+    },
+    {
+      "id": "amethyst_block",
+      "name": "Аметистовый блок",
+      "kind": "block"
+    },
+    {
+      "id": "amethyst_cluster",
+      "name": "Аметистовая друза",
+      "kind": "block"
+    },
+    {
+      "id": "amethyst_shard",
+      "name": "Осколок аметиста",
+      "kind": "item"
+    },
+    {
+      "id": "ancient_debris",
+      "name": "Древние обломки",
+      "kind": "block"
+    },
+    {
+      "id": "andesite",
+      "name": "Андезит",
+      "kind": "block"
+    },
+    {
+      "id": "andesite_slab",
+      "name": "Андезитовая плита",
+      "kind": "block"
+    },
+    {
+      "id": "andesite_stairs",
+      "name": "Андезитовые ступеньки",
+      "kind": "block"
+    },
+    {
+      "id": "andesite_wall",
+      "name": "Андезитовая ограда",
+      "kind": "block"
+    },
+    {
+      "id": "angler_pottery_sherd",
+      "name": "Глиняный черепок «Рыбак»",
+      "kind": "item"
+    },
+    {
+      "id": "anvil",
+      "name": "Наковальня",
+      "kind": "block"
+    },
+    {
+      "id": "apple",
+      "name": "Яблоко",
+      "kind": "item"
+    },
+    {
+      "id": "archer_pottery_sherd",
+      "name": "Глиняный черепок «Лучник»",
+      "kind": "item"
+    },
+    {
+      "id": "armadillo_scute",
+      "name": "Щиток броненосца",
+      "kind": "item"
+    },
+    {
+      "id": "armadillo_spawn_egg",
+      "name": "Яйцо призыва броненосца",
+      "kind": "item"
+    },
+    {
+      "id": "armor_stand",
+      "name": "Стойка для брони",
+      "kind": "item"
+    },
+    {
+      "id": "arms_up_pottery_sherd",
+      "name": "Глиняный черепок «Руки вверх»",
+      "kind": "item"
+    },
+    {
+      "id": "arrow",
+      "name": "Стрела",
+      "kind": "item"
+    },
+    {
+      "id": "axolotl_bucket",
+      "name": "Аксолотль в ведре",
+      "kind": "item"
+    },
+    {
+      "id": "axolotl_spawn_egg",
+      "name": "Яйцо призыва аксолотля",
+      "kind": "item"
+    },
+    {
+      "id": "azalea",
+      "name": "Азалия",
+      "kind": "block"
+    },
+    {
+      "id": "azalea_leaves",
+      "name": "Листья азалии",
+      "kind": "block"
+    },
+    {
+      "id": "azure_bluet",
+      "name": "Хаустония серая",
+      "kind": "block"
+    },
+    {
+      "id": "baked_potato",
+      "name": "Печёный картофель",
+      "kind": "item"
+    },
+    {
+      "id": "bamboo",
+      "name": "Бамбук",
+      "kind": "block"
+    },
+    {
+      "id": "bamboo_block",
+      "name": "Блок бамбука",
+      "kind": "block"
+    },
+    {
+      "id": "bamboo_button",
+      "name": "Бамбуковая кнопка",
+      "kind": "block"
+    },
+    {
+      "id": "bamboo_chest_raft",
+      "name": "Грузовой бамбуковый плот",
+      "kind": "item"
+    },
+    {
+      "id": "bamboo_door",
+      "name": "Бамбуковая дверь",
+      "kind": "block"
+    },
+    {
+      "id": "bamboo_fence",
+      "name": "Бамбуковый забор",
+      "kind": "block"
+    },
+    {
+      "id": "bamboo_fence_gate",
+      "name": "Бамбуковые ворота",
+      "kind": "block"
+    },
+    {
+      "id": "bamboo_hanging_sign",
+      "name": "Бамбуковая подвесная табличка",
+      "kind": "block"
+    },
+    {
+      "id": "bamboo_mosaic",
+      "name": "Бамбуковая мозаика",
+      "kind": "block"
+    },
+    {
+      "id": "bamboo_mosaic_slab",
+      "name": "Плита из бамбуковой мозаики",
+      "kind": "block"
+    },
+    {
+      "id": "bamboo_mosaic_stairs",
+      "name": "Ступеньки из бамбуковой мозаики",
+      "kind": "block"
+    },
+    {
+      "id": "bamboo_planks",
+      "name": "Бамбуковые доски",
+      "kind": "block"
+    },
+    {
+      "id": "bamboo_pressure_plate",
+      "name": "Бамбуковая нажимная пластина",
+      "kind": "block"
+    },
+    {
+      "id": "bamboo_raft",
+      "name": "Бамбуковый плот",
+      "kind": "item"
+    },
+    {
+      "id": "bamboo_shelf",
+      "name": "Бамбуковая полка",
+      "kind": "block"
+    },
+    {
+      "id": "bamboo_sign",
+      "name": "Бамбуковая табличка",
+      "kind": "block"
+    },
+    {
+      "id": "bamboo_slab",
+      "name": "Бамбуковая плита",
+      "kind": "block"
+    },
+    {
+      "id": "bamboo_stairs",
+      "name": "Бамбуковые ступеньки",
+      "kind": "block"
+    },
+    {
+      "id": "bamboo_trapdoor",
+      "name": "Бамбуковый люк",
+      "kind": "block"
+    },
+    {
+      "id": "barrel",
+      "name": "Бочка",
+      "kind": "block"
+    },
+    {
+      "id": "barrier",
+      "name": "Барьер",
+      "kind": "block"
+    },
+    {
+      "id": "basalt",
+      "name": "Базальт",
+      "kind": "block"
+    },
+    {
+      "id": "bat_spawn_egg",
+      "name": "Яйцо призыва летучей мыши",
+      "kind": "item"
+    },
+    {
+      "id": "beacon",
+      "name": "Маяк",
+      "kind": "block"
+    },
+    {
+      "id": "bedrock",
+      "name": "Бедрок",
+      "kind": "block"
+    },
+    {
+      "id": "bee_nest",
+      "name": "Пчелиное гнездо",
+      "kind": "block"
+    },
+    {
+      "id": "bee_spawn_egg",
+      "name": "Яйцо призыва пчелы",
+      "kind": "item"
+    },
+    {
+      "id": "beef",
+      "name": "Сырая говядина",
+      "kind": "item"
+    },
+    {
+      "id": "beehive",
+      "name": "Улей",
+      "kind": "block"
+    },
+    {
+      "id": "beetroot",
+      "name": "Свёкла",
+      "kind": "item"
+    },
+    {
+      "id": "beetroot_seeds",
+      "name": "Семена свёклы",
+      "kind": "item"
+    },
+    {
+      "id": "beetroot_soup",
+      "name": "Свекольный суп",
+      "kind": "item"
+    },
+    {
+      "id": "bell",
+      "name": "Колокол",
+      "kind": "block"
+    },
+    {
+      "id": "big_dripleaf",
+      "name": "Большая бросянка",
+      "kind": "block"
+    },
+    {
+      "id": "birch_boat",
+      "name": "Берёзовая лодка",
+      "kind": "item"
+    },
+    {
+      "id": "birch_button",
+      "name": "Берёзовая кнопка",
+      "kind": "block"
+    },
+    {
+      "id": "birch_chest_boat",
+      "name": "Берёзовая грузовая лодка",
+      "kind": "item"
+    },
+    {
+      "id": "birch_door",
+      "name": "Берёзовая дверь",
+      "kind": "block"
+    },
+    {
+      "id": "birch_fence",
+      "name": "Берёзовый забор",
+      "kind": "block"
+    },
+    {
+      "id": "birch_fence_gate",
+      "name": "Берёзовые ворота",
+      "kind": "block"
+    },
+    {
+      "id": "birch_hanging_sign",
+      "name": "Берёзовая подвесная табличка",
+      "kind": "block"
+    },
+    {
+      "id": "birch_leaves",
+      "name": "Берёзовые листья",
+      "kind": "block"
+    },
+    {
+      "id": "birch_log",
+      "name": "Берёзовое бревно",
+      "kind": "block"
+    },
+    {
+      "id": "birch_planks",
+      "name": "Берёзовые доски",
+      "kind": "block"
+    },
+    {
+      "id": "birch_pressure_plate",
+      "name": "Берёзовая нажимная пластина",
+      "kind": "block"
+    },
+    {
+      "id": "birch_sapling",
+      "name": "Саженец берёзы",
+      "kind": "block"
+    },
+    {
+      "id": "birch_shelf",
+      "name": "Берёзовая полка",
+      "kind": "block"
+    },
+    {
+      "id": "birch_sign",
+      "name": "Берёзовая табличка",
+      "kind": "block"
+    },
+    {
+      "id": "birch_slab",
+      "name": "Берёзовая плита",
+      "kind": "block"
+    },
+    {
+      "id": "birch_stairs",
+      "name": "Берёзовые ступеньки",
+      "kind": "block"
+    },
+    {
+      "id": "birch_trapdoor",
+      "name": "Берёзовый люк",
+      "kind": "block"
+    },
+    {
+      "id": "birch_wood",
+      "name": "Берёзовая древесина",
+      "kind": "block"
+    },
+    {
+      "id": "black_banner",
+      "name": "Чёрный флаг",
+      "kind": "block"
+    },
+    {
+      "id": "black_bed",
+      "name": "Чёрная кровать",
+      "kind": "block"
+    },
+    {
+      "id": "black_bundle",
+      "name": "Чёрный мешок",
+      "kind": "item"
+    },
+    {
+      "id": "black_candle",
+      "name": "Чёрная свеча",
+      "kind": "block"
+    },
+    {
+      "id": "black_carpet",
+      "name": "Чёрный ковёр",
+      "kind": "block"
+    },
+    {
+      "id": "black_concrete",
+      "name": "Чёрный бетон",
+      "kind": "block"
+    },
+    {
+      "id": "black_concrete_powder",
+      "name": "Чёрный сухой бетон",
+      "kind": "block"
+    },
+    {
+      "id": "black_concrete_slab",
+      "name": "Чёрная бетонная плита",
+      "kind": "block"
+    },
+    {
+      "id": "black_concrete_stairs",
+      "name": "Чёрные бетонные ступеньки",
+      "kind": "block"
+    },
+    {
+      "id": "black_cushion",
+      "name": "Чёрная подушка",
+      "kind": "item"
+    },
+    {
+      "id": "black_dye",
+      "name": "Чёрный краситель",
+      "kind": "item"
+    },
+    {
+      "id": "black_glazed_terracotta",
+      "name": "Чёрная глазурованная керамика",
+      "kind": "block"
+    },
+    {
+      "id": "black_harness",
+      "name": "Чёрная упряжь",
+      "kind": "item"
+    },
+    {
+      "id": "black_shulker_box",
+      "name": "Чёрный шалкеровый ящик",
+      "kind": "block"
+    },
+    {
+      "id": "black_stained_glass",
+      "name": "Чёрное стекло",
+      "kind": "block"
+    },
+    {
+      "id": "black_stained_glass_pane",
+      "name": "Чёрная стеклянная панель",
+      "kind": "block"
+    },
+    {
+      "id": "black_terracotta",
+      "name": "Чёрная керамика",
+      "kind": "block"
+    },
+    {
+      "id": "black_wool",
+      "name": "Чёрная шерсть",
+      "kind": "block"
+    },
+    {
+      "id": "black_wool_slab",
+      "name": "Чёрная шерстяная плита",
+      "kind": "block"
+    },
+    {
+      "id": "black_wool_stairs",
+      "name": "Чёрные шерстяные ступеньки",
+      "kind": "block"
+    },
+    {
+      "id": "blackstone",
+      "name": "Чернит",
+      "kind": "block"
+    },
+    {
+      "id": "blackstone_slab",
+      "name": "Чернитная плита",
+      "kind": "block"
+    },
+    {
+      "id": "blackstone_stairs",
+      "name": "Чернитные ступеньки",
+      "kind": "block"
+    },
+    {
+      "id": "blackstone_wall",
+      "name": "Чернитная ограда",
+      "kind": "block"
+    },
+    {
+      "id": "blade_pottery_sherd",
+      "name": "Глиняный черепок «Клинок»",
+      "kind": "item"
+    },
+    {
+      "id": "blast_furnace",
+      "name": "Плавильная печь",
+      "kind": "block"
+    },
+    {
+      "id": "blaze_powder",
+      "name": "Огненный порошок",
+      "kind": "item"
+    },
+    {
+      "id": "blaze_rod",
+      "name": "Огненный стержень",
+      "kind": "item"
+    },
+    {
+      "id": "blaze_spawn_egg",
+      "name": "Яйцо призыва всполоха",
+      "kind": "item"
+    },
+    {
+      "id": "blue_banner",
+      "name": "Синий флаг",
+      "kind": "block"
+    },
+    {
+      "id": "blue_bed",
+      "name": "Синяя кровать",
+      "kind": "block"
+    },
+    {
+      "id": "blue_bundle",
+      "name": "Синий мешок",
+      "kind": "item"
+    },
+    {
+      "id": "blue_candle",
+      "name": "Синяя свеча",
+      "kind": "block"
+    },
+    {
+      "id": "blue_carpet",
+      "name": "Синий ковёр",
+      "kind": "block"
+    },
+    {
+      "id": "blue_concrete",
+      "name": "Синий бетон",
+      "kind": "block"
+    },
+    {
+      "id": "blue_concrete_powder",
+      "name": "Синий сухой бетон",
+      "kind": "block"
+    },
+    {
+      "id": "blue_concrete_slab",
+      "name": "Синяя бетонная плита",
+      "kind": "block"
+    },
+    {
+      "id": "blue_concrete_stairs",
+      "name": "Синие бетонные ступеньки",
+      "kind": "block"
+    },
+    {
+      "id": "blue_cushion",
+      "name": "Синяя подушка",
+      "kind": "item"
+    },
+    {
+      "id": "blue_dye",
+      "name": "Синий краситель",
+      "kind": "item"
+    },
+    {
+      "id": "blue_egg",
+      "name": "Голубое яйцо",
+      "kind": "item"
+    },
+    {
+      "id": "blue_glazed_terracotta",
+      "name": "Синяя глазурованная керамика",
+      "kind": "block"
+    },
+    {
+      "id": "blue_harness",
+      "name": "Синяя упряжь",
+      "kind": "item"
+    },
+    {
+      "id": "blue_ice",
+      "name": "Синий лёд",
+      "kind": "block"
+    },
+    {
+      "id": "blue_orchid",
+      "name": "Синяя орхидея",
+      "kind": "block"
+    },
+    {
+      "id": "blue_shulker_box",
+      "name": "Синий шалкеровый ящик",
+      "kind": "block"
+    },
+    {
+      "id": "blue_stained_glass",
+      "name": "Синее стекло",
+      "kind": "block"
+    },
+    {
+      "id": "blue_stained_glass_pane",
+      "name": "Синяя стеклянная панель",
+      "kind": "block"
+    },
+    {
+      "id": "blue_terracotta",
+      "name": "Синяя керамика",
+      "kind": "block"
+    },
+    {
+      "id": "blue_wool",
+      "name": "Синяя шерсть",
+      "kind": "block"
+    },
+    {
+      "id": "blue_wool_slab",
+      "name": "Синяя шерстяная плита",
+      "kind": "block"
+    },
+    {
+      "id": "blue_wool_stairs",
+      "name": "Синие шерстяные ступеньки",
+      "kind": "block"
+    },
+    {
+      "id": "bogged_spawn_egg",
+      "name": "Яйцо призыва болотника",
+      "kind": "item"
+    },
+    {
+      "id": "bolt_armor_trim_smithing_template",
+      "name": "Кузнечный шаблон",
+      "kind": "item"
+    },
+    {
+      "id": "bone",
+      "name": "Кость",
+      "kind": "item"
+    },
+    {
+      "id": "bone_block",
+      "name": "Костный блок",
+      "kind": "block"
+    },
+    {
+      "id": "bone_meal",
+      "name": "Костная мука",
+      "kind": "item"
+    },
+    {
+      "id": "book",
+      "name": "Книга",
+      "kind": "item"
+    },
+    {
+      "id": "bookshelf",
+      "name": "Книжная полка",
+      "kind": "block"
+    },
+    {
+      "id": "bordure_indented_banner_pattern",
+      "name": "Узор флага «Зубчатая кайма»",
+      "kind": "item"
+    },
+    {
+      "id": "bow",
+      "name": "Лук",
+      "kind": "item"
+    },
+    {
+      "id": "bowl",
+      "name": "Миска",
+      "kind": "item"
+    },
+    {
+      "id": "brain_coral",
+      "name": "Коралл-мозговик",
+      "kind": "block"
+    },
+    {
+      "id": "brain_coral_block",
+      "name": "Блок коралла-мозговика",
+      "kind": "block"
+    },
+    {
+      "id": "brain_coral_fan",
+      "name": "Веерный коралл-мозговик",
+      "kind": "block"
+    },
+    {
+      "id": "bread",
+      "name": "Хлеб",
+      "kind": "item"
+    },
+    {
+      "id": "breeze_rod",
+      "name": "Вихревой стержень",
+      "kind": "item"
+    },
+    {
+      "id": "breeze_spawn_egg",
+      "name": "Яйцо призыва вихря",
+      "kind": "item"
+    },
+    {
+      "id": "brewer_pottery_sherd",
+      "name": "Глиняный черепок «Зельевар»",
+      "kind": "item"
+    },
+    {
+      "id": "brewing_stand",
+      "name": "Зельеварка",
+      "kind": "block"
+    },
+    {
+      "id": "brick",
+      "name": "Кирпич",
+      "kind": "item"
+    },
+    {
+      "id": "brick_slab",
+      "name": "Кирпичная плита",
+      "kind": "block"
+    },
+    {
+      "id": "brick_stairs",
+      "name": "Кирпичные ступеньки",
+      "kind": "block"
+    },
+    {
+      "id": "brick_wall",
+      "name": "Кирпичная ограда",
+      "kind": "block"
+    },
+    {
+      "id": "bricks",
+      "name": "Кирпичи",
+      "kind": "block"
+    },
+    {
+      "id": "brown_banner",
+      "name": "Коричневый флаг",
+      "kind": "block"
+    },
+    {
+      "id": "brown_bed",
+      "name": "Коричневая кровать",
+      "kind": "block"
+    },
+    {
+      "id": "brown_bundle",
+      "name": "Коричневый мешок",
+      "kind": "item"
+    },
+    {
+      "id": "brown_candle",
+      "name": "Коричневая свеча",
+      "kind": "block"
+    },
+    {
+      "id": "brown_carpet",
+      "name": "Коричневый ковёр",
+      "kind": "block"
+    },
+    {
+      "id": "brown_concrete",
+      "name": "Коричневый бетон",
+      "kind": "block"
+    },
+    {
+      "id": "brown_concrete_powder",
+      "name": "Коричневый сухой бетон",
+      "kind": "block"
+    },
+    {
+      "id": "brown_concrete_slab",
+      "name": "Коричневая бетонная плита",
+      "kind": "block"
+    },
+    {
+      "id": "brown_concrete_stairs",
+      "name": "Коричневые бетонные ступеньки",
+      "kind": "block"
+    },
+    {
+      "id": "brown_cushion",
+      "name": "Коричневая подушка",
+      "kind": "item"
+    },
+    {
+      "id": "brown_dye",
+      "name": "Коричневый краситель",
+      "kind": "item"
+    },
+    {
+      "id": "brown_egg",
+      "name": "Коричневое яйцо",
+      "kind": "item"
+    },
+    {
+      "id": "brown_glazed_terracotta",
+      "name": "Коричневая глазурованная керамика",
+      "kind": "block"
+    },
+    {
+      "id": "brown_harness",
+      "name": "Коричневая упряжь",
+      "kind": "item"
+    },
+    {
+      "id": "brown_mushroom",
+      "name": "Коричневый гриб",
+      "kind": "block"
+    },
+    {
+      "id": "brown_mushroom_block",
+      "name": "Блок коричневого гриба",
+      "kind": "block"
+    },
+    {
+      "id": "brown_shulker_box",
+      "name": "Коричневый шалкеровый ящик",
+      "kind": "block"
+    },
+    {
+      "id": "brown_stained_glass",
+      "name": "Коричневое стекло",
+      "kind": "block"
+    },
+    {
+      "id": "brown_stained_glass_pane",
+      "name": "Коричневая стеклянная панель",
+      "kind": "block"
+    },
+    {
+      "id": "brown_terracotta",
+      "name": "Коричневая керамика",
+      "kind": "block"
+    },
+    {
+      "id": "brown_wool",
+      "name": "Коричневая шерсть",
+      "kind": "block"
+    },
+    {
+      "id": "brown_wool_slab",
+      "name": "Коричневая шерстяная плита",
+      "kind": "block"
+    },
+    {
+      "id": "brown_wool_stairs",
+      "name": "Коричневые шерстяные ступеньки",
+      "kind": "block"
+    },
+    {
+      "id": "brush",
+      "name": "Кисть",
+      "kind": "item"
+    },
+    {
+      "id": "bubble_coral",
+      "name": "Пузырчатый коралл",
+      "kind": "block"
+    },
+    {
+      "id": "bubble_coral_block",
+      "name": "Блок пузырчатого коралла",
+      "kind": "block"
+    },
+    {
+      "id": "bubble_coral_fan",
+      "name": "Веерный пузырчатый коралл",
+      "kind": "block"
+    },
+    {
+      "id": "bucket",
+      "name": "Ведро",
+      "kind": "item"
+    },
+    {
+      "id": "budding_amethyst",
+      "name": "Цветущий аметист",
+      "kind": "block"
+    },
+    {
+      "id": "bundle",
+      "name": "Мешок",
+      "kind": "item"
+    },
+    {
+      "id": "buried_ancient_city_map",
+      "name": "Карта древнего города",
+      "kind": "item"
+    },
+    {
+      "id": "buried_mineshaft_map",
+      "name": "Карта заброшенной шахты",
+      "kind": "item"
+    },
+    {
+      "id": "buried_treasure_map",
+      "name": "Карта клада",
+      "kind": "item"
+    },
+    {
+      "id": "buried_trial_chambers_map",
+      "name": "Карта дворца испытаний",
+      "kind": "item"
+    },
+    {
+      "id": "burn_pottery_sherd",
+      "name": "Глиняный черепок «Пламя»",
+      "kind": "item"
+    },
+    {
+      "id": "bush",
+      "name": "Куст",
+      "kind": "block"
+    },
+    {
+      "id": "cactus",
+      "name": "Кактус",
+      "kind": "block"
+    },
+    {
+      "id": "cactus_flower",
+      "name": "Цветок кактуса",
+      "kind": "block"
+    },
+    {
+      "id": "cake",
+      "name": "Торт",
+      "kind": "block"
+    },
+    {
+      "id": "calcite",
+      "name": "Кальцит",
+      "kind": "block"
+    },
+    {
+      "id": "calibrated_sculk_sensor",
+      "name": "Откалиброванный скалковый сенсор",
+      "kind": "block"
+    },
+    {
+      "id": "camel_husk_spawn_egg",
+      "name": "Яйцо призыва верблюда-кадавра",
+      "kind": "item"
+    },
+    {
+      "id": "camel_spawn_egg",
+      "name": "Яйцо призыва верблюда",
+      "kind": "item"
+    },
+    {
+      "id": "campfire",
+      "name": "Костёр",
+      "kind": "block"
+    },
+    {
+      "id": "candle",
+      "name": "Свеча",
+      "kind": "block"
+    },
+    {
+      "id": "carrot",
+      "name": "Морковь",
+      "kind": "item"
+    },
+    {
+      "id": "carrot_on_a_stick",
+      "name": "Удочка с морковкой",
+      "kind": "item"
+    },
+    {
+      "id": "cartography_table",
+      "name": "Стол картографа",
+      "kind": "block"
+    },
+    {
+      "id": "carved_pumpkin",
+      "name": "Вырезанная тыква",
+      "kind": "block"
+    },
+    {
+      "id": "cat_spawn_egg",
+      "name": "Яйцо призыва кошки",
+      "kind": "item"
+    },
+    {
+      "id": "cauldron",
+      "name": "Котёл",
+      "kind": "block"
+    },
+    {
+      "id": "cave_spider_spawn_egg",
+      "name": "Яйцо призыва пещерного паука",
+      "kind": "item"
+    },
+    {
+      "id": "chain_command_block",
+      "name": "Последовательный командный блок",
+      "kind": "block"
+    },
+    {
+      "id": "chainmail_boots",
+      "name": "Кольчужные ботинки",
+      "kind": "item"
+    },
+    {
+      "id": "chainmail_chestplate",
+      "name": "Кольчуга",
+      "kind": "item"
+    },
+    {
+      "id": "chainmail_helmet",
+      "name": "Койф",
+      "kind": "item"
+    },
+    {
+      "id": "chainmail_leggings",
+      "name": "Кольчужные поножи",
+      "kind": "item"
+    },
+    {
+      "id": "charcoal",
+      "name": "Древесный уголь",
+      "kind": "item"
+    },
+    {
+      "id": "cherry_boat",
+      "name": "Вишнёвая лодка",
+      "kind": "item"
+    },
+    {
+      "id": "cherry_button",
+      "name": "Вишнёвая кнопка",
+      "kind": "block"
+    },
+    {
+      "id": "cherry_chest_boat",
+      "name": "Вишнёвая грузовая лодка",
+      "kind": "item"
+    },
+    {
+      "id": "cherry_door",
+      "name": "Вишнёвая дверь",
+      "kind": "block"
+    },
+    {
+      "id": "cherry_fence",
+      "name": "Вишнёвый забор",
+      "kind": "block"
+    },
+    {
+      "id": "cherry_fence_gate",
+      "name": "Вишнёвые ворота",
+      "kind": "block"
+    },
+    {
+      "id": "cherry_hanging_sign",
+      "name": "Вишнёвая подвесная табличка",
+      "kind": "block"
+    },
+    {
+      "id": "cherry_leaves",
+      "name": "Вишнёвые листья",
+      "kind": "block"
+    },
+    {
+      "id": "cherry_log",
+      "name": "Вишнёвое бревно",
+      "kind": "block"
+    },
+    {
+      "id": "cherry_planks",
+      "name": "Вишнёвые доски",
+      "kind": "block"
+    },
+    {
+      "id": "cherry_pressure_plate",
+      "name": "Вишнёвая нажимная пластина",
+      "kind": "block"
+    },
+    {
+      "id": "cherry_sapling",
+      "name": "Саженец вишни",
+      "kind": "block"
+    },
+    {
+      "id": "cherry_shelf",
+      "name": "Вишнёвая полка",
+      "kind": "block"
+    },
+    {
+      "id": "cherry_sign",
+      "name": "Вишнёвая табличка",
+      "kind": "block"
+    },
+    {
+      "id": "cherry_slab",
+      "name": "Вишнёвая плита",
+      "kind": "block"
+    },
+    {
+      "id": "cherry_stairs",
+      "name": "Вишнёвые ступеньки",
+      "kind": "block"
+    },
+    {
+      "id": "cherry_trapdoor",
+      "name": "Вишнёвый люк",
+      "kind": "block"
+    },
+    {
+      "id": "cherry_wood",
+      "name": "Вишнёвая древесина",
+      "kind": "block"
+    },
+    {
+      "id": "chest",
+      "name": "Сундук",
+      "kind": "block"
+    },
+    {
+      "id": "chest_minecart",
+      "name": "Грузовая вагонетка",
+      "kind": "item"
+    },
+    {
+      "id": "chicken",
+      "name": "Сырая курица",
+      "kind": "item"
+    },
+    {
+      "id": "chicken_spawn_egg",
+      "name": "Яйцо призыва курицы",
+      "kind": "item"
+    },
+    {
+      "id": "chipped_anvil",
+      "name": "Повреждённая наковальня",
+      "kind": "block"
+    },
+    {
+      "id": "chiseled_bookshelf",
+      "name": "Резная книжная полка",
+      "kind": "block"
+    },
+    {
+      "id": "chiseled_cinnabar",
+      "name": "Резная киноварь",
+      "kind": "block"
+    },
+    {
+      "id": "chiseled_copper",
+      "name": "Точёный медный блок",
+      "kind": "block"
+    },
+    {
+      "id": "chiseled_deepslate",
+      "name": "Резной глубинный сланец",
+      "kind": "block"
+    },
+    {
+      "id": "chiseled_nether_bricks",
+      "name": "Резные незерские кирпичи",
+      "kind": "block"
+    },
+    {
+      "id": "chiseled_polished_blackstone",
+      "name": "Резной полированный чернит",
+      "kind": "block"
+    },
+    {
+      "id": "chiseled_quartz_block",
+      "name": "Резной кварцевый блок",
+      "kind": "block"
+    },
+    {
+      "id": "chiseled_red_sandstone",
+      "name": "Резной красный песчаник",
+      "kind": "block"
+    },
+    {
+      "id": "chiseled_resin_bricks",
+      "name": "Резные смоляные кирпичи",
+      "kind": "block"
+    },
+    {
+      "id": "chiseled_sandstone",
+      "name": "Резной песчаник",
+      "kind": "block"
+    },
+    {
+      "id": "chiseled_stone_bricks",
+      "name": "Резные каменные кирпичи",
+      "kind": "block"
+    },
+    {
+      "id": "chiseled_sulfur",
+      "name": "Резная сера",
+      "kind": "block"
+    },
+    {
+      "id": "chiseled_tuff",
+      "name": "Резной туф",
+      "kind": "block"
+    },
+    {
+      "id": "chiseled_tuff_bricks",
+      "name": "Резные туфовые кирпичи",
+      "kind": "block"
+    },
+    {
+      "id": "chorus_flower",
+      "name": "Цветок хоруса",
+      "kind": "block"
+    },
+    {
+      "id": "chorus_fruit",
+      "name": "Плод хоруса",
+      "kind": "item"
+    },
+    {
+      "id": "chorus_plant",
+      "name": "Хорус",
+      "kind": "block"
+    },
+    {
+      "id": "cinnabar",
+      "name": "Киноварь",
+      "kind": "block"
+    },
+    {
+      "id": "cinnabar_brick_slab",
+      "name": "Плита из киноварного кирпича",
+      "kind": "block"
+    },
+    {
+      "id": "cinnabar_brick_stairs",
+      "name": "Ступеньки из киноварного кирпича",
+      "kind": "block"
+    },
+    {
+      "id": "cinnabar_brick_wall",
+      "name": "Ограда из киноварного кирпича",
+      "kind": "block"
+    },
+    {
+      "id": "cinnabar_bricks",
+      "name": "Киноварные кирпичи",
+      "kind": "block"
+    },
+    {
+      "id": "cinnabar_slab",
+      "name": "Киноварная плита",
+      "kind": "block"
+    },
+    {
+      "id": "cinnabar_stairs",
+      "name": "Киноварные ступеньки",
+      "kind": "block"
+    },
+    {
+      "id": "cinnabar_wall",
+      "name": "Киноварная ограда",
+      "kind": "block"
+    },
+    {
+      "id": "clay",
+      "name": "Глина",
+      "kind": "block"
+    },
+    {
+      "id": "clay_ball",
+      "name": "Комок глины",
+      "kind": "item"
+    },
+    {
+      "id": "clock",
+      "name": "Часы",
+      "kind": "item"
+    },
+    {
+      "id": "closed_eyeblossom",
+      "name": "Закрытая глазалия",
+      "kind": "block"
+    },
+    {
+      "id": "coal",
+      "name": "Уголь",
+      "kind": "item"
+    },
+    {
+      "id": "coal_block",
+      "name": "Угольный блок",
+      "kind": "block"
+    },
+    {
+      "id": "coal_ore",
+      "name": "Угольная руда",
+      "kind": "block"
+    },
+    {
+      "id": "coarse_dirt",
+      "name": "Каменистая земля",
+      "kind": "block"
+    },
+    {
+      "id": "coast_armor_trim_smithing_template",
+      "name": "Кузнечный шаблон",
+      "kind": "item"
+    },
+    {
+      "id": "cobbled_deepslate",
+      "name": "Колотый глубинный сланец",
+      "kind": "block"
+    },
+    {
+      "id": "cobbled_deepslate_slab",
+      "name": "Плита из колотого глубинного сланца",
+      "kind": "block"
+    },
+    {
+      "id": "cobbled_deepslate_stairs",
+      "name": "Ступеньки из колотого глубинного сланца",
+      "kind": "block"
+    },
+    {
+      "id": "cobbled_deepslate_wall",
+      "name": "Ограда из колотого глубинного сланца",
+      "kind": "block"
+    },
+    {
+      "id": "cobblestone",
+      "name": "Булыжник",
+      "kind": "block"
+    },
+    {
+      "id": "cobblestone_slab",
+      "name": "Булыжная плита",
+      "kind": "block"
+    },
+    {
+      "id": "cobblestone_stairs",
+      "name": "Булыжные ступеньки",
+      "kind": "block"
+    },
+    {
+      "id": "cobblestone_wall",
+      "name": "Булыжная ограда",
+      "kind": "block"
+    },
+    {
+      "id": "cobweb",
+      "name": "Паутина",
+      "kind": "block"
+    },
+    {
+      "id": "cocoa_beans",
+      "name": "Какао-бобы",
+      "kind": "item"
+    },
+    {
+      "id": "cod",
+      "name": "Сырая треска",
+      "kind": "item"
+    },
+    {
+      "id": "cod_bucket",
+      "name": "Треска в ведре",
+      "kind": "item"
+    },
+    {
+      "id": "cod_spawn_egg",
+      "name": "Яйцо призыва трески",
+      "kind": "item"
+    },
+    {
+      "id": "command_block",
+      "name": "Командный блок",
+      "kind": "block"
+    },
+    {
+      "id": "command_block_minecart",
+      "name": "Вагонетка с командным блоком",
+      "kind": "item"
+    },
+    {
+      "id": "comparator",
+      "name": "Редстоуновый компаратор",
+      "kind": "block"
+    },
+    {
+      "id": "compass",
+      "name": "Компас",
+      "kind": "item"
+    },
+    {
+      "id": "composter",
+      "name": "Компостница",
+      "kind": "block"
+    },
+    {
+      "id": "conduit",
+      "name": "Морской источник",
+      "kind": "block"
+    },
+    {
+      "id": "cooked_beef",
+      "name": "Стейк",
+      "kind": "item"
+    },
+    {
+      "id": "cooked_chicken",
+      "name": "Жареная курица",
+      "kind": "item"
+    },
+    {
+      "id": "cooked_cod",
+      "name": "Жареная треска",
+      "kind": "item"
+    },
+    {
+      "id": "cooked_mutton",
+      "name": "Жареная баранина",
+      "kind": "item"
+    },
+    {
+      "id": "cooked_porkchop",
+      "name": "Жареная свинина",
+      "kind": "item"
+    },
+    {
+      "id": "cooked_rabbit",
+      "name": "Жареная крольчатина",
+      "kind": "item"
+    },
+    {
+      "id": "cooked_salmon",
+      "name": "Жареный лосось",
+      "kind": "item"
+    },
+    {
+      "id": "cookie",
+      "name": "Печенье",
+      "kind": "item"
+    },
+    {
+      "id": "copper_axe",
+      "name": "Медный топор",
+      "kind": "item"
+    },
+    {
+      "id": "copper_bars",
+      "name": "Медные прутья",
+      "kind": "block"
+    },
+    {
+      "id": "copper_block",
+      "name": "Медный блок",
+      "kind": "block"
+    },
+    {
+      "id": "copper_boots",
+      "name": "Медные ботинки",
+      "kind": "item"
+    },
+    {
+      "id": "copper_bulb",
+      "name": "Медная лампа",
+      "kind": "block"
+    },
+    {
+      "id": "copper_chain",
+      "name": "Медная цепь",
+      "kind": "block"
+    },
+    {
+      "id": "copper_chest",
+      "name": "Медный сундук",
+      "kind": "block"
+    },
+    {
+      "id": "copper_chestplate",
+      "name": "Медный нагрудник",
+      "kind": "item"
+    },
+    {
+      "id": "copper_door",
+      "name": "Медная дверь",
+      "kind": "block"
+    },
+    {
+      "id": "copper_golem_spawn_egg",
+      "name": "Яйцо призыва медного голема",
+      "kind": "item"
+    },
+    {
+      "id": "copper_golem_statue",
+      "name": "Статуя медного голема",
+      "kind": "block"
+    },
+    {
+      "id": "copper_grate",
+      "name": "Медная решётка",
+      "kind": "block"
+    },
+    {
+      "id": "copper_helmet",
+      "name": "Медный шлем",
+      "kind": "item"
+    },
+    {
+      "id": "copper_hoe",
+      "name": "Медная мотыга",
+      "kind": "item"
+    },
+    {
+      "id": "copper_horse_armor",
+      "name": "Медная конская броня",
+      "kind": "item"
+    },
+    {
+      "id": "copper_ingot",
+      "name": "Медный слиток",
+      "kind": "item"
+    },
+    {
+      "id": "copper_lantern",
+      "name": "Медный фонарь",
+      "kind": "block"
+    },
+    {
+      "id": "copper_leggings",
+      "name": "Медные поножи",
+      "kind": "item"
+    },
+    {
+      "id": "copper_nautilus_armor",
+      "name": "Медная броня наутилуса",
+      "kind": "item"
+    },
+    {
+      "id": "copper_nugget",
+      "name": "Кусочек меди",
+      "kind": "item"
+    },
+    {
+      "id": "copper_ore",
+      "name": "Медная руда",
+      "kind": "block"
+    },
+    {
+      "id": "copper_pickaxe",
+      "name": "Медная кирка",
+      "kind": "item"
+    },
+    {
+      "id": "copper_shovel",
+      "name": "Медная лопата",
+      "kind": "item"
+    },
+    {
+      "id": "copper_spear",
+      "name": "Медное копьё",
+      "kind": "item"
+    },
+    {
+      "id": "copper_sword",
+      "name": "Медный меч",
+      "kind": "item"
+    },
+    {
+      "id": "copper_torch",
+      "name": "Медный факел",
+      "kind": "block"
+    },
+    {
+      "id": "copper_trapdoor",
+      "name": "Медный люк",
+      "kind": "block"
+    },
+    {
+      "id": "cornflower",
+      "name": "Синий василёк",
+      "kind": "block"
+    },
+    {
+      "id": "cow_spawn_egg",
+      "name": "Яйцо призыва коровы",
+      "kind": "item"
+    },
+    {
+      "id": "cracked_deepslate_bricks",
+      "name": "Потрескавшиеся глубинносланцевые кирпичи",
+      "kind": "block"
+    },
+    {
+      "id": "cracked_deepslate_tiles",
+      "name": "Потрескавшийся глубинносланцевый плитняк",
+      "kind": "block"
+    },
+    {
+      "id": "cracked_nether_bricks",
+      "name": "Потрескавшиеся незерские кирпичи",
+      "kind": "block"
+    },
+    {
+      "id": "cracked_polished_blackstone_bricks",
+      "name": "Потрескавшиеся полированно-чернитные кирпичи",
+      "kind": "block"
+    },
+    {
+      "id": "cracked_stone_bricks",
+      "name": "Потрескавшиеся каменные кирпичи",
+      "kind": "block"
+    },
+    {
+      "id": "crafter",
+      "name": "Сборщик",
+      "kind": "block"
+    },
+    {
+      "id": "crafting_table",
+      "name": "Верстак",
+      "kind": "block"
+    },
+    {
+      "id": "creaking_heart",
+      "name": "Скрипцевина",
+      "kind": "block"
+    },
+    {
+      "id": "creaking_spawn_egg",
+      "name": "Яйцо призыва скрипуна",
+      "kind": "item"
+    },
+    {
+      "id": "creeper_banner_pattern",
+      "name": "Узор флага",
+      "kind": "item"
+    },
+    {
+      "id": "creeper_head",
+      "name": "Голова крипера",
+      "kind": "block"
+    },
+    {
+      "id": "creeper_spawn_egg",
+      "name": "Яйцо призыва крипера",
+      "kind": "item"
+    },
+    {
+      "id": "crimson_button",
+      "name": "Багровая кнопка",
+      "kind": "block"
+    },
+    {
+      "id": "crimson_door",
+      "name": "Багровая дверь",
+      "kind": "block"
+    },
+    {
+      "id": "crimson_fence",
+      "name": "Багровый забор",
+      "kind": "block"
+    },
+    {
+      "id": "crimson_fence_gate",
+      "name": "Багровые ворота",
+      "kind": "block"
+    },
+    {
+      "id": "crimson_fungus",
+      "name": "Багровый гриб",
+      "kind": "block"
+    },
+    {
+      "id": "crimson_hanging_sign",
+      "name": "Багровая подвесная табличка",
+      "kind": "block"
+    },
+    {
+      "id": "crimson_hyphae",
+      "name": "Багровые гифы",
+      "kind": "block"
+    },
+    {
+      "id": "crimson_nylium",
+      "name": "Багровый нилий",
+      "kind": "block"
+    },
+    {
+      "id": "crimson_planks",
+      "name": "Багровые доски",
+      "kind": "block"
+    },
+    {
+      "id": "crimson_pressure_plate",
+      "name": "Багровая нажимная пластина",
+      "kind": "block"
+    },
+    {
+      "id": "crimson_roots",
+      "name": "Багровые корни",
+      "kind": "block"
+    },
+    {
+      "id": "crimson_shelf",
+      "name": "Багровая полка",
+      "kind": "block"
+    },
+    {
+      "id": "crimson_sign",
+      "name": "Багровая табличка",
+      "kind": "block"
+    },
+    {
+      "id": "crimson_slab",
+      "name": "Багровая плита",
+      "kind": "block"
+    },
+    {
+      "id": "crimson_stairs",
+      "name": "Багровые ступеньки",
+      "kind": "block"
+    },
+    {
+      "id": "crimson_stem",
+      "name": "Багровая ножка",
+      "kind": "block"
+    },
+    {
+      "id": "crimson_trapdoor",
+      "name": "Багровый люк",
+      "kind": "block"
+    },
+    {
+      "id": "crossbow",
+      "name": "Арбалет",
+      "kind": "item"
+    },
+    {
+      "id": "crying_obsidian",
+      "name": "Плачущий обсидиан",
+      "kind": "block"
+    },
+    {
+      "id": "cut_copper",
+      "name": "Резной медный блок",
+      "kind": "block"
+    },
+    {
+      "id": "cut_copper_slab",
+      "name": "Резная медная плита",
+      "kind": "block"
+    },
+    {
+      "id": "cut_copper_stairs",
+      "name": "Резные медные ступеньки",
+      "kind": "block"
+    },
+    {
+      "id": "cut_red_sandstone",
+      "name": "Пиленый красный песчаник",
+      "kind": "block"
+    },
+    {
+      "id": "cut_red_sandstone_slab",
+      "name": "Плита из пиленого красного песчаника",
+      "kind": "block"
+    },
+    {
+      "id": "cut_sandstone",
+      "name": "Пиленый песчаник",
+      "kind": "block"
+    },
+    {
+      "id": "cut_sandstone_slab",
+      "name": "Плита из пиленого песчаника",
+      "kind": "block"
+    },
+    {
+      "id": "cyan_banner",
+      "name": "Бирюзовый флаг",
+      "kind": "block"
+    },
+    {
+      "id": "cyan_bed",
+      "name": "Бирюзовая кровать",
+      "kind": "block"
+    },
+    {
+      "id": "cyan_bundle",
+      "name": "Бирюзовый мешок",
+      "kind": "item"
+    },
+    {
+      "id": "cyan_candle",
+      "name": "Бирюзовая свеча",
+      "kind": "block"
+    },
+    {
+      "id": "cyan_carpet",
+      "name": "Бирюзовый ковёр",
+      "kind": "block"
+    },
+    {
+      "id": "cyan_concrete",
+      "name": "Бирюзовый бетон",
+      "kind": "block"
+    },
+    {
+      "id": "cyan_concrete_powder",
+      "name": "Бирюзовый сухой бетон",
+      "kind": "block"
+    },
+    {
+      "id": "cyan_concrete_slab",
+      "name": "Бирюзовая бетонная плита",
+      "kind": "block"
+    },
+    {
+      "id": "cyan_concrete_stairs",
+      "name": "Бирюзовые бетонные ступеньки",
+      "kind": "block"
+    },
+    {
+      "id": "cyan_cushion",
+      "name": "Бирюзовая подушка",
+      "kind": "item"
+    },
+    {
+      "id": "cyan_dye",
+      "name": "Бирюзовый краситель",
+      "kind": "item"
+    },
+    {
+      "id": "cyan_glazed_terracotta",
+      "name": "Бирюзовая глазурованная керамика",
+      "kind": "block"
+    },
+    {
+      "id": "cyan_harness",
+      "name": "Бирюзовая упряжь",
+      "kind": "item"
+    },
+    {
+      "id": "cyan_shulker_box",
+      "name": "Бирюзовый шалкеровый ящик",
+      "kind": "block"
+    },
+    {
+      "id": "cyan_stained_glass",
+      "name": "Бирюзовое стекло",
+      "kind": "block"
+    },
+    {
+      "id": "cyan_stained_glass_pane",
+      "name": "Бирюзовая стеклянная панель",
+      "kind": "block"
+    },
+    {
+      "id": "cyan_terracotta",
+      "name": "Бирюзовая керамика",
+      "kind": "block"
+    },
+    {
+      "id": "cyan_wool",
+      "name": "Бирюзовая шерсть",
+      "kind": "block"
+    },
+    {
+      "id": "cyan_wool_slab",
+      "name": "Бирюзовая шерстяная плита",
+      "kind": "block"
+    },
+    {
+      "id": "cyan_wool_stairs",
+      "name": "Бирюзовые шерстяные ступеньки",
+      "kind": "block"
+    },
+    {
+      "id": "damaged_anvil",
+      "name": "Разбитая наковальня",
+      "kind": "block"
+    },
+    {
+      "id": "dandelion",
+      "name": "Одуванчик",
+      "kind": "block"
+    },
+    {
+      "id": "danger_pottery_sherd",
+      "name": "Глиняный черепок «Угроза»",
+      "kind": "item"
+    },
+    {
+      "id": "dark_oak_boat",
+      "name": "Лодка из тёмного дуба",
+      "kind": "item"
+    },
+    {
+      "id": "dark_oak_button",
+      "name": "Кнопка из тёмного дуба",
+      "kind": "block"
+    },
+    {
+      "id": "dark_oak_chest_boat",
+      "name": "Грузовая лодка из тёмного дуба",
+      "kind": "item"
+    },
+    {
+      "id": "dark_oak_door",
+      "name": "Дверь из тёмного дуба",
+      "kind": "block"
+    },
+    {
+      "id": "dark_oak_fence",
+      "name": "Забор из тёмного дуба",
+      "kind": "block"
+    },
+    {
+      "id": "dark_oak_fence_gate",
+      "name": "Ворота из тёмного дуба",
+      "kind": "block"
+    },
+    {
+      "id": "dark_oak_hanging_sign",
+      "name": "Подвесная табличка из тёмного дуба",
+      "kind": "block"
+    },
+    {
+      "id": "dark_oak_leaves",
+      "name": "Листья тёмного дуба",
+      "kind": "block"
+    },
+    {
+      "id": "dark_oak_log",
+      "name": "Бревно тёмного дуба",
+      "kind": "block"
+    },
+    {
+      "id": "dark_oak_planks",
+      "name": "Доски из тёмного дуба",
+      "kind": "block"
+    },
+    {
+      "id": "dark_oak_pressure_plate",
+      "name": "Нажимная пластина из тёмного дуба",
+      "kind": "block"
+    },
+    {
+      "id": "dark_oak_sapling",
+      "name": "Саженец тёмного дуба",
+      "kind": "block"
+    },
+    {
+      "id": "dark_oak_shelf",
+      "name": "Полка из тёмного дуба",
+      "kind": "block"
+    },
+    {
+      "id": "dark_oak_sign",
+      "name": "Табличка из тёмного дуба",
+      "kind": "block"
+    },
+    {
+      "id": "dark_oak_slab",
+      "name": "Плита из тёмного дуба",
+      "kind": "block"
+    },
+    {
+      "id": "dark_oak_stairs",
+      "name": "Ступеньки из тёмного дуба",
+      "kind": "block"
+    },
+    {
+      "id": "dark_oak_trapdoor",
+      "name": "Люк из тёмного дуба",
+      "kind": "block"
+    },
+    {
+      "id": "dark_oak_wood",
+      "name": "Древесина тёмного дуба",
+      "kind": "block"
+    },
+    {
+      "id": "dark_prismarine",
+      "name": "Тёмный призмарин",
+      "kind": "block"
+    },
+    {
+      "id": "dark_prismarine_slab",
+      "name": "Плита из тёмного призмарина",
+      "kind": "block"
+    },
+    {
+      "id": "dark_prismarine_stairs",
+      "name": "Ступеньки из тёмного призмарина",
+      "kind": "block"
+    },
+    {
+      "id": "daylight_detector",
+      "name": "Датчик дневного света",
+      "kind": "block"
+    },
+    {
+      "id": "dead_brain_coral",
+      "name": "Мёртвый коралл-мозговик",
+      "kind": "block"
+    },
+    {
+      "id": "dead_brain_coral_block",
+      "name": "Блок мёртвого коралла-мозговика",
+      "kind": "block"
+    },
+    {
+      "id": "dead_brain_coral_fan",
+      "name": "Мёртвый веерный коралл-мозговик",
+      "kind": "block"
+    },
+    {
+      "id": "dead_bubble_coral",
+      "name": "Мёртвый пузырчатый коралл",
+      "kind": "block"
+    },
+    {
+      "id": "dead_bubble_coral_block",
+      "name": "Блок мёртвого пузырчатого коралла",
+      "kind": "block"
+    },
+    {
+      "id": "dead_bubble_coral_fan",
+      "name": "Мёртвый веерный пузырчатый коралл",
+      "kind": "block"
+    },
+    {
+      "id": "dead_bush",
+      "name": "Мёртвый куст",
+      "kind": "block"
+    },
+    {
+      "id": "dead_fire_coral",
+      "name": "Мёртвый огненный коралл",
+      "kind": "block"
+    },
+    {
+      "id": "dead_fire_coral_block",
+      "name": "Блок мёртвого огненного коралла",
+      "kind": "block"
+    },
+    {
+      "id": "dead_fire_coral_fan",
+      "name": "Мёртвый веерный огненный коралл",
+      "kind": "block"
+    },
+    {
+      "id": "dead_horn_coral",
+      "name": "Мёртвый роговый коралл",
+      "kind": "block"
+    },
+    {
+      "id": "dead_horn_coral_block",
+      "name": "Блок мёртвого рогового коралла",
+      "kind": "block"
+    },
+    {
+      "id": "dead_horn_coral_fan",
+      "name": "Мёртвый веерный роговый коралл",
+      "kind": "block"
+    },
+    {
+      "id": "dead_tube_coral",
+      "name": "Мёртвый трубчатый коралл",
+      "kind": "block"
+    },
+    {
+      "id": "dead_tube_coral_block",
+      "name": "Блок мёртвого трубчатого коралла",
+      "kind": "block"
+    },
+    {
+      "id": "dead_tube_coral_fan",
+      "name": "Мёртвый веерный трубчатый коралл",
+      "kind": "block"
+    },
+    {
+      "id": "debug_stick",
+      "name": "Палочка отладки",
+      "kind": "item"
+    },
+    {
+      "id": "decorated_pot",
+      "name": "Узорчатая ваза",
+      "kind": "block"
+    },
+    {
+      "id": "deepslate",
+      "name": "Глубинный сланец",
+      "kind": "block"
+    },
+    {
+      "id": "deepslate_brick_slab",
+      "name": "Плита из глубинносланцевого кирпича",
+      "kind": "block"
+    },
+    {
+      "id": "deepslate_brick_stairs",
+      "name": "Ступеньки из глубинносланцевого кирпича",
+      "kind": "block"
+    },
+    {
+      "id": "deepslate_brick_wall",
+      "name": "Ограда из глубинносланцевого кирпича",
+      "kind": "block"
+    },
+    {
+      "id": "deepslate_bricks",
+      "name": "Глубинносланцевые кирпичи",
+      "kind": "block"
+    },
+    {
+      "id": "deepslate_coal_ore",
+      "name": "Глубинносланцевая угольная руда",
+      "kind": "block"
+    },
+    {
+      "id": "deepslate_copper_ore",
+      "name": "Глубинносланцевая медная руда",
+      "kind": "block"
+    },
+    {
+      "id": "deepslate_diamond_ore",
+      "name": "Глубинносланцевая алмазная руда",
+      "kind": "block"
+    },
+    {
+      "id": "deepslate_emerald_ore",
+      "name": "Глубинносланцевая изумрудная руда",
+      "kind": "block"
+    },
+    {
+      "id": "deepslate_gold_ore",
+      "name": "Глубинносланцевая золотая руда",
+      "kind": "block"
+    },
+    {
+      "id": "deepslate_iron_ore",
+      "name": "Глубинносланцевая железная руда",
+      "kind": "block"
+    },
+    {
+      "id": "deepslate_lapis_ore",
+      "name": "Глубинносланцевая лазуритовая руда",
+      "kind": "block"
+    },
+    {
+      "id": "deepslate_redstone_ore",
+      "name": "Глубинносланцевая редстоуновая руда",
+      "kind": "block"
+    },
+    {
+      "id": "deepslate_tile_slab",
+      "name": "Плита из глубинносланцевого плитняка",
+      "kind": "block"
+    },
+    {
+      "id": "deepslate_tile_stairs",
+      "name": "Ступеньки из глубинносланцевого плитняка",
+      "kind": "block"
+    },
+    {
+      "id": "deepslate_tile_wall",
+      "name": "Ограда из глубинносланцевого плитняка",
+      "kind": "block"
+    },
+    {
+      "id": "deepslate_tiles",
+      "name": "Глубинносланцевый плитняк",
+      "kind": "block"
+    },
+    {
+      "id": "desert_pyramid_map",
+      "name": "Карта пустынной пирамиды",
+      "kind": "item"
+    },
+    {
+      "id": "desert_village_map",
+      "name": "Карта пустынной деревни",
+      "kind": "item"
+    },
+    {
+      "id": "detector_rail",
+      "name": "Рельсы с датчиком",
+      "kind": "block"
+    },
+    {
+      "id": "diamond",
+      "name": "Алмаз",
+      "kind": "item"
+    },
+    {
+      "id": "diamond_axe",
+      "name": "Алмазный топор",
+      "kind": "item"
+    },
+    {
+      "id": "diamond_block",
+      "name": "Алмазный блок",
+      "kind": "block"
+    },
+    {
+      "id": "diamond_boots",
+      "name": "Алмазные ботинки",
+      "kind": "item"
+    },
+    {
+      "id": "diamond_chestplate",
+      "name": "Алмазный нагрудник",
+      "kind": "item"
+    },
+    {
+      "id": "diamond_helmet",
+      "name": "Алмазный шлем",
+      "kind": "item"
+    },
+    {
+      "id": "diamond_hoe",
+      "name": "Алмазная мотыга",
+      "kind": "item"
+    },
+    {
+      "id": "diamond_horse_armor",
+      "name": "Алмазная конская броня",
+      "kind": "item"
+    },
+    {
+      "id": "diamond_leggings",
+      "name": "Алмазные поножи",
+      "kind": "item"
+    },
+    {
+      "id": "diamond_nautilus_armor",
+      "name": "Алмазная броня наутилуса",
+      "kind": "item"
+    },
+    {
+      "id": "diamond_ore",
+      "name": "Алмазная руда",
+      "kind": "block"
+    },
+    {
+      "id": "diamond_pickaxe",
+      "name": "Алмазная кирка",
+      "kind": "item"
+    },
+    {
+      "id": "diamond_shovel",
+      "name": "Алмазная лопата",
+      "kind": "item"
+    },
+    {
+      "id": "diamond_spear",
+      "name": "Алмазное копьё",
+      "kind": "item"
+    },
+    {
+      "id": "diamond_sword",
+      "name": "Алмазный меч",
+      "kind": "item"
+    },
+    {
+      "id": "diorite",
+      "name": "Диорит",
+      "kind": "block"
+    },
+    {
+      "id": "diorite_slab",
+      "name": "Диоритовая плита",
+      "kind": "block"
+    },
+    {
+      "id": "diorite_stairs",
+      "name": "Диоритовые ступеньки",
+      "kind": "block"
+    },
+    {
+      "id": "diorite_wall",
+      "name": "Диоритовая ограда",
+      "kind": "block"
+    },
+    {
+      "id": "dirt",
+      "name": "Земля",
+      "kind": "block"
+    },
+    {
+      "id": "dirt_path",
+      "name": "Тропинка",
+      "kind": "block"
+    },
+    {
+      "id": "disc_fragment_5",
+      "name": "Осколок пластинки",
+      "kind": "item"
+    },
+    {
+      "id": "dispenser",
+      "name": "Раздатчик",
+      "kind": "block"
+    },
+    {
+      "id": "dolphin_spawn_egg",
+      "name": "Яйцо призыва дельфина",
+      "kind": "item"
+    },
+    {
+      "id": "donkey_spawn_egg",
+      "name": "Яйцо призыва осла",
+      "kind": "item"
+    },
+    {
+      "id": "dragon_breath",
+      "name": "Дыхание дракона",
+      "kind": "item"
+    },
+    {
+      "id": "dragon_egg",
+      "name": "Яйцо дракона",
+      "kind": "block"
+    },
+    {
+      "id": "dragon_head",
+      "name": "Голова дракона",
+      "kind": "block"
+    },
+    {
+      "id": "dried_ghast",
+      "name": "Высохший гаст",
+      "kind": "block"
+    },
+    {
+      "id": "dried_kelp",
+      "name": "Сушёная ламинария",
+      "kind": "item"
+    },
+    {
+      "id": "dried_kelp_block",
+      "name": "Блок сушёной ламинарии",
+      "kind": "block"
+    },
+    {
+      "id": "dripstone_block",
+      "name": "Натёчный камень",
+      "kind": "block"
+    },
+    {
+      "id": "dropper",
+      "name": "Выбрасыватель",
+      "kind": "block"
+    },
+    {
+      "id": "drowned_spawn_egg",
+      "name": "Яйцо призыва утопленника",
+      "kind": "item"
+    },
+    {
+      "id": "dune_armor_trim_smithing_template",
+      "name": "Кузнечный шаблон",
+      "kind": "item"
+    },
+    {
+      "id": "echo_shard",
+      "name": "Осколок эха",
+      "kind": "item"
+    },
+    {
+      "id": "egg",
+      "name": "Яйцо",
+      "kind": "item"
+    },
+    {
+      "id": "elder_guardian_spawn_egg",
+      "name": "Яйцо призыва древнего стража",
+      "kind": "item"
+    },
+    {
+      "id": "elytra",
+      "name": "Элитры",
+      "kind": "item"
+    },
+    {
+      "id": "emerald",
+      "name": "Изумруд",
+      "kind": "item"
+    },
+    {
+      "id": "emerald_block",
+      "name": "Изумрудный блок",
+      "kind": "block"
+    },
+    {
+      "id": "emerald_ore",
+      "name": "Изумрудная руда",
+      "kind": "block"
+    },
+    {
+      "id": "enchanted_book",
+      "name": "Чародейская книга",
+      "kind": "item"
+    },
+    {
+      "id": "enchanted_golden_apple",
+      "name": "Зачарованное золотое яблоко",
+      "kind": "item"
+    },
+    {
+      "id": "enchanting_table",
+      "name": "Чародейский стол",
+      "kind": "block"
+    },
+    {
+      "id": "end_crystal",
+      "name": "Кристалл Энда",
+      "kind": "item"
+    },
+    {
+      "id": "end_portal_frame",
+      "name": "Рамка портала Энда",
+      "kind": "block"
+    },
+    {
+      "id": "end_rod",
+      "name": "Стержень Энда",
+      "kind": "block"
+    },
+    {
+      "id": "end_stone",
+      "name": "Эндерняк",
+      "kind": "block"
+    },
+    {
+      "id": "end_stone_brick_slab",
+      "name": "Плита из эндернякового кирпича",
+      "kind": "block"
+    },
+    {
+      "id": "end_stone_brick_stairs",
+      "name": "Ступеньки из эндернякового кирпича",
+      "kind": "block"
+    },
+    {
+      "id": "end_stone_brick_wall",
+      "name": "Ограда из эндернякового кирпича",
+      "kind": "block"
+    },
+    {
+      "id": "end_stone_bricks",
+      "name": "Эндерняковые кирпичи",
+      "kind": "block"
+    },
+    {
+      "id": "ender_chest",
+      "name": "Эндер-сундук",
+      "kind": "block"
+    },
+    {
+      "id": "ender_dragon_spawn_egg",
+      "name": "Яйцо призыва Эндер-дракона",
+      "kind": "item"
+    },
+    {
+      "id": "ender_eye",
+      "name": "Око Эндера",
+      "kind": "item"
+    },
+    {
+      "id": "ender_pearl",
+      "name": "Эндер-жемчуг",
+      "kind": "item"
+    },
+    {
+      "id": "enderman_spawn_egg",
+      "name": "Яйцо призыва эндермена",
+      "kind": "item"
+    },
+    {
+      "id": "endermite_spawn_egg",
+      "name": "Яйцо призыва эндермита",
+      "kind": "item"
+    },
+    {
+      "id": "evoker_spawn_egg",
+      "name": "Яйцо призыва заклинателя",
+      "kind": "item"
+    },
+    {
+      "id": "experience_bottle",
+      "name": "Пузырёк опыта",
+      "kind": "item"
+    },
+    {
+      "id": "explorer_pottery_sherd",
+      "name": "Глиняный черепок «Исследователь»",
+      "kind": "item"
+    },
+    {
+      "id": "exposed_chiseled_copper",
+      "name": "Потемневший точёный медный блок",
+      "kind": "block"
+    },
+    {
+      "id": "exposed_copper",
+      "name": "Потемневший медный блок",
+      "kind": "block"
+    },
+    {
+      "id": "exposed_copper_bars",
+      "name": "Потемневшие медные прутья",
+      "kind": "block"
+    },
+    {
+      "id": "exposed_copper_bulb",
+      "name": "Потемневшая медная лампа",
+      "kind": "block"
+    },
+    {
+      "id": "exposed_copper_chain",
+      "name": "Потемневшая медная цепь",
+      "kind": "block"
+    },
+    {
+      "id": "exposed_copper_chest",
+      "name": "Потемневший медный сундук",
+      "kind": "block"
+    },
+    {
+      "id": "exposed_copper_door",
+      "name": "Потемневшая медная дверь",
+      "kind": "block"
+    },
+    {
+      "id": "exposed_copper_golem_statue",
+      "name": "Потемневшая статуя медного голема",
+      "kind": "block"
+    },
+    {
+      "id": "exposed_copper_grate",
+      "name": "Потемневшая медная решётка",
+      "kind": "block"
+    },
+    {
+      "id": "exposed_copper_lantern",
+      "name": "Потемневший медный фонарь",
+      "kind": "block"
+    },
+    {
+      "id": "exposed_copper_trapdoor",
+      "name": "Потемневший медный люк",
+      "kind": "block"
+    },
+    {
+      "id": "exposed_cut_copper",
+      "name": "Потемневший резной медный блок",
+      "kind": "block"
+    },
+    {
+      "id": "exposed_cut_copper_slab",
+      "name": "Потемневшая резная медная плита",
+      "kind": "block"
+    },
+    {
+      "id": "exposed_cut_copper_stairs",
+      "name": "Потемневшие резные медные ступеньки",
+      "kind": "block"
+    },
+    {
+      "id": "exposed_lightning_rod",
+      "name": "Потемневший громоотвод",
+      "kind": "block"
+    },
+    {
+      "id": "eye_armor_trim_smithing_template",
+      "name": "Кузнечный шаблон",
+      "kind": "item"
+    },
+    {
+      "id": "farmland",
+      "name": "Пашня",
+      "kind": "block"
+    },
+    {
+      "id": "feather",
+      "name": "Перо",
+      "kind": "item"
+    },
+    {
+      "id": "fermented_spider_eye",
+      "name": "Маринованный паучий глаз",
+      "kind": "item"
+    },
+    {
+      "id": "fern",
+      "name": "Папоротник",
+      "kind": "block"
+    },
+    {
+      "id": "field_masoned_banner_pattern",
+      "name": "Узор флага «Муровка»",
+      "kind": "item"
+    },
+    {
+      "id": "filled_map",
+      "name": "Карта",
+      "kind": "item"
+    },
+    {
+      "id": "fire_charge",
+      "name": "Огненный заряд",
+      "kind": "item"
+    },
+    {
+      "id": "fire_coral",
+      "name": "Огненный коралл",
+      "kind": "block"
+    },
+    {
+      "id": "fire_coral_block",
+      "name": "Блок огненного коралла",
+      "kind": "block"
+    },
+    {
+      "id": "fire_coral_fan",
+      "name": "Веерный огненный коралл",
+      "kind": "block"
+    },
+    {
+      "id": "firefly_bush",
+      "name": "Куст со светлячками",
+      "kind": "block"
+    },
+    {
+      "id": "firework_rocket",
+      "name": "Фейерверк",
+      "kind": "item"
+    },
+    {
+      "id": "firework_star",
+      "name": "Пиротехническая звезда",
+      "kind": "item"
+    },
+    {
+      "id": "fishing_rod",
+      "name": "Удочка",
+      "kind": "item"
+    },
+    {
+      "id": "fletching_table",
+      "name": "Стол лучника",
+      "kind": "block"
+    },
+    {
+      "id": "flint",
+      "name": "Кремень",
+      "kind": "item"
+    },
+    {
+      "id": "flint_and_steel",
+      "name": "Огниво",
+      "kind": "item"
+    },
+    {
+      "id": "flow_armor_trim_smithing_template",
+      "name": "Кузнечный шаблон",
+      "kind": "item"
+    },
+    {
+      "id": "flow_banner_pattern",
+      "name": "Узор флага",
+      "kind": "item"
+    },
+    {
+      "id": "flow_pottery_sherd",
+      "name": "Глиняный черепок «Поток»",
+      "kind": "item"
+    },
+    {
+      "id": "flower_banner_pattern",
+      "name": "Узор флага",
+      "kind": "item"
+    },
+    {
+      "id": "flower_pot",
+      "name": "Цветочный горшок",
+      "kind": "block"
+    },
+    {
+      "id": "flowering_azalea",
+      "name": "Цветущая азалия",
+      "kind": "block"
+    },
+    {
+      "id": "flowering_azalea_leaves",
+      "name": "Листья цветущей азалии",
+      "kind": "block"
+    },
+    {
+      "id": "fox_spawn_egg",
+      "name": "Яйцо призыва лисицы",
+      "kind": "item"
+    },
+    {
+      "id": "friend_pottery_sherd",
+      "name": "Глиняный черепок «Друг»",
+      "kind": "item"
+    },
+    {
+      "id": "frog_spawn_egg",
+      "name": "Яйцо призыва лягушки",
+      "kind": "item"
+    },
+    {
+      "id": "frogspawn",
+      "name": "Лягушачья икра",
+      "kind": "block"
+    },
+    {
+      "id": "furnace",
+      "name": "Печь",
+      "kind": "block"
+    },
+    {
+      "id": "furnace_minecart",
+      "name": "Самоходная вагонетка",
+      "kind": "item"
+    },
+    {
+      "id": "ghast_spawn_egg",
+      "name": "Яйцо призыва гаста",
+      "kind": "item"
+    },
+    {
+      "id": "ghast_tear",
+      "name": "Слеза гаста",
+      "kind": "item"
+    },
+    {
+      "id": "gilded_blackstone",
+      "name": "Золочёный чернит",
+      "kind": "block"
+    },
+    {
+      "id": "glass",
+      "name": "Стекло",
+      "kind": "block"
+    },
+    {
+      "id": "glass_bottle",
+      "name": "Бутылочка",
+      "kind": "item"
+    },
+    {
+      "id": "glass_pane",
+      "name": "Стеклянная панель",
+      "kind": "block"
+    },
+    {
+      "id": "glistering_melon_slice",
+      "name": "Сверкающий ломтик арбуза",
+      "kind": "item"
+    },
+    {
+      "id": "globe_banner_pattern",
+      "name": "Узор флага",
+      "kind": "item"
+    },
+    {
+      "id": "glow_berries",
+      "name": "Светящиеся ягоды",
+      "kind": "item"
+    },
+    {
+      "id": "glow_ink_sac",
+      "name": "Светящийся чернильный мешок",
+      "kind": "item"
+    },
+    {
+      "id": "glow_item_frame",
+      "name": "Светящаяся рамка",
+      "kind": "item"
+    },
+    {
+      "id": "glow_lichen",
+      "name": "Светящийся лишайник",
+      "kind": "block"
+    },
+    {
+      "id": "glow_squid_spawn_egg",
+      "name": "Яйцо призыва светящегося спрута",
+      "kind": "item"
+    },
+    {
+      "id": "glowstone",
+      "name": "Светокамень",
+      "kind": "block"
+    },
+    {
+      "id": "glowstone_dust",
+      "name": "Светокаменная пыль",
+      "kind": "item"
+    },
+    {
+      "id": "goat_horn",
+      "name": "Козий рог",
+      "kind": "item"
+    },
+    {
+      "id": "goat_spawn_egg",
+      "name": "Яйцо призыва козы",
+      "kind": "item"
+    },
+    {
+      "id": "gold_block",
+      "name": "Золотой блок",
+      "kind": "block"
+    },
+    {
+      "id": "gold_ingot",
+      "name": "Золотой слиток",
+      "kind": "item"
+    },
+    {
+      "id": "gold_nugget",
+      "name": "Кусочек золота",
+      "kind": "item"
+    },
+    {
+      "id": "gold_ore",
+      "name": "Золотая руда",
+      "kind": "block"
+    },
+    {
+      "id": "golden_apple",
+      "name": "Золотое яблоко",
+      "kind": "item"
+    },
+    {
+      "id": "golden_axe",
+      "name": "Золотой топор",
+      "kind": "item"
+    },
+    {
+      "id": "golden_boots",
+      "name": "Золотые ботинки",
+      "kind": "item"
+    },
+    {
+      "id": "golden_carrot",
+      "name": "Золотая морковь",
+      "kind": "item"
+    },
+    {
+      "id": "golden_chestplate",
+      "name": "Золотой нагрудник",
+      "kind": "item"
+    },
+    {
+      "id": "golden_dandelion",
+      "name": "Золотой одуванчик",
+      "kind": "block"
+    },
+    {
+      "id": "golden_helmet",
+      "name": "Золотой шлем",
+      "kind": "item"
+    },
+    {
+      "id": "golden_hoe",
+      "name": "Золотая мотыга",
+      "kind": "item"
+    },
+    {
+      "id": "golden_horse_armor",
+      "name": "Золотая конская броня",
+      "kind": "item"
+    },
+    {
+      "id": "golden_leggings",
+      "name": "Золотые поножи",
+      "kind": "item"
+    },
+    {
+      "id": "golden_nautilus_armor",
+      "name": "Золотая броня наутилуса",
+      "kind": "item"
+    },
+    {
+      "id": "golden_pickaxe",
+      "name": "Золотая кирка",
+      "kind": "item"
+    },
+    {
+      "id": "golden_shovel",
+      "name": "Золотая лопата",
+      "kind": "item"
+    },
+    {
+      "id": "golden_spear",
+      "name": "Золотое копьё",
+      "kind": "item"
+    },
+    {
+      "id": "golden_sword",
+      "name": "Золотой меч",
+      "kind": "item"
+    },
+    {
+      "id": "granite",
+      "name": "Гранит",
+      "kind": "block"
+    },
+    {
+      "id": "granite_slab",
+      "name": "Гранитная плита",
+      "kind": "block"
+    },
+    {
+      "id": "granite_stairs",
+      "name": "Гранитные ступеньки",
+      "kind": "block"
+    },
+    {
+      "id": "granite_wall",
+      "name": "Гранитная ограда",
+      "kind": "block"
+    },
+    {
+      "id": "grass_block",
+      "name": "Дёрн",
+      "kind": "block"
+    },
+    {
+      "id": "gravel",
+      "name": "Гравий",
+      "kind": "block"
+    },
+    {
+      "id": "gray_banner",
+      "name": "Серый флаг",
+      "kind": "block"
+    },
+    {
+      "id": "gray_bed",
+      "name": "Серая кровать",
+      "kind": "block"
+    },
+    {
+      "id": "gray_bundle",
+      "name": "Серый мешок",
+      "kind": "item"
+    },
+    {
+      "id": "gray_candle",
+      "name": "Серая свеча",
+      "kind": "block"
+    },
+    {
+      "id": "gray_carpet",
+      "name": "Серый ковёр",
+      "kind": "block"
+    },
+    {
+      "id": "gray_concrete",
+      "name": "Серый бетон",
+      "kind": "block"
+    },
+    {
+      "id": "gray_concrete_powder",
+      "name": "Серый сухой бетон",
+      "kind": "block"
+    },
+    {
+      "id": "gray_concrete_slab",
+      "name": "Серая бетонная плита",
+      "kind": "block"
+    },
+    {
+      "id": "gray_concrete_stairs",
+      "name": "Серые бетонные ступеньки",
+      "kind": "block"
+    },
+    {
+      "id": "gray_cushion",
+      "name": "Серая подушка",
+      "kind": "item"
+    },
+    {
+      "id": "gray_dye",
+      "name": "Серый краситель",
+      "kind": "item"
+    },
+    {
+      "id": "gray_glazed_terracotta",
+      "name": "Серая глазурованная керамика",
+      "kind": "block"
+    },
+    {
+      "id": "gray_harness",
+      "name": "Серая упряжь",
+      "kind": "item"
+    },
+    {
+      "id": "gray_shulker_box",
+      "name": "Серый шалкеровый ящик",
+      "kind": "block"
+    },
+    {
+      "id": "gray_stained_glass",
+      "name": "Серое стекло",
+      "kind": "block"
+    },
+    {
+      "id": "gray_stained_glass_pane",
+      "name": "Серая стеклянная панель",
+      "kind": "block"
+    },
+    {
+      "id": "gray_terracotta",
+      "name": "Серая керамика",
+      "kind": "block"
+    },
+    {
+      "id": "gray_wool",
+      "name": "Серая шерсть",
+      "kind": "block"
+    },
+    {
+      "id": "gray_wool_slab",
+      "name": "Серая шерстяная плита",
+      "kind": "block"
+    },
+    {
+      "id": "gray_wool_stairs",
+      "name": "Серые шерстяные ступеньки",
+      "kind": "block"
+    },
+    {
+      "id": "green_banner",
+      "name": "Зелёный флаг",
+      "kind": "block"
+    },
+    {
+      "id": "green_bed",
+      "name": "Зелёная кровать",
+      "kind": "block"
+    },
+    {
+      "id": "green_bundle",
+      "name": "Зелёный мешок",
+      "kind": "item"
+    },
+    {
+      "id": "green_candle",
+      "name": "Зелёная свеча",
+      "kind": "block"
+    },
+    {
+      "id": "green_carpet",
+      "name": "Зелёный ковёр",
+      "kind": "block"
+    },
+    {
+      "id": "green_concrete",
+      "name": "Зелёный бетон",
+      "kind": "block"
+    },
+    {
+      "id": "green_concrete_powder",
+      "name": "Зелёный сухой бетон",
+      "kind": "block"
+    },
+    {
+      "id": "green_concrete_slab",
+      "name": "Зелёная бетонная плита",
+      "kind": "block"
+    },
+    {
+      "id": "green_concrete_stairs",
+      "name": "Зелёные бетонные ступеньки",
+      "kind": "block"
+    },
+    {
+      "id": "green_cushion",
+      "name": "Зелёная подушка",
+      "kind": "item"
+    },
+    {
+      "id": "green_dye",
+      "name": "Зелёный краситель",
+      "kind": "item"
+    },
+    {
+      "id": "green_glazed_terracotta",
+      "name": "Зелёная глазурованная керамика",
+      "kind": "block"
+    },
+    {
+      "id": "green_harness",
+      "name": "Зелёная упряжь",
+      "kind": "item"
+    },
+    {
+      "id": "green_shulker_box",
+      "name": "Зелёный шалкеровый ящик",
+      "kind": "block"
+    },
+    {
+      "id": "green_stained_glass",
+      "name": "Зелёное стекло",
+      "kind": "block"
+    },
+    {
+      "id": "green_stained_glass_pane",
+      "name": "Зелёная стеклянная панель",
+      "kind": "block"
+    },
+    {
+      "id": "green_terracotta",
+      "name": "Зелёная керамика",
+      "kind": "block"
+    },
+    {
+      "id": "green_wool",
+      "name": "Зелёная шерсть",
+      "kind": "block"
+    },
+    {
+      "id": "green_wool_slab",
+      "name": "Зелёная шерстяная плита",
+      "kind": "block"
+    },
+    {
+      "id": "green_wool_stairs",
+      "name": "Зелёные шерстяные ступеньки",
+      "kind": "block"
+    },
+    {
+      "id": "grindstone",
+      "name": "Точило",
+      "kind": "block"
+    },
+    {
+      "id": "guardian_spawn_egg",
+      "name": "Яйцо призыва стража",
+      "kind": "item"
+    },
+    {
+      "id": "gunpowder",
+      "name": "Порох",
+      "kind": "item"
+    },
+    {
+      "id": "guster_banner_pattern",
+      "name": "Узор флага",
+      "kind": "item"
+    },
+    {
+      "id": "guster_pottery_sherd",
+      "name": "Глиняный черепок «Вихрь»",
+      "kind": "item"
+    },
+    {
+      "id": "hanging_roots",
+      "name": "Свисающие корни",
+      "kind": "block"
+    },
+    {
+      "id": "happy_ghast_spawn_egg",
+      "name": "Яйцо призыва счастливого гаста",
+      "kind": "item"
+    },
+    {
+      "id": "hay_block",
+      "name": "Сноп сена",
+      "kind": "block"
+    },
+    {
+      "id": "heart_of_the_sea",
+      "name": "Сердце моря",
+      "kind": "item"
+    },
+    {
+      "id": "heart_pottery_sherd",
+      "name": "Глиняный черепок «Сердце»",
+      "kind": "item"
+    },
+    {
+      "id": "heartbreak_pottery_sherd",
+      "name": "Глиняный черепок «Разбитое сердце»",
+      "kind": "item"
+    },
+    {
+      "id": "heavy_core",
+      "name": "Навершие булавы",
+      "kind": "block"
+    },
+    {
+      "id": "heavy_weighted_pressure_plate",
+      "name": "Большегрузная весовая пластина",
+      "kind": "block"
+    },
+    {
+      "id": "hoglin_spawn_egg",
+      "name": "Яйцо призыва хоглина",
+      "kind": "item"
+    },
+    {
+      "id": "honey_block",
+      "name": "Блок мёда",
+      "kind": "block"
+    },
+    {
+      "id": "honey_bottle",
+      "name": "Бутылочка мёда",
+      "kind": "item"
+    },
+    {
+      "id": "honeycomb",
+      "name": "Пчелиные соты",
+      "kind": "item"
+    },
+    {
+      "id": "honeycomb_block",
+      "name": "Блок пчелиных сот",
+      "kind": "block"
+    },
+    {
+      "id": "hopper",
+      "name": "Воронка",
+      "kind": "block"
+    },
+    {
+      "id": "hopper_minecart",
+      "name": "Загрузочная вагонетка",
+      "kind": "item"
+    },
+    {
+      "id": "horn_coral",
+      "name": "Роговый коралл",
+      "kind": "block"
+    },
+    {
+      "id": "horn_coral_block",
+      "name": "Блок рогового коралла",
+      "kind": "block"
+    },
+    {
+      "id": "horn_coral_fan",
+      "name": "Веерный роговый коралл",
+      "kind": "block"
+    },
+    {
+      "id": "horse_spawn_egg",
+      "name": "Яйцо призыва лошади",
+      "kind": "item"
+    },
+    {
+      "id": "host_armor_trim_smithing_template",
+      "name": "Кузнечный шаблон",
+      "kind": "item"
+    },
+    {
+      "id": "howl_pottery_sherd",
+      "name": "Глиняный черепок «Вой»",
+      "kind": "item"
+    },
+    {
+      "id": "husk_spawn_egg",
+      "name": "Яйцо призыва кадавра",
+      "kind": "item"
+    },
+    {
+      "id": "ice",
+      "name": "Лёд",
+      "kind": "block"
+    },
+    {
+      "id": "infested_chiseled_stone_bricks",
+      "name": "Заражённые резные каменные кирпичи",
+      "kind": "block"
+    },
+    {
+      "id": "infested_cobblestone",
+      "name": "Заражённый булыжник",
+      "kind": "block"
+    },
+    {
+      "id": "infested_cracked_stone_bricks",
+      "name": "Заражённые потрескавшиеся каменные кирпичи",
+      "kind": "block"
+    },
+    {
+      "id": "infested_deepslate",
+      "name": "Заражённый глубинный сланец",
+      "kind": "block"
+    },
+    {
+      "id": "infested_mossy_stone_bricks",
+      "name": "Заражённые замшелые каменные кирпичи",
+      "kind": "block"
+    },
+    {
+      "id": "infested_stone",
+      "name": "Заражённый камень",
+      "kind": "block"
+    },
+    {
+      "id": "infested_stone_bricks",
+      "name": "Заражённые каменные кирпичи",
+      "kind": "block"
+    },
+    {
+      "id": "ink_sac",
+      "name": "Чернильный мешок",
+      "kind": "item"
+    },
+    {
+      "id": "iron_axe",
+      "name": "Железный топор",
+      "kind": "item"
+    },
+    {
+      "id": "iron_bars",
+      "name": "Железные прутья",
+      "kind": "block"
+    },
+    {
+      "id": "iron_block",
+      "name": "Железный блок",
+      "kind": "block"
+    },
+    {
+      "id": "iron_boots",
+      "name": "Железные ботинки",
+      "kind": "item"
+    },
+    {
+      "id": "iron_chain",
+      "name": "Железная цепь",
+      "kind": "block"
+    },
+    {
+      "id": "iron_chestplate",
+      "name": "Железный нагрудник",
+      "kind": "item"
+    },
+    {
+      "id": "iron_door",
+      "name": "Железная дверь",
+      "kind": "block"
+    },
+    {
+      "id": "iron_golem_spawn_egg",
+      "name": "Яйцо призыва железного голема",
+      "kind": "item"
+    },
+    {
+      "id": "iron_helmet",
+      "name": "Железный шлем",
+      "kind": "item"
+    },
+    {
+      "id": "iron_hoe",
+      "name": "Железная мотыга",
+      "kind": "item"
+    },
+    {
+      "id": "iron_horse_armor",
+      "name": "Железная конская броня",
+      "kind": "item"
+    },
+    {
+      "id": "iron_ingot",
+      "name": "Железный слиток",
+      "kind": "item"
+    },
+    {
+      "id": "iron_leggings",
+      "name": "Железные поножи",
+      "kind": "item"
+    },
+    {
+      "id": "iron_nautilus_armor",
+      "name": "Железная броня наутилуса",
+      "kind": "item"
+    },
+    {
+      "id": "iron_nugget",
+      "name": "Кусочек железа",
+      "kind": "item"
+    },
+    {
+      "id": "iron_ore",
+      "name": "Железная руда",
+      "kind": "block"
+    },
+    {
+      "id": "iron_pickaxe",
+      "name": "Железная кирка",
+      "kind": "item"
+    },
+    {
+      "id": "iron_shovel",
+      "name": "Железная лопата",
+      "kind": "item"
+    },
+    {
+      "id": "iron_spear",
+      "name": "Железное копьё",
+      "kind": "item"
+    },
+    {
+      "id": "iron_sword",
+      "name": "Железный меч",
+      "kind": "item"
+    },
+    {
+      "id": "iron_trapdoor",
+      "name": "Железный люк",
+      "kind": "block"
+    },
+    {
+      "id": "item_frame",
+      "name": "Рамка",
+      "kind": "item"
+    },
+    {
+      "id": "jack_o_lantern",
+      "name": "Светильник Джека",
+      "kind": "block"
+    },
+    {
+      "id": "jigsaw",
+      "name": "Пазл",
+      "kind": "block"
+    },
+    {
+      "id": "jukebox",
+      "name": "Проигрыватель",
+      "kind": "block"
+    },
+    {
+      "id": "jungle_boat",
+      "name": "Лодка из джунглевого дерева",
+      "kind": "item"
+    },
+    {
+      "id": "jungle_button",
+      "name": "Кнопка из джунглевого дерева",
+      "kind": "block"
+    },
+    {
+      "id": "jungle_chest_boat",
+      "name": "Грузовая лодка из джунглевого дерева",
+      "kind": "item"
+    },
+    {
+      "id": "jungle_door",
+      "name": "Дверь из джунглевого дерева",
+      "kind": "block"
+    },
+    {
+      "id": "jungle_fence",
+      "name": "Забор из джунглевого дерева",
+      "kind": "block"
+    },
+    {
+      "id": "jungle_fence_gate",
+      "name": "Ворота из джунглевого дерева",
+      "kind": "block"
+    },
+    {
+      "id": "jungle_hanging_sign",
+      "name": "Подвесная табличка из джунглевого дерева",
+      "kind": "block"
+    },
+    {
+      "id": "jungle_leaves",
+      "name": "Листья джунглевого дерева",
+      "kind": "block"
+    },
+    {
+      "id": "jungle_log",
+      "name": "Бревно джунглевого дерева",
+      "kind": "block"
+    },
+    {
+      "id": "jungle_planks",
+      "name": "Доски из джунглевого дерева",
+      "kind": "block"
+    },
+    {
+      "id": "jungle_pressure_plate",
+      "name": "Нажимная пластина из джунглевого дерева",
+      "kind": "block"
+    },
+    {
+      "id": "jungle_pyramid_map",
+      "name": "Карта джунглевой пирамиды",
+      "kind": "item"
+    },
+    {
+      "id": "jungle_sapling",
+      "name": "Саженец джунглевого дерева",
+      "kind": "block"
+    },
+    {
+      "id": "jungle_shelf",
+      "name": "Полка из джунглевого дерева",
+      "kind": "block"
+    },
+    {
+      "id": "jungle_sign",
+      "name": "Табличка из джунглевого дерева",
+      "kind": "block"
+    },
+    {
+      "id": "jungle_slab",
+      "name": "Плита из джунглевого дерева",
+      "kind": "block"
+    },
+    {
+      "id": "jungle_stairs",
+      "name": "Ступеньки из джунглевого дерева",
+      "kind": "block"
+    },
+    {
+      "id": "jungle_trapdoor",
+      "name": "Люк из джунглевого дерева",
+      "kind": "block"
+    },
+    {
+      "id": "jungle_wood",
+      "name": "Древесина джунглевого дерева",
+      "kind": "block"
+    },
+    {
+      "id": "kelp",
+      "name": "Ламинария",
+      "kind": "block"
+    },
+    {
+      "id": "knowledge_book",
+      "name": "Книга знаний",
+      "kind": "item"
+    },
+    {
+      "id": "ladder",
+      "name": "Лестница",
+      "kind": "block"
+    },
+    {
+      "id": "lantern",
+      "name": "Фонарь",
+      "kind": "block"
+    },
+    {
+      "id": "lapis_block",
+      "name": "Лазуритовый блок",
+      "kind": "block"
+    },
+    {
+      "id": "lapis_lazuli",
+      "name": "Лазурит",
+      "kind": "item"
+    },
+    {
+      "id": "lapis_ore",
+      "name": "Лазуритовая руда",
+      "kind": "block"
+    },
+    {
+      "id": "large_amethyst_bud",
+      "name": "Большой аметистовый бутон",
+      "kind": "block"
+    },
+    {
+      "id": "large_fern",
+      "name": "Раскидистый папоротник",
+      "kind": "block"
+    },
+    {
+      "id": "lava_bucket",
+      "name": "Ведро лавы",
+      "kind": "item"
+    },
+    {
+      "id": "lead",
+      "name": "Поводок",
+      "kind": "item"
+    },
+    {
+      "id": "leaf_litter",
+      "name": "Сухие листья",
+      "kind": "block"
+    },
+    {
+      "id": "leather",
+      "name": "Кожа",
+      "kind": "item"
+    },
+    {
+      "id": "leather_boots",
+      "name": "Кожаные ботинки",
+      "kind": "item"
+    },
+    {
+      "id": "leather_chestplate",
+      "name": "Кожаная куртка",
+      "kind": "item"
+    },
+    {
+      "id": "leather_helmet",
+      "name": "Кожаный шлем",
+      "kind": "item"
+    },
+    {
+      "id": "leather_horse_armor",
+      "name": "Кожаная конская броня",
+      "kind": "item"
+    },
+    {
+      "id": "leather_leggings",
+      "name": "Кожаные штаны",
+      "kind": "item"
+    },
+    {
+      "id": "lectern",
+      "name": "Кафедра",
+      "kind": "block"
+    },
+    {
+      "id": "lever",
+      "name": "Рычаг",
+      "kind": "block"
+    },
+    {
+      "id": "light",
+      "name": "Свет",
+      "kind": "block"
+    },
+    {
+      "id": "light_blue_banner",
+      "name": "Голубой флаг",
+      "kind": "block"
+    },
+    {
+      "id": "light_blue_bed",
+      "name": "Голубая кровать",
+      "kind": "block"
+    },
+    {
+      "id": "light_blue_bundle",
+      "name": "Голубой мешок",
+      "kind": "item"
+    },
+    {
+      "id": "light_blue_candle",
+      "name": "Голубая свеча",
+      "kind": "block"
+    },
+    {
+      "id": "light_blue_carpet",
+      "name": "Голубой ковёр",
+      "kind": "block"
+    },
+    {
+      "id": "light_blue_concrete",
+      "name": "Голубой бетон",
+      "kind": "block"
+    },
+    {
+      "id": "light_blue_concrete_powder",
+      "name": "Голубой сухой бетон",
+      "kind": "block"
+    },
+    {
+      "id": "light_blue_concrete_slab",
+      "name": "Голубая бетонная плита",
+      "kind": "block"
+    },
+    {
+      "id": "light_blue_concrete_stairs",
+      "name": "Голубые бетонные ступеньки",
+      "kind": "block"
+    },
+    {
+      "id": "light_blue_cushion",
+      "name": "Голубая подушка",
+      "kind": "item"
+    },
+    {
+      "id": "light_blue_dye",
+      "name": "Голубой краситель",
+      "kind": "item"
+    },
+    {
+      "id": "light_blue_glazed_terracotta",
+      "name": "Голубая глазурованная керамика",
+      "kind": "block"
+    },
+    {
+      "id": "light_blue_harness",
+      "name": "Голубая упряжь",
+      "kind": "item"
+    },
+    {
+      "id": "light_blue_shulker_box",
+      "name": "Голубой шалкеровый ящик",
+      "kind": "block"
+    },
+    {
+      "id": "light_blue_stained_glass",
+      "name": "Голубое стекло",
+      "kind": "block"
+    },
+    {
+      "id": "light_blue_stained_glass_pane",
+      "name": "Голубая стеклянная панель",
+      "kind": "block"
+    },
+    {
+      "id": "light_blue_terracotta",
+      "name": "Голубая керамика",
+      "kind": "block"
+    },
+    {
+      "id": "light_blue_wool",
+      "name": "Голубая шерсть",
+      "kind": "block"
+    },
+    {
+      "id": "light_blue_wool_slab",
+      "name": "Голубая шерстяная плита",
+      "kind": "block"
+    },
+    {
+      "id": "light_blue_wool_stairs",
+      "name": "Голубые шерстяные ступеньки",
+      "kind": "block"
+    },
+    {
+      "id": "light_gray_banner",
+      "name": "Светло-серый флаг",
+      "kind": "block"
+    },
+    {
+      "id": "light_gray_bed",
+      "name": "Светло-серая кровать",
+      "kind": "block"
+    },
+    {
+      "id": "light_gray_bundle",
+      "name": "Светло-серый мешок",
+      "kind": "item"
+    },
+    {
+      "id": "light_gray_candle",
+      "name": "Светло-серая свеча",
+      "kind": "block"
+    },
+    {
+      "id": "light_gray_carpet",
+      "name": "Светло-серый ковёр",
+      "kind": "block"
+    },
+    {
+      "id": "light_gray_concrete",
+      "name": "Светло-серый бетон",
+      "kind": "block"
+    },
+    {
+      "id": "light_gray_concrete_powder",
+      "name": "Светло-серый сухой бетон",
+      "kind": "block"
+    },
+    {
+      "id": "light_gray_concrete_slab",
+      "name": "Светло-серая бетонная плита",
+      "kind": "block"
+    },
+    {
+      "id": "light_gray_concrete_stairs",
+      "name": "Светло-серые бетонные ступеньки",
+      "kind": "block"
+    },
+    {
+      "id": "light_gray_cushion",
+      "name": "Светло-серая подушка",
+      "kind": "item"
+    },
+    {
+      "id": "light_gray_dye",
+      "name": "Светло-серый краситель",
+      "kind": "item"
+    },
+    {
+      "id": "light_gray_glazed_terracotta",
+      "name": "Светло-серая глазурованная керамика",
+      "kind": "block"
+    },
+    {
+      "id": "light_gray_harness",
+      "name": "Светло-серая упряжь",
+      "kind": "item"
+    },
+    {
+      "id": "light_gray_shulker_box",
+      "name": "Светло-серый шалкеровый ящик",
+      "kind": "block"
+    },
+    {
+      "id": "light_gray_stained_glass",
+      "name": "Светло-серое стекло",
+      "kind": "block"
+    },
+    {
+      "id": "light_gray_stained_glass_pane",
+      "name": "Светло-серая стеклянная панель",
+      "kind": "block"
+    },
+    {
+      "id": "light_gray_terracotta",
+      "name": "Светло-серая керамика",
+      "kind": "block"
+    },
+    {
+      "id": "light_gray_wool",
+      "name": "Светло-серая шерсть",
+      "kind": "block"
+    },
+    {
+      "id": "light_gray_wool_slab",
+      "name": "Светло-серая шерстяная плита",
+      "kind": "block"
+    },
+    {
+      "id": "light_gray_wool_stairs",
+      "name": "Светло-серые шерстяные ступеньки",
+      "kind": "block"
+    },
+    {
+      "id": "light_weighted_pressure_plate",
+      "name": "Весовая пластина",
+      "kind": "block"
+    },
+    {
+      "id": "lightning_rod",
+      "name": "Громоотвод",
+      "kind": "block"
+    },
+    {
+      "id": "lilac",
+      "name": "Сирень",
+      "kind": "block"
+    },
+    {
+      "id": "lily_of_the_valley",
+      "name": "Ландыш",
+      "kind": "block"
+    },
+    {
+      "id": "lily_pad",
+      "name": "Кувшинка",
+      "kind": "block"
+    },
+    {
+      "id": "lime_banner",
+      "name": "Лаймовый флаг",
+      "kind": "block"
+    },
+    {
+      "id": "lime_bed",
+      "name": "Лаймовая кровать",
+      "kind": "block"
+    },
+    {
+      "id": "lime_bundle",
+      "name": "Лаймовый мешок",
+      "kind": "item"
+    },
+    {
+      "id": "lime_candle",
+      "name": "Лаймовая свеча",
+      "kind": "block"
+    },
+    {
+      "id": "lime_carpet",
+      "name": "Лаймовый ковёр",
+      "kind": "block"
+    },
+    {
+      "id": "lime_concrete",
+      "name": "Лаймовый бетон",
+      "kind": "block"
+    },
+    {
+      "id": "lime_concrete_powder",
+      "name": "Лаймовый сухой бетон",
+      "kind": "block"
+    },
+    {
+      "id": "lime_concrete_slab",
+      "name": "Лаймовая бетонная плита",
+      "kind": "block"
+    },
+    {
+      "id": "lime_concrete_stairs",
+      "name": "Лаймовые бетонные ступеньки",
+      "kind": "block"
+    },
+    {
+      "id": "lime_cushion",
+      "name": "Лаймовая подушка",
+      "kind": "item"
+    },
+    {
+      "id": "lime_dye",
+      "name": "Лаймовый краситель",
+      "kind": "item"
+    },
+    {
+      "id": "lime_glazed_terracotta",
+      "name": "Лаймовая глазурованная керамика",
+      "kind": "block"
+    },
+    {
+      "id": "lime_harness",
+      "name": "Лаймовая упряжь",
+      "kind": "item"
+    },
+    {
+      "id": "lime_shulker_box",
+      "name": "Лаймовый шалкеровый ящик",
+      "kind": "block"
+    },
+    {
+      "id": "lime_stained_glass",
+      "name": "Лаймовое стекло",
+      "kind": "block"
+    },
+    {
+      "id": "lime_stained_glass_pane",
+      "name": "Лаймовая стеклянная панель",
+      "kind": "block"
+    },
+    {
+      "id": "lime_terracotta",
+      "name": "Лаймовая керамика",
+      "kind": "block"
+    },
+    {
+      "id": "lime_wool",
+      "name": "Лаймовая шерсть",
+      "kind": "block"
+    },
+    {
+      "id": "lime_wool_slab",
+      "name": "Лаймовая шерстяная плита",
+      "kind": "block"
+    },
+    {
+      "id": "lime_wool_stairs",
+      "name": "Лаймовые шерстяные ступеньки",
+      "kind": "block"
+    },
+    {
+      "id": "lingering_potion",
+      "name": "Туманное зелье",
+      "kind": "item"
+    },
+    {
+      "id": "llama_spawn_egg",
+      "name": "Яйцо призыва ламы",
+      "kind": "item"
+    },
+    {
+      "id": "lodestone",
+      "name": "Магнетит",
+      "kind": "block"
+    },
+    {
+      "id": "loom",
+      "name": "Ткацкий станок",
+      "kind": "block"
+    },
+    {
+      "id": "mace",
+      "name": "Булава",
+      "kind": "item"
+    },
+    {
+      "id": "magenta_banner",
+      "name": "Пурпурный флаг",
+      "kind": "block"
+    },
+    {
+      "id": "magenta_bed",
+      "name": "Пурпурная кровать",
+      "kind": "block"
+    },
+    {
+      "id": "magenta_bundle",
+      "name": "Пурпурный мешок",
+      "kind": "item"
+    },
+    {
+      "id": "magenta_candle",
+      "name": "Пурпурная свеча",
+      "kind": "block"
+    },
+    {
+      "id": "magenta_carpet",
+      "name": "Пурпурный ковёр",
+      "kind": "block"
+    },
+    {
+      "id": "magenta_concrete",
+      "name": "Пурпурный бетон",
+      "kind": "block"
+    },
+    {
+      "id": "magenta_concrete_powder",
+      "name": "Пурпурный сухой бетон",
+      "kind": "block"
+    },
+    {
+      "id": "magenta_concrete_slab",
+      "name": "Пурпурная бетонная плита",
+      "kind": "block"
+    },
+    {
+      "id": "magenta_concrete_stairs",
+      "name": "Пурпурные бетонные ступеньки",
+      "kind": "block"
+    },
+    {
+      "id": "magenta_cushion",
+      "name": "Пурпурная подушка",
+      "kind": "item"
+    },
+    {
+      "id": "magenta_dye",
+      "name": "Пурпурный краситель",
+      "kind": "item"
+    },
+    {
+      "id": "magenta_glazed_terracotta",
+      "name": "Пурпурная глазурованная керамика",
+      "kind": "block"
+    },
+    {
+      "id": "magenta_harness",
+      "name": "Пурпурная упряжь",
+      "kind": "item"
+    },
+    {
+      "id": "magenta_shulker_box",
+      "name": "Пурпурный шалкеровый ящик",
+      "kind": "block"
+    },
+    {
+      "id": "magenta_stained_glass",
+      "name": "Пурпурное стекло",
+      "kind": "block"
+    },
+    {
+      "id": "magenta_stained_glass_pane",
+      "name": "Пурпурная стеклянная панель",
+      "kind": "block"
+    },
+    {
+      "id": "magenta_terracotta",
+      "name": "Пурпурная керамика",
+      "kind": "block"
+    },
+    {
+      "id": "magenta_wool",
+      "name": "Пурпурная шерсть",
+      "kind": "block"
+    },
+    {
+      "id": "magenta_wool_slab",
+      "name": "Пурпурная шерстяная плита",
+      "kind": "block"
+    },
+    {
+      "id": "magenta_wool_stairs",
+      "name": "Пурпурные шерстяные ступеньки",
+      "kind": "block"
+    },
+    {
+      "id": "magma_block",
+      "name": "Магма",
+      "kind": "block"
+    },
+    {
+      "id": "magma_cream",
+      "name": "Сгусток магмы",
+      "kind": "item"
+    },
+    {
+      "id": "magma_cube_spawn_egg",
+      "name": "Яйцо призыва магмового куба",
+      "kind": "item"
+    },
+    {
+      "id": "mangrove_boat",
+      "name": "Мангровая лодка",
+      "kind": "item"
+    },
+    {
+      "id": "mangrove_button",
+      "name": "Мангровая кнопка",
+      "kind": "block"
+    },
+    {
+      "id": "mangrove_chest_boat",
+      "name": "Мангровая грузовая лодка",
+      "kind": "item"
+    },
+    {
+      "id": "mangrove_door",
+      "name": "Мангровая дверь",
+      "kind": "block"
+    },
+    {
+      "id": "mangrove_fence",
+      "name": "Мангровый забор",
+      "kind": "block"
+    },
+    {
+      "id": "mangrove_fence_gate",
+      "name": "Мангровые ворота",
+      "kind": "block"
+    },
+    {
+      "id": "mangrove_hanging_sign",
+      "name": "Мангровая подвесная табличка",
+      "kind": "block"
+    },
+    {
+      "id": "mangrove_leaves",
+      "name": "Мангровые листья",
+      "kind": "block"
+    },
+    {
+      "id": "mangrove_log",
+      "name": "Мангровое бревно",
+      "kind": "block"
+    },
+    {
+      "id": "mangrove_planks",
+      "name": "Мангровые доски",
+      "kind": "block"
+    },
+    {
+      "id": "mangrove_pressure_plate",
+      "name": "Мангровая нажимная пластина",
+      "kind": "block"
+    },
+    {
+      "id": "mangrove_propagule",
+      "name": "Мангровый отросток",
+      "kind": "block"
+    },
+    {
+      "id": "mangrove_roots",
+      "name": "Мангровые корни",
+      "kind": "block"
+    },
+    {
+      "id": "mangrove_shelf",
+      "name": "Мангровая полка",
+      "kind": "block"
+    },
+    {
+      "id": "mangrove_sign",
+      "name": "Мангровая табличка",
+      "kind": "block"
+    },
+    {
+      "id": "mangrove_slab",
+      "name": "Мангровая плита",
+      "kind": "block"
+    },
+    {
+      "id": "mangrove_stairs",
+      "name": "Мангровые ступеньки",
+      "kind": "block"
+    },
+    {
+      "id": "mangrove_trapdoor",
+      "name": "Мангровый люк",
+      "kind": "block"
+    },
+    {
+      "id": "mangrove_wood",
+      "name": "Мангровая древесина",
+      "kind": "block"
+    },
+    {
+      "id": "map",
+      "name": "Чистая карта",
+      "kind": "item"
+    },
+    {
+      "id": "medium_amethyst_bud",
+      "name": "Средний аметистовый бутон",
+      "kind": "block"
+    },
+    {
+      "id": "melon",
+      "name": "Арбуз",
+      "kind": "block"
+    },
+    {
+      "id": "melon_seeds",
+      "name": "Семена арбуза",
+      "kind": "item"
+    },
+    {
+      "id": "melon_slice",
+      "name": "Ломтик арбуза",
+      "kind": "item"
+    },
+    {
+      "id": "milk_bucket",
+      "name": "Ведро молока",
+      "kind": "item"
+    },
+    {
+      "id": "minecart",
+      "name": "Вагонетка",
+      "kind": "item"
+    },
+    {
+      "id": "miner_pottery_sherd",
+      "name": "Глиняный черепок «Шахтёр»",
+      "kind": "item"
+    },
+    {
+      "id": "mojang_banner_pattern",
+      "name": "Узор флага",
+      "kind": "item"
+    },
+    {
+      "id": "mooshroom_spawn_egg",
+      "name": "Яйцо призыва муушрума",
+      "kind": "item"
+    },
+    {
+      "id": "moss_block",
+      "name": "Блок мха",
+      "kind": "block"
+    },
+    {
+      "id": "moss_carpet",
+      "name": "Моховой ковёр",
+      "kind": "block"
+    },
+    {
+      "id": "mossy_cobblestone",
+      "name": "Замшелый булыжник",
+      "kind": "block"
+    },
+    {
+      "id": "mossy_cobblestone_slab",
+      "name": "Замшелая булыжная плита",
+      "kind": "block"
+    },
+    {
+      "id": "mossy_cobblestone_stairs",
+      "name": "Замшелые булыжные ступеньки",
+      "kind": "block"
+    },
+    {
+      "id": "mossy_cobblestone_wall",
+      "name": "Замшелая булыжная ограда",
+      "kind": "block"
+    },
+    {
+      "id": "mossy_stone_brick_slab",
+      "name": "Плита из замшелого каменного кирпича",
+      "kind": "block"
+    },
+    {
+      "id": "mossy_stone_brick_stairs",
+      "name": "Ступеньки из замшелого каменного кирпича",
+      "kind": "block"
+    },
+    {
+      "id": "mossy_stone_brick_wall",
+      "name": "Ограда из замшелого каменного кирпича",
+      "kind": "block"
+    },
+    {
+      "id": "mossy_stone_bricks",
+      "name": "Замшелые каменные кирпичи",
+      "kind": "block"
+    },
+    {
+      "id": "mourner_pottery_sherd",
+      "name": "Глиняный черепок «Скорбь»",
+      "kind": "item"
+    },
+    {
+      "id": "mud",
+      "name": "Грязь",
+      "kind": "block"
+    },
+    {
+      "id": "mud_brick_slab",
+      "name": "Саманная плита",
+      "kind": "block"
+    },
+    {
+      "id": "mud_brick_stairs",
+      "name": "Саманные ступеньки",
+      "kind": "block"
+    },
+    {
+      "id": "mud_brick_wall",
+      "name": "Саманная ограда",
+      "kind": "block"
+    },
+    {
+      "id": "mud_bricks",
+      "name": "Саманные кирпичи",
+      "kind": "block"
+    },
+    {
+      "id": "muddy_mangrove_roots",
+      "name": "Грязные мангровые корни",
+      "kind": "block"
+    },
+    {
+      "id": "mule_spawn_egg",
+      "name": "Яйцо призыва мула",
+      "kind": "item"
+    },
+    {
+      "id": "mushroom_stem",
+      "name": "Ножка гриба",
+      "kind": "block"
+    },
+    {
+      "id": "mushroom_stew",
+      "name": "Тушёные грибы",
+      "kind": "item"
+    },
+    {
+      "id": "music_disc_11",
+      "name": "Пластинка",
+      "kind": "item"
+    },
+    {
+      "id": "music_disc_13",
+      "name": "Пластинка",
+      "kind": "item"
+    },
+    {
+      "id": "music_disc_5",
+      "name": "Пластинка",
+      "kind": "item"
+    },
+    {
+      "id": "music_disc_blocks",
+      "name": "Пластинка",
+      "kind": "item"
+    },
+    {
+      "id": "music_disc_bounce",
+      "name": "Пластинка",
+      "kind": "item"
+    },
+    {
+      "id": "music_disc_cat",
+      "name": "Пластинка",
+      "kind": "item"
+    },
+    {
+      "id": "music_disc_chirp",
+      "name": "Пластинка",
+      "kind": "item"
+    },
+    {
+      "id": "music_disc_creator",
+      "name": "Пластинка",
+      "kind": "item"
+    },
+    {
+      "id": "music_disc_creator_music_box",
+      "name": "Пластинка",
+      "kind": "item"
+    },
+    {
+      "id": "music_disc_far",
+      "name": "Пластинка",
+      "kind": "item"
+    },
+    {
+      "id": "music_disc_lava_chicken",
+      "name": "Пластинка",
+      "kind": "item"
+    },
+    {
+      "id": "music_disc_mall",
+      "name": "Пластинка",
+      "kind": "item"
+    },
+    {
+      "id": "music_disc_mellohi",
+      "name": "Пластинка",
+      "kind": "item"
+    },
+    {
+      "id": "music_disc_otherside",
+      "name": "Пластинка",
+      "kind": "item"
+    },
+    {
+      "id": "music_disc_pigstep",
+      "name": "Пластинка",
+      "kind": "item"
+    },
+    {
+      "id": "music_disc_precipice",
+      "name": "Пластинка",
+      "kind": "item"
+    },
+    {
+      "id": "music_disc_relic",
+      "name": "Пластинка",
+      "kind": "item"
+    },
+    {
+      "id": "music_disc_stal",
+      "name": "Пластинка",
+      "kind": "item"
+    },
+    {
+      "id": "music_disc_strad",
+      "name": "Пластинка",
+      "kind": "item"
+    },
+    {
+      "id": "music_disc_tears",
+      "name": "Пластинка",
+      "kind": "item"
+    },
+    {
+      "id": "music_disc_wait",
+      "name": "Пластинка",
+      "kind": "item"
+    },
+    {
+      "id": "music_disc_ward",
+      "name": "Пластинка",
+      "kind": "item"
+    },
+    {
+      "id": "mutton",
+      "name": "Сырая баранина",
+      "kind": "item"
+    },
+    {
+      "id": "mycelium",
+      "name": "Мицелий",
+      "kind": "block"
+    },
+    {
+      "id": "name_tag",
+      "name": "Бирка",
+      "kind": "item"
+    },
+    {
+      "id": "nautilus_shell",
+      "name": "Раковина наутилуса",
+      "kind": "item"
+    },
+    {
+      "id": "nautilus_spawn_egg",
+      "name": "Яйцо призыва наутилуса",
+      "kind": "item"
+    },
+    {
+      "id": "nether_brick",
+      "name": "Незерский кирпич",
+      "kind": "item"
+    },
+    {
+      "id": "nether_brick_fence",
+      "name": "Забор из незерского кирпича",
+      "kind": "block"
+    },
+    {
+      "id": "nether_brick_slab",
+      "name": "Плита из незерского кирпича",
+      "kind": "block"
+    },
+    {
+      "id": "nether_brick_stairs",
+      "name": "Ступеньки из незерского кирпича",
+      "kind": "block"
+    },
+    {
+      "id": "nether_brick_wall",
+      "name": "Ограда из незерского кирпича",
+      "kind": "block"
+    },
+    {
+      "id": "nether_bricks",
+      "name": "Незерские кирпичи",
+      "kind": "block"
+    },
+    {
+      "id": "nether_gold_ore",
+      "name": "Незерская золотая руда",
+      "kind": "block"
+    },
+    {
+      "id": "nether_quartz_ore",
+      "name": "Руда незерского кварца",
+      "kind": "block"
+    },
+    {
+      "id": "nether_sprouts",
+      "name": "Незерские ростки",
+      "kind": "block"
+    },
+    {
+      "id": "nether_star",
+      "name": "Звезда Незера",
+      "kind": "item"
+    },
+    {
+      "id": "nether_wart",
+      "name": "Незерский нарост",
+      "kind": "block"
+    },
+    {
+      "id": "nether_wart_block",
+      "name": "Блок незерского нароста",
+      "kind": "block"
+    },
+    {
+      "id": "netherite_axe",
+      "name": "Незеритовый топор",
+      "kind": "item"
+    },
+    {
+      "id": "netherite_block",
+      "name": "Незеритовый блок",
+      "kind": "block"
+    },
+    {
+      "id": "netherite_boots",
+      "name": "Незеритовые ботинки",
+      "kind": "item"
+    },
+    {
+      "id": "netherite_chestplate",
+      "name": "Незеритовый нагрудник",
+      "kind": "item"
+    },
+    {
+      "id": "netherite_helmet",
+      "name": "Незеритовый шлем",
+      "kind": "item"
+    },
+    {
+      "id": "netherite_hoe",
+      "name": "Незеритовая мотыга",
+      "kind": "item"
+    },
+    {
+      "id": "netherite_horse_armor",
+      "name": "Незеритовая конская броня",
+      "kind": "item"
+    },
+    {
+      "id": "netherite_ingot",
+      "name": "Незеритовый слиток",
+      "kind": "item"
+    },
+    {
+      "id": "netherite_leggings",
+      "name": "Незеритовые поножи",
+      "kind": "item"
+    },
+    {
+      "id": "netherite_nautilus_armor",
+      "name": "Незеритовая броня наутилуса",
+      "kind": "item"
+    },
+    {
+      "id": "netherite_pickaxe",
+      "name": "Незеритовая кирка",
+      "kind": "item"
+    },
+    {
+      "id": "netherite_scrap",
+      "name": "Незеритовый лом",
+      "kind": "item"
+    },
+    {
+      "id": "netherite_shovel",
+      "name": "Незеритовая лопата",
+      "kind": "item"
+    },
+    {
+      "id": "netherite_spear",
+      "name": "Незеритовое копьё",
+      "kind": "item"
+    },
+    {
+      "id": "netherite_sword",
+      "name": "Незеритовый меч",
+      "kind": "item"
+    },
+    {
+      "id": "netherite_upgrade_smithing_template",
+      "name": "Кузнечный шаблон",
+      "kind": "item"
+    },
+    {
+      "id": "netherrack",
+      "name": "Незерак",
+      "kind": "block"
+    },
+    {
+      "id": "note_block",
+      "name": "Нотный блок",
+      "kind": "block"
+    },
+    {
+      "id": "oak_boat",
+      "name": "Дубовая лодка",
+      "kind": "item"
+    },
+    {
+      "id": "oak_button",
+      "name": "Дубовая кнопка",
+      "kind": "block"
+    },
+    {
+      "id": "oak_chest_boat",
+      "name": "Дубовая грузовая лодка",
+      "kind": "item"
+    },
+    {
+      "id": "oak_door",
+      "name": "Дубовая дверь",
+      "kind": "block"
+    },
+    {
+      "id": "oak_fence",
+      "name": "Дубовый забор",
+      "kind": "block"
+    },
+    {
+      "id": "oak_fence_gate",
+      "name": "Дубовые ворота",
+      "kind": "block"
+    },
+    {
+      "id": "oak_hanging_sign",
+      "name": "Дубовая подвесная табличка",
+      "kind": "block"
+    },
+    {
+      "id": "oak_leaves",
+      "name": "Дубовые листья",
+      "kind": "block"
+    },
+    {
+      "id": "oak_log",
+      "name": "Дубовое бревно",
+      "kind": "block"
+    },
+    {
+      "id": "oak_planks",
+      "name": "Дубовые доски",
+      "kind": "block"
+    },
+    {
+      "id": "oak_pressure_plate",
+      "name": "Дубовая нажимная пластина",
+      "kind": "block"
+    },
+    {
+      "id": "oak_sapling",
+      "name": "Саженец дуба",
+      "kind": "block"
+    },
+    {
+      "id": "oak_shelf",
+      "name": "Дубовая полка",
+      "kind": "block"
+    },
+    {
+      "id": "oak_sign",
+      "name": "Дубовая табличка",
+      "kind": "block"
+    },
+    {
+      "id": "oak_slab",
+      "name": "Дубовая плита",
+      "kind": "block"
+    },
+    {
+      "id": "oak_stairs",
+      "name": "Дубовые ступеньки",
+      "kind": "block"
+    },
+    {
+      "id": "oak_trapdoor",
+      "name": "Дубовый люк",
+      "kind": "block"
+    },
+    {
+      "id": "oak_wood",
+      "name": "Дубовая древесина",
+      "kind": "block"
+    },
+    {
+      "id": "observer",
+      "name": "Наблюдатель",
+      "kind": "block"
+    },
+    {
+      "id": "obsidian",
+      "name": "Обсидиан",
+      "kind": "block"
+    },
+    {
+      "id": "ocean_monument_map",
+      "name": "Карта океанского монумента",
+      "kind": "item"
+    },
+    {
+      "id": "ocelot_spawn_egg",
+      "name": "Яйцо призыва оцелота",
+      "kind": "item"
+    },
+    {
+      "id": "ochre_froglight",
+      "name": "Охристая квампа",
+      "kind": "block"
+    },
+    {
+      "id": "ominous_bottle",
+      "name": "Зловещая бутылочка",
+      "kind": "item"
+    },
+    {
+      "id": "ominous_trial_key",
+      "name": "Зловещий ключ испытаний",
+      "kind": "item"
+    },
+    {
+      "id": "open_eyeblossom",
+      "name": "Раскрытая глазалия",
+      "kind": "block"
+    },
+    {
+      "id": "orange_banner",
+      "name": "Оранжевый флаг",
+      "kind": "block"
+    },
+    {
+      "id": "orange_bed",
+      "name": "Оранжевая кровать",
+      "kind": "block"
+    },
+    {
+      "id": "orange_bundle",
+      "name": "Оранжевый мешок",
+      "kind": "item"
+    },
+    {
+      "id": "orange_candle",
+      "name": "Оранжевая свеча",
+      "kind": "block"
+    },
+    {
+      "id": "orange_carpet",
+      "name": "Оранжевый ковёр",
+      "kind": "block"
+    },
+    {
+      "id": "orange_concrete",
+      "name": "Оранжевый бетон",
+      "kind": "block"
+    },
+    {
+      "id": "orange_concrete_powder",
+      "name": "Оранжевый сухой бетон",
+      "kind": "block"
+    },
+    {
+      "id": "orange_concrete_slab",
+      "name": "Оранжевая бетонная плита",
+      "kind": "block"
+    },
+    {
+      "id": "orange_concrete_stairs",
+      "name": "Оранжевые бетонные ступеньки",
+      "kind": "block"
+    },
+    {
+      "id": "orange_cushion",
+      "name": "Оранжевая подушка",
+      "kind": "item"
+    },
+    {
+      "id": "orange_dye",
+      "name": "Оранжевый краситель",
+      "kind": "item"
+    },
+    {
+      "id": "orange_glazed_terracotta",
+      "name": "Оранжевая глазурованная керамика",
+      "kind": "block"
+    },
+    {
+      "id": "orange_harness",
+      "name": "Оранжевая упряжь",
+      "kind": "item"
+    },
+    {
+      "id": "orange_poplar_leaves",
+      "name": "Оранжевые тополиные листья",
+      "kind": "block"
+    },
+    {
+      "id": "orange_shulker_box",
+      "name": "Оранжевый шалкеровый ящик",
+      "kind": "block"
+    },
+    {
+      "id": "orange_stained_glass",
+      "name": "Оранжевое стекло",
+      "kind": "block"
+    },
+    {
+      "id": "orange_stained_glass_pane",
+      "name": "Оранжевая стеклянная панель",
+      "kind": "block"
+    },
+    {
+      "id": "orange_terracotta",
+      "name": "Оранжевая керамика",
+      "kind": "block"
+    },
+    {
+      "id": "orange_tulip",
+      "name": "Оранжевый тюльпан",
+      "kind": "block"
+    },
+    {
+      "id": "orange_wool",
+      "name": "Оранжевая шерсть",
+      "kind": "block"
+    },
+    {
+      "id": "orange_wool_slab",
+      "name": "Оранжевая шерстяная плита",
+      "kind": "block"
+    },
+    {
+      "id": "orange_wool_stairs",
+      "name": "Оранжевые шерстяные ступеньки",
+      "kind": "block"
+    },
+    {
+      "id": "oxeye_daisy",
+      "name": "Ромашка",
+      "kind": "block"
+    },
+    {
+      "id": "oxidized_chiseled_copper",
+      "name": "Окисленный точёный медный блок",
+      "kind": "block"
+    },
+    {
+      "id": "oxidized_copper",
+      "name": "Окисленный медный блок",
+      "kind": "block"
+    },
+    {
+      "id": "oxidized_copper_bars",
+      "name": "Окисленные медные прутья",
+      "kind": "block"
+    },
+    {
+      "id": "oxidized_copper_bulb",
+      "name": "Окисленная медная лампа",
+      "kind": "block"
+    },
+    {
+      "id": "oxidized_copper_chain",
+      "name": "Окисленная медная цепь",
+      "kind": "block"
+    },
+    {
+      "id": "oxidized_copper_chest",
+      "name": "Окисленный медный сундук",
+      "kind": "block"
+    },
+    {
+      "id": "oxidized_copper_door",
+      "name": "Окисленная медная дверь",
+      "kind": "block"
+    },
+    {
+      "id": "oxidized_copper_golem_statue",
+      "name": "Окисленная статуя медного голема",
+      "kind": "block"
+    },
+    {
+      "id": "oxidized_copper_grate",
+      "name": "Окисленная медная решётка",
+      "kind": "block"
+    },
+    {
+      "id": "oxidized_copper_lantern",
+      "name": "Окисленный медный фонарь",
+      "kind": "block"
+    },
+    {
+      "id": "oxidized_copper_trapdoor",
+      "name": "Окисленный медный люк",
+      "kind": "block"
+    },
+    {
+      "id": "oxidized_cut_copper",
+      "name": "Окисленный резной медный блок",
+      "kind": "block"
+    },
+    {
+      "id": "oxidized_cut_copper_slab",
+      "name": "Окисленная резная медная плита",
+      "kind": "block"
+    },
+    {
+      "id": "oxidized_cut_copper_stairs",
+      "name": "Окисленные резные медные ступеньки",
+      "kind": "block"
+    },
+    {
+      "id": "oxidized_lightning_rod",
+      "name": "Окисленный громоотвод",
+      "kind": "block"
+    },
+    {
+      "id": "packed_ice",
+      "name": "Плотный лёд",
+      "kind": "block"
+    },
+    {
+      "id": "packed_mud",
+      "name": "Плотная грязь",
+      "kind": "block"
+    },
+    {
+      "id": "painting",
+      "name": "Картина",
+      "kind": "item"
+    },
+    {
+      "id": "pale_hanging_moss",
+      "name": "Свисающий бледный мох",
+      "kind": "block"
+    },
+    {
+      "id": "pale_moss_block",
+      "name": "Блок бледного мха",
+      "kind": "block"
+    },
+    {
+      "id": "pale_moss_carpet",
+      "name": "Бледный моховой ковёр",
+      "kind": "block"
+    },
+    {
+      "id": "pale_oak_boat",
+      "name": "Лодка из бледного дуба",
+      "kind": "item"
+    },
+    {
+      "id": "pale_oak_button",
+      "name": "Кнопка из бледного дуба",
+      "kind": "block"
+    },
+    {
+      "id": "pale_oak_chest_boat",
+      "name": "Грузовая лодка из бледного дуба",
+      "kind": "item"
+    },
+    {
+      "id": "pale_oak_door",
+      "name": "Дверь из бледного дуба",
+      "kind": "block"
+    },
+    {
+      "id": "pale_oak_fence",
+      "name": "Забор из бледного дуба",
+      "kind": "block"
+    },
+    {
+      "id": "pale_oak_fence_gate",
+      "name": "Ворота из бледного дуба",
+      "kind": "block"
+    },
+    {
+      "id": "pale_oak_hanging_sign",
+      "name": "Подвесная табличка из бледного дуба",
+      "kind": "block"
+    },
+    {
+      "id": "pale_oak_leaves",
+      "name": "Листья бледного дуба",
+      "kind": "block"
+    },
+    {
+      "id": "pale_oak_log",
+      "name": "Бревно бледного дуба",
+      "kind": "block"
+    },
+    {
+      "id": "pale_oak_planks",
+      "name": "Доски из бледного дуба",
+      "kind": "block"
+    },
+    {
+      "id": "pale_oak_pressure_plate",
+      "name": "Нажимная пластина из бледного дуба",
+      "kind": "block"
+    },
+    {
+      "id": "pale_oak_sapling",
+      "name": "Саженец бледного дуба",
+      "kind": "block"
+    },
+    {
+      "id": "pale_oak_shelf",
+      "name": "Полка из бледного дуба",
+      "kind": "block"
+    },
+    {
+      "id": "pale_oak_sign",
+      "name": "Табличка из бледного дуба",
+      "kind": "block"
+    },
+    {
+      "id": "pale_oak_slab",
+      "name": "Плита из бледного дуба",
+      "kind": "block"
+    },
+    {
+      "id": "pale_oak_stairs",
+      "name": "Ступеньки из бледного дуба",
+      "kind": "block"
+    },
+    {
+      "id": "pale_oak_trapdoor",
+      "name": "Люк из бледного дуба",
+      "kind": "block"
+    },
+    {
+      "id": "pale_oak_wood",
+      "name": "Древесина бледного дуба",
+      "kind": "block"
+    },
+    {
+      "id": "panda_spawn_egg",
+      "name": "Яйцо призыва панды",
+      "kind": "item"
+    },
+    {
+      "id": "paper",
+      "name": "Бумага",
+      "kind": "item"
+    },
+    {
+      "id": "parched_spawn_egg",
+      "name": "Яйцо призыва пустынника",
+      "kind": "item"
+    },
+    {
+      "id": "parrot_spawn_egg",
+      "name": "Яйцо призыва попугая",
+      "kind": "item"
+    },
+    {
+      "id": "pearlescent_froglight",
+      "name": "Перламутровая квампа",
+      "kind": "block"
+    },
+    {
+      "id": "peony",
+      "name": "Пион",
+      "kind": "block"
+    },
+    {
+      "id": "petrified_oak_slab",
+      "name": "Окаменевшая дубовая плита",
+      "kind": "block"
+    },
+    {
+      "id": "phantom_membrane",
+      "name": "Мембрана фантома",
+      "kind": "item"
+    },
+    {
+      "id": "phantom_spawn_egg",
+      "name": "Яйцо призыва фантома",
+      "kind": "item"
+    },
+    {
+      "id": "pig_spawn_egg",
+      "name": "Яйцо призыва свиньи",
+      "kind": "item"
+    },
+    {
+      "id": "piglin_banner_pattern",
+      "name": "Узор флага",
+      "kind": "item"
+    },
+    {
+      "id": "piglin_brute_spawn_egg",
+      "name": "Яйцо призыва брутального пиглина",
+      "kind": "item"
+    },
+    {
+      "id": "piglin_head",
+      "name": "Голова пиглина",
+      "kind": "block"
+    },
+    {
+      "id": "piglin_spawn_egg",
+      "name": "Яйцо призыва пиглина",
+      "kind": "item"
+    },
+    {
+      "id": "pillager_spawn_egg",
+      "name": "Яйцо призыва разбойника",
+      "kind": "item"
+    },
+    {
+      "id": "pink_banner",
+      "name": "Розовый флаг",
+      "kind": "block"
+    },
+    {
+      "id": "pink_bed",
+      "name": "Розовая кровать",
+      "kind": "block"
+    },
+    {
+      "id": "pink_bundle",
+      "name": "Розовый мешок",
+      "kind": "item"
+    },
+    {
+      "id": "pink_candle",
+      "name": "Розовая свеча",
+      "kind": "block"
+    },
+    {
+      "id": "pink_carpet",
+      "name": "Розовый ковёр",
+      "kind": "block"
+    },
+    {
+      "id": "pink_concrete",
+      "name": "Розовый бетон",
+      "kind": "block"
+    },
+    {
+      "id": "pink_concrete_powder",
+      "name": "Розовый сухой бетон",
+      "kind": "block"
+    },
+    {
+      "id": "pink_concrete_slab",
+      "name": "Розовая бетонная плита",
+      "kind": "block"
+    },
+    {
+      "id": "pink_concrete_stairs",
+      "name": "Розовые бетонные ступеньки",
+      "kind": "block"
+    },
+    {
+      "id": "pink_cushion",
+      "name": "Розовая подушка",
+      "kind": "item"
+    },
+    {
+      "id": "pink_dye",
+      "name": "Розовый краситель",
+      "kind": "item"
+    },
+    {
+      "id": "pink_glazed_terracotta",
+      "name": "Розовая глазурованная керамика",
+      "kind": "block"
+    },
+    {
+      "id": "pink_harness",
+      "name": "Розовая упряжь",
+      "kind": "item"
+    },
+    {
+      "id": "pink_petals",
+      "name": "Розовые лепестки",
+      "kind": "block"
+    },
+    {
+      "id": "pink_shulker_box",
+      "name": "Розовый шалкеровый ящик",
+      "kind": "block"
+    },
+    {
+      "id": "pink_stained_glass",
+      "name": "Розовое стекло",
+      "kind": "block"
+    },
+    {
+      "id": "pink_stained_glass_pane",
+      "name": "Розовая стеклянная панель",
+      "kind": "block"
+    },
+    {
+      "id": "pink_terracotta",
+      "name": "Розовая керамика",
+      "kind": "block"
+    },
+    {
+      "id": "pink_tulip",
+      "name": "Розовый тюльпан",
+      "kind": "block"
+    },
+    {
+      "id": "pink_wool",
+      "name": "Розовая шерсть",
+      "kind": "block"
+    },
+    {
+      "id": "pink_wool_slab",
+      "name": "Розовая шерстяная плита",
+      "kind": "block"
+    },
+    {
+      "id": "pink_wool_stairs",
+      "name": "Розовые шерстяные ступеньки",
+      "kind": "block"
+    },
+    {
+      "id": "piston",
+      "name": "Поршень",
+      "kind": "block"
+    },
+    {
+      "id": "pitcher_plant",
+      "name": "Кувшинница",
+      "kind": "block"
+    },
+    {
+      "id": "pitcher_pod",
+      "name": "Стручок кувшинницы",
+      "kind": "item"
+    },
+    {
+      "id": "plains_village_map",
+      "name": "Карта равнинной деревни",
+      "kind": "item"
+    },
+    {
+      "id": "player_head",
+      "name": "Голова игрока",
+      "kind": "block"
+    },
+    {
+      "id": "plenty_pottery_sherd",
+      "name": "Глиняный черепок «Изобилие»",
+      "kind": "item"
+    },
+    {
+      "id": "podzol",
+      "name": "Подзол",
+      "kind": "block"
+    },
+    {
+      "id": "pointed_dripstone",
+      "name": "Капельник",
+      "kind": "block"
+    },
+    {
+      "id": "poisonous_potato",
+      "name": "Ядовитый картофель",
+      "kind": "item"
+    },
+    {
+      "id": "polar_bear_spawn_egg",
+      "name": "Яйцо призыва белого медведя",
+      "kind": "item"
+    },
+    {
+      "id": "polished_andesite",
+      "name": "Полированный андезит",
+      "kind": "block"
+    },
+    {
+      "id": "polished_andesite_slab",
+      "name": "Плита из полированного андезита",
+      "kind": "block"
+    },
+    {
+      "id": "polished_andesite_stairs",
+      "name": "Ступеньки из полированного андезита",
+      "kind": "block"
+    },
+    {
+      "id": "polished_basalt",
+      "name": "Полированный базальт",
+      "kind": "block"
+    },
+    {
+      "id": "polished_blackstone",
+      "name": "Полированный чернит",
+      "kind": "block"
+    },
+    {
+      "id": "polished_blackstone_brick_slab",
+      "name": "Плита из полированно-чернитного кирпича",
+      "kind": "block"
+    },
+    {
+      "id": "polished_blackstone_brick_stairs",
+      "name": "Ступеньки из полированно-чернитного кирпича",
+      "kind": "block"
+    },
+    {
+      "id": "polished_blackstone_brick_wall",
+      "name": "Ограда из полированно-чернитного кирпича",
+      "kind": "block"
+    },
+    {
+      "id": "polished_blackstone_bricks",
+      "name": "Полированно-чернитные кирпичи",
+      "kind": "block"
+    },
+    {
+      "id": "polished_blackstone_button",
+      "name": "Кнопка из полированного чернита",
+      "kind": "block"
+    },
+    {
+      "id": "polished_blackstone_pressure_plate",
+      "name": "Нажимная пластина из полированного чернита",
+      "kind": "block"
+    },
+    {
+      "id": "polished_blackstone_slab",
+      "name": "Плита из полированного чернита",
+      "kind": "block"
+    },
+    {
+      "id": "polished_blackstone_stairs",
+      "name": "Ступеньки из полированного чернита",
+      "kind": "block"
+    },
+    {
+      "id": "polished_blackstone_wall",
+      "name": "Ограда из полированного чернита",
+      "kind": "block"
+    },
+    {
+      "id": "polished_cinnabar",
+      "name": "Полированная киноварь",
+      "kind": "block"
+    },
+    {
+      "id": "polished_cinnabar_slab",
+      "name": "Плита из полированной киновари",
+      "kind": "block"
+    },
+    {
+      "id": "polished_cinnabar_stairs",
+      "name": "Ступеньки из полированной киновари",
+      "kind": "block"
+    },
+    {
+      "id": "polished_cinnabar_wall",
+      "name": "Ограда из полированной киновари",
+      "kind": "block"
+    },
+    {
+      "id": "polished_deepslate",
+      "name": "Полированный глубинный сланец",
+      "kind": "block"
+    },
+    {
+      "id": "polished_deepslate_slab",
+      "name": "Плита из полированного глубинного сланца",
+      "kind": "block"
+    },
+    {
+      "id": "polished_deepslate_stairs",
+      "name": "Ступеньки из полированного глубинного сланца",
+      "kind": "block"
+    },
+    {
+      "id": "polished_deepslate_wall",
+      "name": "Ограда из полированного глубинного сланца",
+      "kind": "block"
+    },
+    {
+      "id": "polished_diorite",
+      "name": "Полированный диорит",
+      "kind": "block"
+    },
+    {
+      "id": "polished_diorite_slab",
+      "name": "Плита из полированного диорита",
+      "kind": "block"
+    },
+    {
+      "id": "polished_diorite_stairs",
+      "name": "Ступеньки из полированного диорита",
+      "kind": "block"
+    },
+    {
+      "id": "polished_granite",
+      "name": "Полированный гранит",
+      "kind": "block"
+    },
+    {
+      "id": "polished_granite_slab",
+      "name": "Плита из полированного гранита",
+      "kind": "block"
+    },
+    {
+      "id": "polished_granite_stairs",
+      "name": "Ступеньки из полированного гранита",
+      "kind": "block"
+    },
+    {
+      "id": "polished_sulfur",
+      "name": "Полированная сера",
+      "kind": "block"
+    },
+    {
+      "id": "polished_sulfur_slab",
+      "name": "Плита из полированной серы",
+      "kind": "block"
+    },
+    {
+      "id": "polished_sulfur_stairs",
+      "name": "Ступеньки из полированной серы",
+      "kind": "block"
+    },
+    {
+      "id": "polished_sulfur_wall",
+      "name": "Ограда из полированной серы",
+      "kind": "block"
+    },
+    {
+      "id": "polished_tuff",
+      "name": "Полированный туф",
+      "kind": "block"
+    },
+    {
+      "id": "polished_tuff_slab",
+      "name": "Плита из полированного туфа",
+      "kind": "block"
+    },
+    {
+      "id": "polished_tuff_stairs",
+      "name": "Ступеньки из полированного туфа",
+      "kind": "block"
+    },
+    {
+      "id": "polished_tuff_wall",
+      "name": "Ограда из полированного туфа",
+      "kind": "block"
+    },
+    {
+      "id": "poplar_boat",
+      "name": "Тополевая лодка",
+      "kind": "item"
+    },
+    {
+      "id": "poplar_button",
+      "name": "Тополевая кнопка",
+      "kind": "block"
+    },
+    {
+      "id": "poplar_chest_boat",
+      "name": "Тополевая грузовая лодка",
+      "kind": "item"
+    },
+    {
+      "id": "poplar_door",
+      "name": "Тополевая дверь",
+      "kind": "block"
+    },
+    {
+      "id": "poplar_fence",
+      "name": "Тополевый забор",
+      "kind": "block"
+    },
+    {
+      "id": "poplar_fence_gate",
+      "name": "Тополевые ворота",
+      "kind": "block"
+    },
+    {
+      "id": "poplar_hanging_sign",
+      "name": "Тополевая подвесная табличка",
+      "kind": "block"
+    },
+    {
+      "id": "poplar_log",
+      "name": "Тополевое бревно",
+      "kind": "block"
+    },
+    {
+      "id": "poplar_planks",
+      "name": "Тополевые доски",
+      "kind": "block"
+    },
+    {
+      "id": "poplar_pressure_plate",
+      "name": "Тополевая нажимная пластина",
+      "kind": "block"
+    },
+    {
+      "id": "poplar_sapling",
+      "name": "Саженец тополя",
+      "kind": "block"
+    },
+    {
+      "id": "poplar_shelf",
+      "name": "Тополевая полка",
+      "kind": "block"
+    },
+    {
+      "id": "poplar_sign",
+      "name": "Тополевая табличка",
+      "kind": "block"
+    },
+    {
+      "id": "poplar_slab",
+      "name": "Тополевая плита",
+      "kind": "block"
+    },
+    {
+      "id": "poplar_stairs",
+      "name": "Тополевые ступеньки",
+      "kind": "block"
+    },
+    {
+      "id": "poplar_trapdoor",
+      "name": "Тополевый люк",
+      "kind": "block"
+    },
+    {
+      "id": "poplar_wood",
+      "name": "Тополевая древесина",
+      "kind": "block"
+    },
+    {
+      "id": "popped_chorus_fruit",
+      "name": "Прожаренный плод хоруса",
+      "kind": "item"
+    },
+    {
+      "id": "poppy",
+      "name": "Мак",
+      "kind": "block"
+    },
+    {
+      "id": "porkchop",
+      "name": "Сырая свинина",
+      "kind": "item"
+    },
+    {
+      "id": "potato",
+      "name": "Картофель",
+      "kind": "item"
+    },
+    {
+      "id": "potent_sulfur",
+      "name": "Активная сера",
+      "kind": "block"
+    },
+    {
+      "id": "potion",
+      "name": "Зелье",
+      "kind": "item"
+    },
+    {
+      "id": "powder_snow_bucket",
+      "name": "Ведро с рыхлым снегом",
+      "kind": "item"
+    },
+    {
+      "id": "powered_rail",
+      "name": "Энергорельсы",
+      "kind": "block"
+    },
+    {
+      "id": "prismarine",
+      "name": "Призмарин",
+      "kind": "block"
+    },
+    {
+      "id": "prismarine_brick_slab",
+      "name": "Плита из призмаринового кирпича",
+      "kind": "block"
+    },
+    {
+      "id": "prismarine_brick_stairs",
+      "name": "Ступеньки из призмаринового кирпича",
+      "kind": "block"
+    },
+    {
+      "id": "prismarine_bricks",
+      "name": "Призмариновые кирпичи",
+      "kind": "block"
+    },
+    {
+      "id": "prismarine_crystals",
+      "name": "Кристалл призмарина",
+      "kind": "item"
+    },
+    {
+      "id": "prismarine_shard",
+      "name": "Осколок призмарина",
+      "kind": "item"
+    },
+    {
+      "id": "prismarine_slab",
+      "name": "Призмариновая плита",
+      "kind": "block"
+    },
+    {
+      "id": "prismarine_stairs",
+      "name": "Призмариновые ступеньки",
+      "kind": "block"
+    },
+    {
+      "id": "prismarine_wall",
+      "name": "Призмариновая ограда",
+      "kind": "block"
+    },
+    {
+      "id": "prize_pottery_sherd",
+      "name": "Глиняный черепок «Награда»",
+      "kind": "item"
+    },
+    {
+      "id": "pufferfish",
+      "name": "Иглобрюх",
+      "kind": "item"
+    },
+    {
+      "id": "pufferfish_bucket",
+      "name": "Иглобрюх в ведре",
+      "kind": "item"
+    },
+    {
+      "id": "pufferfish_spawn_egg",
+      "name": "Яйцо призыва иглобрюха",
+      "kind": "item"
+    },
+    {
+      "id": "pumpkin",
+      "name": "Тыква",
+      "kind": "block"
+    },
+    {
+      "id": "pumpkin_pie",
+      "name": "Тыквенный пирог",
+      "kind": "item"
+    },
+    {
+      "id": "pumpkin_seeds",
+      "name": "Семена тыквы",
+      "kind": "item"
+    },
+    {
+      "id": "purple_banner",
+      "name": "Фиолетовый флаг",
+      "kind": "block"
+    },
+    {
+      "id": "purple_bed",
+      "name": "Фиолетовая кровать",
+      "kind": "block"
+    },
+    {
+      "id": "purple_bundle",
+      "name": "Фиолетовый мешок",
+      "kind": "item"
+    },
+    {
+      "id": "purple_candle",
+      "name": "Фиолетовая свеча",
+      "kind": "block"
+    },
+    {
+      "id": "purple_carpet",
+      "name": "Фиолетовый ковёр",
+      "kind": "block"
+    },
+    {
+      "id": "purple_concrete",
+      "name": "Фиолетовый бетон",
+      "kind": "block"
+    },
+    {
+      "id": "purple_concrete_powder",
+      "name": "Фиолетовый сухой бетон",
+      "kind": "block"
+    },
+    {
+      "id": "purple_concrete_slab",
+      "name": "Фиолетовая бетонная плита",
+      "kind": "block"
+    },
+    {
+      "id": "purple_concrete_stairs",
+      "name": "Фиолетовые бетонные ступеньки",
+      "kind": "block"
+    },
+    {
+      "id": "purple_cushion",
+      "name": "Фиолетовая подушка",
+      "kind": "item"
+    },
+    {
+      "id": "purple_dye",
+      "name": "Фиолетовый краситель",
+      "kind": "item"
+    },
+    {
+      "id": "purple_glazed_terracotta",
+      "name": "Фиолетовая глазурованная керамика",
+      "kind": "block"
+    },
+    {
+      "id": "purple_harness",
+      "name": "Фиолетовая упряжь",
+      "kind": "item"
+    },
+    {
+      "id": "purple_shulker_box",
+      "name": "Фиолетовый шалкеровый ящик",
+      "kind": "block"
+    },
+    {
+      "id": "purple_stained_glass",
+      "name": "Фиолетовое стекло",
+      "kind": "block"
+    },
+    {
+      "id": "purple_stained_glass_pane",
+      "name": "Фиолетовая стеклянная панель",
+      "kind": "block"
+    },
+    {
+      "id": "purple_terracotta",
+      "name": "Фиолетовая керамика",
+      "kind": "block"
+    },
+    {
+      "id": "purple_wool",
+      "name": "Фиолетовая шерсть",
+      "kind": "block"
+    },
+    {
+      "id": "purple_wool_slab",
+      "name": "Фиолетовая шерстяная плита",
+      "kind": "block"
+    },
+    {
+      "id": "purple_wool_stairs",
+      "name": "Фиолетовые шерстяные ступеньки",
+      "kind": "block"
+    },
+    {
+      "id": "purpur_block",
+      "name": "Пурпур",
+      "kind": "block"
+    },
+    {
+      "id": "purpur_pillar",
+      "name": "Пурпуровый пилон",
+      "kind": "block"
+    },
+    {
+      "id": "purpur_slab",
+      "name": "Пурпуровая плита",
+      "kind": "block"
+    },
+    {
+      "id": "purpur_stairs",
+      "name": "Пурпуровые ступеньки",
+      "kind": "block"
+    },
+    {
+      "id": "quartz",
+      "name": "Незерский кварц",
+      "kind": "item"
+    },
+    {
+      "id": "quartz_block",
+      "name": "Кварцевый блок",
+      "kind": "block"
+    },
+    {
+      "id": "quartz_bricks",
+      "name": "Кварцевые кирпичи",
+      "kind": "block"
+    },
+    {
+      "id": "quartz_pillar",
+      "name": "Кварцевая колонна",
+      "kind": "block"
+    },
+    {
+      "id": "quartz_slab",
+      "name": "Кварцевая плита",
+      "kind": "block"
+    },
+    {
+      "id": "quartz_stairs",
+      "name": "Кварцевые ступеньки",
+      "kind": "block"
+    },
+    {
+      "id": "rabbit",
+      "name": "Сырая крольчатина",
+      "kind": "item"
+    },
+    {
+      "id": "rabbit_foot",
+      "name": "Кроличья лапка",
+      "kind": "item"
+    },
+    {
+      "id": "rabbit_hide",
+      "name": "Кроличья шкурка",
+      "kind": "item"
+    },
+    {
+      "id": "rabbit_spawn_egg",
+      "name": "Яйцо призыва кролика",
+      "kind": "item"
+    },
+    {
+      "id": "rabbit_stew",
+      "name": "Тушёный кролик",
+      "kind": "item"
+    },
+    {
+      "id": "rail",
+      "name": "Рельсы",
+      "kind": "block"
+    },
+    {
+      "id": "raiser_armor_trim_smithing_template",
+      "name": "Кузнечный шаблон",
+      "kind": "item"
+    },
+    {
+      "id": "ravager_spawn_egg",
+      "name": "Яйцо призыва разорителя",
+      "kind": "item"
+    },
+    {
+      "id": "raw_copper",
+      "name": "Рудная медь",
+      "kind": "item"
+    },
+    {
+      "id": "raw_copper_block",
+      "name": "Блок рудной меди",
+      "kind": "block"
+    },
+    {
+      "id": "raw_gold",
+      "name": "Рудное золото",
+      "kind": "item"
+    },
+    {
+      "id": "raw_gold_block",
+      "name": "Блок рудного золота",
+      "kind": "block"
+    },
+    {
+      "id": "raw_iron",
+      "name": "Рудное железо",
+      "kind": "item"
+    },
+    {
+      "id": "raw_iron_block",
+      "name": "Блок рудного железа",
+      "kind": "block"
+    },
+    {
+      "id": "recovery_compass",
+      "name": "Возвратный компас",
+      "kind": "item"
+    },
+    {
+      "id": "red_banner",
+      "name": "Красный флаг",
+      "kind": "block"
+    },
+    {
+      "id": "red_bed",
+      "name": "Красная кровать",
+      "kind": "block"
+    },
+    {
+      "id": "red_bundle",
+      "name": "Красный мешок",
+      "kind": "item"
+    },
+    {
+      "id": "red_candle",
+      "name": "Красная свеча",
+      "kind": "block"
+    },
+    {
+      "id": "red_carpet",
+      "name": "Красный ковёр",
+      "kind": "block"
+    },
+    {
+      "id": "red_concrete",
+      "name": "Красный бетон",
+      "kind": "block"
+    },
+    {
+      "id": "red_concrete_powder",
+      "name": "Красный сухой бетон",
+      "kind": "block"
+    },
+    {
+      "id": "red_concrete_slab",
+      "name": "Красная бетонная плита",
+      "kind": "block"
+    },
+    {
+      "id": "red_concrete_stairs",
+      "name": "Красные бетонные ступеньки",
+      "kind": "block"
+    },
+    {
+      "id": "red_cushion",
+      "name": "Красная подушка",
+      "kind": "item"
+    },
+    {
+      "id": "red_dye",
+      "name": "Красный краситель",
+      "kind": "item"
+    },
+    {
+      "id": "red_glazed_terracotta",
+      "name": "Красная глазурованная керамика",
+      "kind": "block"
+    },
+    {
+      "id": "red_harness",
+      "name": "Красная упряжь",
+      "kind": "item"
+    },
+    {
+      "id": "red_mushroom",
+      "name": "Красный гриб",
+      "kind": "block"
+    },
+    {
+      "id": "red_mushroom_block",
+      "name": "Блок красного гриба",
+      "kind": "block"
+    },
+    {
+      "id": "red_nether_brick_slab",
+      "name": "Плита из красного незерского кирпича",
+      "kind": "block"
+    },
+    {
+      "id": "red_nether_brick_stairs",
+      "name": "Ступеньки из красного незерского кирпича",
+      "kind": "block"
+    },
+    {
+      "id": "red_nether_brick_wall",
+      "name": "Ограда из красного незерского кирпича",
+      "kind": "block"
+    },
+    {
+      "id": "red_nether_bricks",
+      "name": "Красные незерские кирпичи",
+      "kind": "block"
+    },
+    {
+      "id": "red_poplar_leaves",
+      "name": "Красные тополиные листья",
+      "kind": "block"
+    },
+    {
+      "id": "red_sand",
+      "name": "Красный песок",
+      "kind": "block"
+    },
+    {
+      "id": "red_sandstone",
+      "name": "Красный песчаник",
+      "kind": "block"
+    },
+    {
+      "id": "red_sandstone_slab",
+      "name": "Плита из красного песчаника",
+      "kind": "block"
+    },
+    {
+      "id": "red_sandstone_stairs",
+      "name": "Ступеньки из красного песчаника",
+      "kind": "block"
+    },
+    {
+      "id": "red_sandstone_wall",
+      "name": "Ограда из красного песчаника",
+      "kind": "block"
+    },
+    {
+      "id": "red_shrub",
+      "name": "Красный куст",
+      "kind": "block"
+    },
+    {
+      "id": "red_shulker_box",
+      "name": "Красный шалкеровый ящик",
+      "kind": "block"
+    },
+    {
+      "id": "red_stained_glass",
+      "name": "Красное стекло",
+      "kind": "block"
+    },
+    {
+      "id": "red_stained_glass_pane",
+      "name": "Красная стеклянная панель",
+      "kind": "block"
+    },
+    {
+      "id": "red_terracotta",
+      "name": "Красная керамика",
+      "kind": "block"
+    },
+    {
+      "id": "red_tulip",
+      "name": "Красный тюльпан",
+      "kind": "block"
+    },
+    {
+      "id": "red_wool",
+      "name": "Красная шерсть",
+      "kind": "block"
+    },
+    {
+      "id": "red_wool_slab",
+      "name": "Красная шерстяная плита",
+      "kind": "block"
+    },
+    {
+      "id": "red_wool_stairs",
+      "name": "Красные шерстяные ступеньки",
+      "kind": "block"
+    },
+    {
+      "id": "redstone",
+      "name": "Редстоуновая пыль",
+      "kind": "item"
+    },
+    {
+      "id": "redstone_block",
+      "name": "Редстоуновый блок",
+      "kind": "block"
+    },
+    {
+      "id": "redstone_lamp",
+      "name": "Редстоуновая лампа",
+      "kind": "block"
+    },
+    {
+      "id": "redstone_ore",
+      "name": "Редстоуновая руда",
+      "kind": "block"
+    },
+    {
+      "id": "redstone_torch",
+      "name": "Редстоуновый факел",
+      "kind": "block"
+    },
+    {
+      "id": "reinforced_deepslate",
+      "name": "Укреплённый глубинный сланец",
+      "kind": "block"
+    },
+    {
+      "id": "repeater",
+      "name": "Редстоуновый повторитель",
+      "kind": "block"
+    },
+    {
+      "id": "repeating_command_block",
+      "name": "Повторяющий командный блок",
+      "kind": "block"
+    },
+    {
+      "id": "resin_block",
+      "name": "Смоляной блок",
+      "kind": "block"
+    },
+    {
+      "id": "resin_brick",
+      "name": "Смоляной кирпич",
+      "kind": "item"
+    },
+    {
+      "id": "resin_brick_slab",
+      "name": "Плита из смоляного кирпича",
+      "kind": "block"
+    },
+    {
+      "id": "resin_brick_stairs",
+      "name": "Ступеньки из смоляного кирпича",
+      "kind": "block"
+    },
+    {
+      "id": "resin_brick_wall",
+      "name": "Ограда из смоляного кирпича",
+      "kind": "block"
+    },
+    {
+      "id": "resin_bricks",
+      "name": "Смоляные кирпичи",
+      "kind": "block"
+    },
+    {
+      "id": "resin_clump",
+      "name": "Сгусток смолы",
+      "kind": "block"
+    },
+    {
+      "id": "respawn_anchor",
+      "name": "Якорь возрождения",
+      "kind": "block"
+    },
+    {
+      "id": "rib_armor_trim_smithing_template",
+      "name": "Кузнечный шаблон",
+      "kind": "item"
+    },
+    {
+      "id": "rooted_dirt",
+      "name": "Корнистая земля",
+      "kind": "block"
+    },
+    {
+      "id": "rose_bush",
+      "name": "Розовый куст",
+      "kind": "block"
+    },
+    {
+      "id": "rotten_flesh",
+      "name": "Гнилая плоть",
+      "kind": "item"
+    },
+    {
+      "id": "saddle",
+      "name": "Седло",
+      "kind": "item"
+    },
+    {
+      "id": "salmon",
+      "name": "Сырой лосось",
+      "kind": "item"
+    },
+    {
+      "id": "salmon_bucket",
+      "name": "Лосось в ведре",
+      "kind": "item"
+    },
+    {
+      "id": "salmon_spawn_egg",
+      "name": "Яйцо призыва лосося",
+      "kind": "item"
+    },
+    {
+      "id": "sand",
+      "name": "Песок",
+      "kind": "block"
+    },
+    {
+      "id": "sandstone",
+      "name": "Песчаник",
+      "kind": "block"
+    },
+    {
+      "id": "sandstone_slab",
+      "name": "Песчаниковая плита",
+      "kind": "block"
+    },
+    {
+      "id": "sandstone_stairs",
+      "name": "Песчаниковые ступеньки",
+      "kind": "block"
+    },
+    {
+      "id": "sandstone_wall",
+      "name": "Песчаниковая ограда",
+      "kind": "block"
+    },
+    {
+      "id": "savanna_village_map",
+      "name": "Карта саванной деревни",
+      "kind": "item"
+    },
+    {
+      "id": "scaffolding",
+      "name": "Подмостки",
+      "kind": "block"
+    },
+    {
+      "id": "scrape_pottery_sherd",
+      "name": "Глиняный черепок «Обтёсывание»",
+      "kind": "item"
+    },
+    {
+      "id": "sculk",
+      "name": "Скалк",
+      "kind": "block"
+    },
+    {
+      "id": "sculk_catalyst",
+      "name": "Скалковый катализатор",
+      "kind": "block"
+    },
+    {
+      "id": "sculk_sensor",
+      "name": "Скалковый сенсор",
+      "kind": "block"
+    },
+    {
+      "id": "sculk_shrieker",
+      "name": "Скалковый крикун",
+      "kind": "block"
+    },
+    {
+      "id": "sculk_vein",
+      "name": "Скалковая жила",
+      "kind": "block"
+    },
+    {
+      "id": "sea_lantern",
+      "name": "Морской фонарь",
+      "kind": "block"
+    },
+    {
+      "id": "sea_pickle",
+      "name": "Морской огурец",
+      "kind": "block"
+    },
+    {
+      "id": "seagrass",
+      "name": "Морская трава",
+      "kind": "block"
+    },
+    {
+      "id": "sentry_armor_trim_smithing_template",
+      "name": "Кузнечный шаблон",
+      "kind": "item"
+    },
+    {
+      "id": "shaper_armor_trim_smithing_template",
+      "name": "Кузнечный шаблон",
+      "kind": "item"
+    },
+    {
+      "id": "sheaf_pottery_sherd",
+      "name": "Глиняный черепок «Сноп»",
+      "kind": "item"
+    },
+    {
+      "id": "shears",
+      "name": "Ножницы",
+      "kind": "item"
+    },
+    {
+      "id": "sheep_spawn_egg",
+      "name": "Яйцо призыва овцы",
+      "kind": "item"
+    },
+    {
+      "id": "shelf_mushroom",
+      "name": "Трутовик",
+      "kind": "block"
+    },
+    {
+      "id": "shelter_pottery_sherd",
+      "name": "Глиняный черепок «Укрытие»",
+      "kind": "item"
+    },
+    {
+      "id": "shield",
+      "name": "Щит",
+      "kind": "item"
+    },
+    {
+      "id": "short_dry_grass",
+      "name": "Низкая сухая трава",
+      "kind": "block"
+    },
+    {
+      "id": "short_grass",
+      "name": "Низкая трава",
+      "kind": "block"
+    },
+    {
+      "id": "shroomlight",
+      "name": "Грибосвет",
+      "kind": "block"
+    },
+    {
+      "id": "shulker_box",
+      "name": "Шалкеровый ящик",
+      "kind": "block"
+    },
+    {
+      "id": "shulker_shell",
+      "name": "Панцирь шалкера",
+      "kind": "item"
+    },
+    {
+      "id": "shulker_spawn_egg",
+      "name": "Яйцо призыва шалкера",
+      "kind": "item"
+    },
+    {
+      "id": "silence_armor_trim_smithing_template",
+      "name": "Кузнечный шаблон",
+      "kind": "item"
+    },
+    {
+      "id": "silverfish_spawn_egg",
+      "name": "Яйцо призыва чешуйницы",
+      "kind": "item"
+    },
+    {
+      "id": "skeleton_horse_spawn_egg",
+      "name": "Яйцо призыва лошади-скелета",
+      "kind": "item"
+    },
+    {
+      "id": "skeleton_skull",
+      "name": "Череп",
+      "kind": "block"
+    },
+    {
+      "id": "skeleton_spawn_egg",
+      "name": "Яйцо призыва скелета",
+      "kind": "item"
+    },
+    {
+      "id": "skull_banner_pattern",
+      "name": "Узор флага",
+      "kind": "item"
+    },
+    {
+      "id": "skull_pottery_sherd",
+      "name": "Глиняный черепок «Череп»",
+      "kind": "item"
+    },
+    {
+      "id": "slime_ball",
+      "name": "Сгусток слизи",
+      "kind": "item"
+    },
+    {
+      "id": "slime_block",
+      "name": "Блок слизи",
+      "kind": "block"
+    },
+    {
+      "id": "slime_spawn_egg",
+      "name": "Яйцо призыва слизня",
+      "kind": "item"
+    },
+    {
+      "id": "small_amethyst_bud",
+      "name": "Малый аметистовый бутон",
+      "kind": "block"
+    },
+    {
+      "id": "small_dripleaf",
+      "name": "Маленькая бросянка",
+      "kind": "block"
+    },
+    {
+      "id": "smithing_table",
+      "name": "Стол кузнеца",
+      "kind": "block"
+    },
+    {
+      "id": "smoker",
+      "name": "Коптильня",
+      "kind": "block"
+    },
+    {
+      "id": "smooth_basalt",
+      "name": "Гладкий базальт",
+      "kind": "block"
+    },
+    {
+      "id": "smooth_quartz",
+      "name": "Гладкий кварц",
+      "kind": "block"
+    },
+    {
+      "id": "smooth_quartz_slab",
+      "name": "Плита из гладкого кварца",
+      "kind": "block"
+    },
+    {
+      "id": "smooth_quartz_stairs",
+      "name": "Ступеньки из гладкого кварца",
+      "kind": "block"
+    },
+    {
+      "id": "smooth_red_sandstone",
+      "name": "Гладкий красный песчаник",
+      "kind": "block"
+    },
+    {
+      "id": "smooth_red_sandstone_slab",
+      "name": "Плита из гладкого красного песчаника",
+      "kind": "block"
+    },
+    {
+      "id": "smooth_red_sandstone_stairs",
+      "name": "Ступеньки из гладкого красного песчаника",
+      "kind": "block"
+    },
+    {
+      "id": "smooth_sandstone",
+      "name": "Гладкий песчаник",
+      "kind": "block"
+    },
+    {
+      "id": "smooth_sandstone_slab",
+      "name": "Плита из гладкого песчаника",
+      "kind": "block"
+    },
+    {
+      "id": "smooth_sandstone_stairs",
+      "name": "Ступеньки из гладкого песчаника",
+      "kind": "block"
+    },
+    {
+      "id": "smooth_stone",
+      "name": "Гладкий камень",
+      "kind": "block"
+    },
+    {
+      "id": "smooth_stone_slab",
+      "name": "Плита из гладкого камня",
+      "kind": "block"
+    },
+    {
+      "id": "sniffer_egg",
+      "name": "Яйцо нюхача",
+      "kind": "block"
+    },
+    {
+      "id": "sniffer_spawn_egg",
+      "name": "Яйцо призыва нюхача",
+      "kind": "item"
+    },
+    {
+      "id": "snort_pottery_sherd",
+      "name": "Глиняный черепок «Шмыг»",
+      "kind": "item"
+    },
+    {
+      "id": "snout_armor_trim_smithing_template",
+      "name": "Кузнечный шаблон",
+      "kind": "item"
+    },
+    {
+      "id": "snow",
+      "name": "Снег",
+      "kind": "block"
+    },
+    {
+      "id": "snow_block",
+      "name": "Блок снега",
+      "kind": "block"
+    },
+    {
+      "id": "snow_golem_spawn_egg",
+      "name": "Яйцо призыва снежного голема",
+      "kind": "item"
+    },
+    {
+      "id": "snowball",
+      "name": "Снежок",
+      "kind": "item"
+    },
+    {
+      "id": "snowy_village_map",
+      "name": "Карта заснеженной деревни",
+      "kind": "item"
+    },
+    {
+      "id": "soul_campfire",
+      "name": "Костёр душ",
+      "kind": "block"
+    },
+    {
+      "id": "soul_lantern",
+      "name": "Фонарь душ",
+      "kind": "block"
+    },
+    {
+      "id": "soul_sand",
+      "name": "Песок душ",
+      "kind": "block"
+    },
+    {
+      "id": "soul_soil",
+      "name": "Почва душ",
+      "kind": "block"
+    },
+    {
+      "id": "soul_torch",
+      "name": "Факел душ",
+      "kind": "block"
+    },
+    {
+      "id": "spawner",
+      "name": "Рассадник монстров",
+      "kind": "block"
+    },
+    {
+      "id": "spectral_arrow",
+      "name": "Спектральная стрела",
+      "kind": "item"
+    },
+    {
+      "id": "spider_eye",
+      "name": "Паучий глаз",
+      "kind": "item"
+    },
+    {
+      "id": "spider_spawn_egg",
+      "name": "Яйцо призыва паука",
+      "kind": "item"
+    },
+    {
+      "id": "spire_armor_trim_smithing_template",
+      "name": "Кузнечный шаблон",
+      "kind": "item"
+    },
+    {
+      "id": "splash_potion",
+      "name": "Взрывное зелье",
+      "kind": "item"
+    },
+    {
+      "id": "sponge",
+      "name": "Губка",
+      "kind": "block"
+    },
+    {
+      "id": "spore_blossom",
+      "name": "Спороцвет",
+      "kind": "block"
+    },
+    {
+      "id": "spruce_boat",
+      "name": "Еловая лодка",
+      "kind": "item"
+    },
+    {
+      "id": "spruce_button",
+      "name": "Еловая кнопка",
+      "kind": "block"
+    },
+    {
+      "id": "spruce_chest_boat",
+      "name": "Еловая грузовая лодка",
+      "kind": "item"
+    },
+    {
+      "id": "spruce_door",
+      "name": "Еловая дверь",
+      "kind": "block"
+    },
+    {
+      "id": "spruce_fence",
+      "name": "Еловый забор",
+      "kind": "block"
+    },
+    {
+      "id": "spruce_fence_gate",
+      "name": "Еловые ворота",
+      "kind": "block"
+    },
+    {
+      "id": "spruce_hanging_sign",
+      "name": "Еловая подвесная табличка",
+      "kind": "block"
+    },
+    {
+      "id": "spruce_leaves",
+      "name": "Хвоя",
+      "kind": "block"
+    },
+    {
+      "id": "spruce_log",
+      "name": "Еловое бревно",
+      "kind": "block"
+    },
+    {
+      "id": "spruce_planks",
+      "name": "Еловые доски",
+      "kind": "block"
+    },
+    {
+      "id": "spruce_pressure_plate",
+      "name": "Еловая нажимная пластина",
+      "kind": "block"
+    },
+    {
+      "id": "spruce_sapling",
+      "name": "Саженец ели",
+      "kind": "block"
+    },
+    {
+      "id": "spruce_shelf",
+      "name": "Еловая полка",
+      "kind": "block"
+    },
+    {
+      "id": "spruce_sign",
+      "name": "Еловая табличка",
+      "kind": "block"
+    },
+    {
+      "id": "spruce_slab",
+      "name": "Еловая плита",
+      "kind": "block"
+    },
+    {
+      "id": "spruce_stairs",
+      "name": "Еловые ступеньки",
+      "kind": "block"
+    },
+    {
+      "id": "spruce_trapdoor",
+      "name": "Еловый люк",
+      "kind": "block"
+    },
+    {
+      "id": "spruce_wood",
+      "name": "Еловая древесина",
+      "kind": "block"
+    },
+    {
+      "id": "spyglass",
+      "name": "Подзорная труба",
+      "kind": "item"
+    },
+    {
+      "id": "squid_spawn_egg",
+      "name": "Яйцо призыва спрута",
+      "kind": "item"
+    },
+    {
+      "id": "stick",
+      "name": "Палка",
+      "kind": "item"
+    },
+    {
+      "id": "sticky_piston",
+      "name": "Липкий поршень",
+      "kind": "block"
+    },
+    {
+      "id": "stone",
+      "name": "Камень",
+      "kind": "block"
+    },
+    {
+      "id": "stone_axe",
+      "name": "Каменный топор",
+      "kind": "item"
+    },
+    {
+      "id": "stone_brick_slab",
+      "name": "Плита из каменного кирпича",
+      "kind": "block"
+    },
+    {
+      "id": "stone_brick_stairs",
+      "name": "Ступеньки из каменного кирпича",
+      "kind": "block"
+    },
+    {
+      "id": "stone_brick_wall",
+      "name": "Ограда из каменного кирпича",
+      "kind": "block"
+    },
+    {
+      "id": "stone_bricks",
+      "name": "Каменные кирпичи",
+      "kind": "block"
+    },
+    {
+      "id": "stone_button",
+      "name": "Каменная кнопка",
+      "kind": "block"
+    },
+    {
+      "id": "stone_hoe",
+      "name": "Каменная мотыга",
+      "kind": "item"
+    },
+    {
+      "id": "stone_pickaxe",
+      "name": "Каменная кирка",
+      "kind": "item"
+    },
+    {
+      "id": "stone_pressure_plate",
+      "name": "Каменная нажимная пластина",
+      "kind": "block"
+    },
+    {
+      "id": "stone_shovel",
+      "name": "Каменная лопата",
+      "kind": "item"
+    },
+    {
+      "id": "stone_slab",
+      "name": "Каменная плита",
+      "kind": "block"
+    },
+    {
+      "id": "stone_spear",
+      "name": "Каменное копьё",
+      "kind": "item"
+    },
+    {
+      "id": "stone_stairs",
+      "name": "Каменные ступеньки",
+      "kind": "block"
+    },
+    {
+      "id": "stone_sword",
+      "name": "Каменный меч",
+      "kind": "item"
+    },
+    {
+      "id": "stonecutter",
+      "name": "Камнерез",
+      "kind": "block"
+    },
+    {
+      "id": "straw_bed",
+      "name": "Соломенная кровать",
+      "kind": "block"
+    },
+    {
+      "id": "stray_spawn_egg",
+      "name": "Яйцо призыва зимогора",
+      "kind": "item"
+    },
+    {
+      "id": "strider_spawn_egg",
+      "name": "Яйцо призыва лавомерки",
+      "kind": "item"
+    },
+    {
+      "id": "string",
+      "name": "Нить",
+      "kind": "item"
+    },
+    {
+      "id": "stripped_acacia_log",
+      "name": "Обтёсанное акациевое бревно",
+      "kind": "block"
+    },
+    {
+      "id": "stripped_acacia_wood",
+      "name": "Обтёсанная акациевая древесина",
+      "kind": "block"
+    },
+    {
+      "id": "stripped_bamboo_block",
+      "name": "Блок обтёсанного бамбука",
+      "kind": "block"
+    },
+    {
+      "id": "stripped_birch_log",
+      "name": "Обтёсанное берёзовое бревно",
+      "kind": "block"
+    },
+    {
+      "id": "stripped_birch_wood",
+      "name": "Обтёсанная берёзовая древесина",
+      "kind": "block"
+    },
+    {
+      "id": "stripped_cherry_log",
+      "name": "Обтёсанное вишнёвое бревно",
+      "kind": "block"
+    },
+    {
+      "id": "stripped_cherry_wood",
+      "name": "Обтёсанная вишнёвая древесина",
+      "kind": "block"
+    },
+    {
+      "id": "stripped_crimson_hyphae",
+      "name": "Очищенные багровые гифы",
+      "kind": "block"
+    },
+    {
+      "id": "stripped_crimson_stem",
+      "name": "Очищенная багровая ножка",
+      "kind": "block"
+    },
+    {
+      "id": "stripped_dark_oak_log",
+      "name": "Обтёсанное бревно тёмного дуба",
+      "kind": "block"
+    },
+    {
+      "id": "stripped_dark_oak_wood",
+      "name": "Обтёсанная древесина тёмного дуба",
+      "kind": "block"
+    },
+    {
+      "id": "stripped_jungle_log",
+      "name": "Обтёсанное бревно джунглевого дерева",
+      "kind": "block"
+    },
+    {
+      "id": "stripped_jungle_wood",
+      "name": "Обтёсанная древесина джунглевого дерева",
+      "kind": "block"
+    },
+    {
+      "id": "stripped_mangrove_log",
+      "name": "Обтёсанное мангровое бревно",
+      "kind": "block"
+    },
+    {
+      "id": "stripped_mangrove_wood",
+      "name": "Обтёсанная мангровая древесина",
+      "kind": "block"
+    },
+    {
+      "id": "stripped_oak_log",
+      "name": "Обтёсанное дубовое бревно",
+      "kind": "block"
+    },
+    {
+      "id": "stripped_oak_wood",
+      "name": "Обтёсанная дубовая древесина",
+      "kind": "block"
+    },
+    {
+      "id": "stripped_pale_oak_log",
+      "name": "Обтёсанное бревно бледного дуба",
+      "kind": "block"
+    },
+    {
+      "id": "stripped_pale_oak_wood",
+      "name": "Обтёсанная древесина бледного дуба",
+      "kind": "block"
+    },
+    {
+      "id": "stripped_poplar_log",
+      "name": "Обтёсанное тополевое бревно",
+      "kind": "block"
+    },
+    {
+      "id": "stripped_poplar_wood",
+      "name": "Обтёсанная тополевая древесина",
+      "kind": "block"
+    },
+    {
+      "id": "stripped_spruce_log",
+      "name": "Обтёсанное еловое бревно",
+      "kind": "block"
+    },
+    {
+      "id": "stripped_spruce_wood",
+      "name": "Обтёсанная еловая древесина",
+      "kind": "block"
+    },
+    {
+      "id": "stripped_warped_hyphae",
+      "name": "Очищенные искажённые гифы",
+      "kind": "block"
+    },
+    {
+      "id": "stripped_warped_stem",
+      "name": "Очищенная искажённая ножка",
+      "kind": "block"
+    },
+    {
+      "id": "structure_block",
+      "name": "Блок-конструктор",
+      "kind": "block"
+    },
+    {
+      "id": "structure_void",
+      "name": "Пустой блок",
+      "kind": "block"
+    },
+    {
+      "id": "sugar",
+      "name": "Сахар",
+      "kind": "item"
+    },
+    {
+      "id": "sugar_cane",
+      "name": "Сахарный тростник",
+      "kind": "block"
+    },
+    {
+      "id": "sulfur",
+      "name": "Сера",
+      "kind": "block"
+    },
+    {
+      "id": "sulfur_brick_slab",
+      "name": "Плита из серного кирпича",
+      "kind": "block"
+    },
+    {
+      "id": "sulfur_brick_stairs",
+      "name": "Ступеньки из серного кирпича",
+      "kind": "block"
+    },
+    {
+      "id": "sulfur_brick_wall",
+      "name": "Ограда из серного кирпича",
+      "kind": "block"
+    },
+    {
+      "id": "sulfur_bricks",
+      "name": "Серные кирпичи",
+      "kind": "block"
+    },
+    {
+      "id": "sulfur_cube_bucket",
+      "name": "Серный куб в ведре",
+      "kind": "item"
+    },
+    {
+      "id": "sulfur_cube_spawn_egg",
+      "name": "Яйцо призыва серного куба",
+      "kind": "item"
+    },
+    {
+      "id": "sulfur_slab",
+      "name": "Серная плита",
+      "kind": "block"
+    },
+    {
+      "id": "sulfur_spike",
+      "name": "Серный шип",
+      "kind": "block"
+    },
+    {
+      "id": "sulfur_stairs",
+      "name": "Серные ступеньки",
+      "kind": "block"
+    },
+    {
+      "id": "sulfur_wall",
+      "name": "Серная ограда",
+      "kind": "block"
+    },
+    {
+      "id": "sunflower",
+      "name": "Подсолнух",
+      "kind": "block"
+    },
+    {
+      "id": "suspicious_gravel",
+      "name": "Подозрительный гравий",
+      "kind": "block"
+    },
+    {
+      "id": "suspicious_sand",
+      "name": "Подозрительный песок",
+      "kind": "block"
+    },
+    {
+      "id": "suspicious_stew",
+      "name": "Загадочное рагу",
+      "kind": "item"
+    },
+    {
+      "id": "swamp_hut_map",
+      "name": "Карта болотной хижины",
+      "kind": "item"
+    },
+    {
+      "id": "sweet_berries",
+      "name": "Сладкие ягоды",
+      "kind": "item"
+    },
+    {
+      "id": "tadpole_bucket",
+      "name": "Головастик в ведре",
+      "kind": "item"
+    },
+    {
+      "id": "tadpole_spawn_egg",
+      "name": "Яйцо призыва головастика",
+      "kind": "item"
+    },
+    {
+      "id": "taiga_village_map",
+      "name": "Карта таёжной деревни",
+      "kind": "item"
+    },
+    {
+      "id": "tall_dry_grass",
+      "name": "Высокая сухая трава",
+      "kind": "block"
+    },
+    {
+      "id": "tall_grass",
+      "name": "Высокая трава",
+      "kind": "block"
+    },
+    {
+      "id": "target",
+      "name": "Мишень",
+      "kind": "block"
+    },
+    {
+      "id": "terracotta",
+      "name": "Терракота",
+      "kind": "block"
+    },
+    {
+      "id": "test_block",
+      "name": "Блок-тестер",
+      "kind": "block"
+    },
+    {
+      "id": "test_instance_block",
+      "name": "Блок-тестер экземпляра",
+      "kind": "block"
+    },
+    {
+      "id": "tide_armor_trim_smithing_template",
+      "name": "Кузнечный шаблон",
+      "kind": "item"
+    },
+    {
+      "id": "tinted_glass",
+      "name": "Тонированное стекло",
+      "kind": "block"
+    },
+    {
+      "id": "tipped_arrow",
+      "name": "Обработанная стрела",
+      "kind": "item"
+    },
+    {
+      "id": "tnt",
+      "name": "Динамит",
+      "kind": "block"
+    },
+    {
+      "id": "tnt_minecart",
+      "name": "Вагонетка с динамитом",
+      "kind": "item"
+    },
+    {
+      "id": "torch",
+      "name": "Факел",
+      "kind": "block"
+    },
+    {
+      "id": "torchflower",
+      "name": "Факельник",
+      "kind": "block"
+    },
+    {
+      "id": "torchflower_seeds",
+      "name": "Семена факельника",
+      "kind": "item"
+    },
+    {
+      "id": "totem_of_undying",
+      "name": "Тотем бессмертия",
+      "kind": "item"
+    },
+    {
+      "id": "trader_llama_spawn_egg",
+      "name": "Яйцо призыва ламы торговца",
+      "kind": "item"
+    },
+    {
+      "id": "trapped_chest",
+      "name": "Сундук-ловушка",
+      "kind": "block"
+    },
+    {
+      "id": "trial_key",
+      "name": "Ключ испытаний",
+      "kind": "item"
+    },
+    {
+      "id": "trial_spawner",
+      "name": "Рассадник испытаний",
+      "kind": "block"
+    },
+    {
+      "id": "trident",
+      "name": "Трезубец",
+      "kind": "item"
+    },
+    {
+      "id": "tripwire_hook",
+      "name": "Крюк",
+      "kind": "block"
+    },
+    {
+      "id": "tropical_fish",
+      "name": "Тропическая рыба",
+      "kind": "item"
+    },
+    {
+      "id": "tropical_fish_bucket",
+      "name": "Тропическая рыба в ведре",
+      "kind": "item"
+    },
+    {
+      "id": "tropical_fish_spawn_egg",
+      "name": "Яйцо призыва тропической рыбы",
+      "kind": "item"
+    },
+    {
+      "id": "tube_coral",
+      "name": "Трубчатый коралл",
+      "kind": "block"
+    },
+    {
+      "id": "tube_coral_block",
+      "name": "Блок трубчатого коралла",
+      "kind": "block"
+    },
+    {
+      "id": "tube_coral_fan",
+      "name": "Веерный трубчатый коралл",
+      "kind": "block"
+    },
+    {
+      "id": "tuff",
+      "name": "Туф",
+      "kind": "block"
+    },
+    {
+      "id": "tuff_brick_slab",
+      "name": "Плита из туфового кирпича",
+      "kind": "block"
+    },
+    {
+      "id": "tuff_brick_stairs",
+      "name": "Ступеньки из туфового кирпича",
+      "kind": "block"
+    },
+    {
+      "id": "tuff_brick_wall",
+      "name": "Ограда из туфового кирпича",
+      "kind": "block"
+    },
+    {
+      "id": "tuff_bricks",
+      "name": "Туфовые кирпичи",
+      "kind": "block"
+    },
+    {
+      "id": "tuff_slab",
+      "name": "Туфовая плита",
+      "kind": "block"
+    },
+    {
+      "id": "tuff_stairs",
+      "name": "Туфовые ступеньки",
+      "kind": "block"
+    },
+    {
+      "id": "tuff_wall",
+      "name": "Туфовая ограда",
+      "kind": "block"
+    },
+    {
+      "id": "turtle_egg",
+      "name": "Черепашье яйцо",
+      "kind": "block"
+    },
+    {
+      "id": "turtle_helmet",
+      "name": "Черепаший панцирь",
+      "kind": "item"
+    },
+    {
+      "id": "turtle_scute",
+      "name": "Черепаший щиток",
+      "kind": "item"
+    },
+    {
+      "id": "turtle_spawn_egg",
+      "name": "Яйцо призыва черепахи",
+      "kind": "item"
+    },
+    {
+      "id": "twisting_vines",
+      "name": "Вьющаяся лоза",
+      "kind": "block"
+    },
+    {
+      "id": "vault",
+      "name": "Хранилище",
+      "kind": "block"
+    },
+    {
+      "id": "verdant_froglight",
+      "name": "Малахитовая квампа",
+      "kind": "block"
+    },
+    {
+      "id": "vex_armor_trim_smithing_template",
+      "name": "Кузнечный шаблон",
+      "kind": "item"
+    },
+    {
+      "id": "vex_spawn_egg",
+      "name": "Яйцо призыва вредины",
+      "kind": "item"
+    },
+    {
+      "id": "villager_spawn_egg",
+      "name": "Яйцо призыва крестьянина",
+      "kind": "item"
+    },
+    {
+      "id": "vindicator_spawn_egg",
+      "name": "Яйцо призыва поборника",
+      "kind": "item"
+    },
+    {
+      "id": "vine",
+      "name": "Лианы",
+      "kind": "block"
+    },
+    {
+      "id": "wandering_trader_spawn_egg",
+      "name": "Яйцо призыва странствующего торговца",
+      "kind": "item"
+    },
+    {
+      "id": "ward_armor_trim_smithing_template",
+      "name": "Кузнечный шаблон",
+      "kind": "item"
+    },
+    {
+      "id": "warden_spawn_egg",
+      "name": "Яйцо призыва хранителя",
+      "kind": "item"
+    },
+    {
+      "id": "warm_ocean_ruins_map",
+      "name": "Карта руин в тёплом океане",
+      "kind": "item"
+    },
+    {
+      "id": "warped_button",
+      "name": "Искажённая кнопка",
+      "kind": "block"
+    },
+    {
+      "id": "warped_door",
+      "name": "Искажённая дверь",
+      "kind": "block"
+    },
+    {
+      "id": "warped_fence",
+      "name": "Искажённый забор",
+      "kind": "block"
+    },
+    {
+      "id": "warped_fence_gate",
+      "name": "Искажённые ворота",
+      "kind": "block"
+    },
+    {
+      "id": "warped_fungus",
+      "name": "Искажённый гриб",
+      "kind": "block"
+    },
+    {
+      "id": "warped_fungus_on_a_stick",
+      "name": "Удочка с искажённым грибом",
+      "kind": "item"
+    },
+    {
+      "id": "warped_hanging_sign",
+      "name": "Искажённая подвесная табличка",
+      "kind": "block"
+    },
+    {
+      "id": "warped_hyphae",
+      "name": "Искажённые гифы",
+      "kind": "block"
+    },
+    {
+      "id": "warped_nylium",
+      "name": "Искажённый нилий",
+      "kind": "block"
+    },
+    {
+      "id": "warped_planks",
+      "name": "Искажённые доски",
+      "kind": "block"
+    },
+    {
+      "id": "warped_pressure_plate",
+      "name": "Искажённая нажимная пластина",
+      "kind": "block"
+    },
+    {
+      "id": "warped_roots",
+      "name": "Искажённые корни",
+      "kind": "block"
+    },
+    {
+      "id": "warped_shelf",
+      "name": "Искажённая полка",
+      "kind": "block"
+    },
+    {
+      "id": "warped_sign",
+      "name": "Искажённая табличка",
+      "kind": "block"
+    },
+    {
+      "id": "warped_slab",
+      "name": "Искажённая плита",
+      "kind": "block"
+    },
+    {
+      "id": "warped_stairs",
+      "name": "Искажённые ступеньки",
+      "kind": "block"
+    },
+    {
+      "id": "warped_stem",
+      "name": "Искажённая ножка",
+      "kind": "block"
+    },
+    {
+      "id": "warped_trapdoor",
+      "name": "Искажённый люк",
+      "kind": "block"
+    },
+    {
+      "id": "warped_wart_block",
+      "name": "Блок искажённого нароста",
+      "kind": "block"
+    },
+    {
+      "id": "water_bucket",
+      "name": "Ведро воды",
+      "kind": "item"
+    },
+    {
+      "id": "waxed_chiseled_copper",
+      "name": "Вощёный точёный медный блок",
+      "kind": "block"
+    },
+    {
+      "id": "waxed_copper_bars",
+      "name": "Вощёные медные прутья",
+      "kind": "block"
+    },
+    {
+      "id": "waxed_copper_block",
+      "name": "Вощёный медный блок",
+      "kind": "block"
+    },
+    {
+      "id": "waxed_copper_bulb",
+      "name": "Вощёная медная лампа",
+      "kind": "block"
+    },
+    {
+      "id": "waxed_copper_chain",
+      "name": "Вощёная медная цепь",
+      "kind": "block"
+    },
+    {
+      "id": "waxed_copper_chest",
+      "name": "Вощёный медный сундук",
+      "kind": "block"
+    },
+    {
+      "id": "waxed_copper_door",
+      "name": "Вощёная медная дверь",
+      "kind": "block"
+    },
+    {
+      "id": "waxed_copper_golem_statue",
+      "name": "Вощёная статуя медного голема",
+      "kind": "block"
+    },
+    {
+      "id": "waxed_copper_grate",
+      "name": "Вощёная медная решётка",
+      "kind": "block"
+    },
+    {
+      "id": "waxed_copper_lantern",
+      "name": "Вощёный медный фонарь",
+      "kind": "block"
+    },
+    {
+      "id": "waxed_copper_trapdoor",
+      "name": "Вощёный медный люк",
+      "kind": "block"
+    },
+    {
+      "id": "waxed_cut_copper",
+      "name": "Вощёный резной медный блок",
+      "kind": "block"
+    },
+    {
+      "id": "waxed_cut_copper_slab",
+      "name": "Вощёная резная медная плита",
+      "kind": "block"
+    },
+    {
+      "id": "waxed_cut_copper_stairs",
+      "name": "Вощёные резные медные ступеньки",
+      "kind": "block"
+    },
+    {
+      "id": "waxed_exposed_chiseled_copper",
+      "name": "Вощёный потемневший точёный медный блок",
+      "kind": "block"
+    },
+    {
+      "id": "waxed_exposed_copper",
+      "name": "Вощёный потемневший медный блок",
+      "kind": "block"
+    },
+    {
+      "id": "waxed_exposed_copper_bars",
+      "name": "Вощёные потемневшие медные прутья",
+      "kind": "block"
+    },
+    {
+      "id": "waxed_exposed_copper_bulb",
+      "name": "Вощёная потемневшая медная лампа",
+      "kind": "block"
+    },
+    {
+      "id": "waxed_exposed_copper_chain",
+      "name": "Вощёная потемневшая медная цепь",
+      "kind": "block"
+    },
+    {
+      "id": "waxed_exposed_copper_chest",
+      "name": "Вощёный потемневший медный сундук",
+      "kind": "block"
+    },
+    {
+      "id": "waxed_exposed_copper_door",
+      "name": "Вощёная потемневшая медная дверь",
+      "kind": "block"
+    },
+    {
+      "id": "waxed_exposed_copper_golem_statue",
+      "name": "Вощёная потемневшая статуя медного голема",
+      "kind": "block"
+    },
+    {
+      "id": "waxed_exposed_copper_grate",
+      "name": "Вощёная потемневшая медная решётка",
+      "kind": "block"
+    },
+    {
+      "id": "waxed_exposed_copper_lantern",
+      "name": "Вощёный потемневший медный фонарь",
+      "kind": "block"
+    },
+    {
+      "id": "waxed_exposed_copper_trapdoor",
+      "name": "Вощёный потемневший медный люк",
+      "kind": "block"
+    },
+    {
+      "id": "waxed_exposed_cut_copper",
+      "name": "Вощёный потемневший резной медный блок",
+      "kind": "block"
+    },
+    {
+      "id": "waxed_exposed_cut_copper_slab",
+      "name": "Вощёная потемневшая резная медная плита",
+      "kind": "block"
+    },
+    {
+      "id": "waxed_exposed_cut_copper_stairs",
+      "name": "Вощёные потемневшие резные медные ступеньки",
+      "kind": "block"
+    },
+    {
+      "id": "waxed_exposed_lightning_rod",
+      "name": "Вощёный потемневший громоотвод",
+      "kind": "block"
+    },
+    {
+      "id": "waxed_lightning_rod",
+      "name": "Вощёный громоотвод",
+      "kind": "block"
+    },
+    {
+      "id": "waxed_oxidized_chiseled_copper",
+      "name": "Вощёный окисленный точёный медный блок",
+      "kind": "block"
+    },
+    {
+      "id": "waxed_oxidized_copper",
+      "name": "Вощёный окисленный медный блок",
+      "kind": "block"
+    },
+    {
+      "id": "waxed_oxidized_copper_bars",
+      "name": "Вощёные окисленные медные прутья",
+      "kind": "block"
+    },
+    {
+      "id": "waxed_oxidized_copper_bulb",
+      "name": "Вощёная окисленная медная лампа",
+      "kind": "block"
+    },
+    {
+      "id": "waxed_oxidized_copper_chain",
+      "name": "Вощёная окисленная медная цепь",
+      "kind": "block"
+    },
+    {
+      "id": "waxed_oxidized_copper_chest",
+      "name": "Вощёный окисленный медный сундук",
+      "kind": "block"
+    },
+    {
+      "id": "waxed_oxidized_copper_door",
+      "name": "Вощёная окисленная медная дверь",
+      "kind": "block"
+    },
+    {
+      "id": "waxed_oxidized_copper_golem_statue",
+      "name": "Вощёная окисленная статуя медного голема",
+      "kind": "block"
+    },
+    {
+      "id": "waxed_oxidized_copper_grate",
+      "name": "Вощёная окисленная медная решётка",
+      "kind": "block"
+    },
+    {
+      "id": "waxed_oxidized_copper_lantern",
+      "name": "Вощёный окисленный медный фонарь",
+      "kind": "block"
+    },
+    {
+      "id": "waxed_oxidized_copper_trapdoor",
+      "name": "Вощёный окисленный медный люк",
+      "kind": "block"
+    },
+    {
+      "id": "waxed_oxidized_cut_copper",
+      "name": "Вощёный окисленный резной медный блок",
+      "kind": "block"
+    },
+    {
+      "id": "waxed_oxidized_cut_copper_slab",
+      "name": "Вощёная окисленная резная медная плита",
+      "kind": "block"
+    },
+    {
+      "id": "waxed_oxidized_cut_copper_stairs",
+      "name": "Вощёные окисленные резные медные ступеньки",
+      "kind": "block"
+    },
+    {
+      "id": "waxed_oxidized_lightning_rod",
+      "name": "Вощёный окисленный громоотвод",
+      "kind": "block"
+    },
+    {
+      "id": "waxed_weathered_chiseled_copper",
+      "name": "Вощёный состаренный точёный медный блок",
+      "kind": "block"
+    },
+    {
+      "id": "waxed_weathered_copper",
+      "name": "Вощёный состаренный медный блок",
+      "kind": "block"
+    },
+    {
+      "id": "waxed_weathered_copper_bars",
+      "name": "Вощёные состаренные медные прутья",
+      "kind": "block"
+    },
+    {
+      "id": "waxed_weathered_copper_bulb",
+      "name": "Вощёная состаренная медная лампа",
+      "kind": "block"
+    },
+    {
+      "id": "waxed_weathered_copper_chain",
+      "name": "Вощёная состаренная медная цепь",
+      "kind": "block"
+    },
+    {
+      "id": "waxed_weathered_copper_chest",
+      "name": "Вощёный состаренный медный сундук",
+      "kind": "block"
+    },
+    {
+      "id": "waxed_weathered_copper_door",
+      "name": "Вощёная состаренная медная дверь",
+      "kind": "block"
+    },
+    {
+      "id": "waxed_weathered_copper_golem_statue",
+      "name": "Вощёная состаренная статуя медного голема",
+      "kind": "block"
+    },
+    {
+      "id": "waxed_weathered_copper_grate",
+      "name": "Вощёная состаренная медная решётка",
+      "kind": "block"
+    },
+    {
+      "id": "waxed_weathered_copper_lantern",
+      "name": "Вощёный состаренный медный фонарь",
+      "kind": "block"
+    },
+    {
+      "id": "waxed_weathered_copper_trapdoor",
+      "name": "Вощёный состаренный медный люк",
+      "kind": "block"
+    },
+    {
+      "id": "waxed_weathered_cut_copper",
+      "name": "Вощёный состаренный резной медный блок",
+      "kind": "block"
+    },
+    {
+      "id": "waxed_weathered_cut_copper_slab",
+      "name": "Вощёная состаренная резная медная плита",
+      "kind": "block"
+    },
+    {
+      "id": "waxed_weathered_cut_copper_stairs",
+      "name": "Вощёные состаренные резные медные ступеньки",
+      "kind": "block"
+    },
+    {
+      "id": "waxed_weathered_lightning_rod",
+      "name": "Вощёный состаренный громоотвод",
+      "kind": "block"
+    },
+    {
+      "id": "wayfinder_armor_trim_smithing_template",
+      "name": "Кузнечный шаблон",
+      "kind": "item"
+    },
+    {
+      "id": "weathered_chiseled_copper",
+      "name": "Состаренный точёный медный блок",
+      "kind": "block"
+    },
+    {
+      "id": "weathered_copper",
+      "name": "Состаренный медный блок",
+      "kind": "block"
+    },
+    {
+      "id": "weathered_copper_bars",
+      "name": "Состаренные медные прутья",
+      "kind": "block"
+    },
+    {
+      "id": "weathered_copper_bulb",
+      "name": "Состаренная медная лампа",
+      "kind": "block"
+    },
+    {
+      "id": "weathered_copper_chain",
+      "name": "Состаренная медная цепь",
+      "kind": "block"
+    },
+    {
+      "id": "weathered_copper_chest",
+      "name": "Состаренный медный сундук",
+      "kind": "block"
+    },
+    {
+      "id": "weathered_copper_door",
+      "name": "Состаренная медная дверь",
+      "kind": "block"
+    },
+    {
+      "id": "weathered_copper_golem_statue",
+      "name": "Состаренная статуя медного голема",
+      "kind": "block"
+    },
+    {
+      "id": "weathered_copper_grate",
+      "name": "Состаренная медная решётка",
+      "kind": "block"
+    },
+    {
+      "id": "weathered_copper_lantern",
+      "name": "Состаренный медный фонарь",
+      "kind": "block"
+    },
+    {
+      "id": "weathered_copper_trapdoor",
+      "name": "Состаренный медный люк",
+      "kind": "block"
+    },
+    {
+      "id": "weathered_cut_copper",
+      "name": "Состаренный резной медный блок",
+      "kind": "block"
+    },
+    {
+      "id": "weathered_cut_copper_slab",
+      "name": "Состаренная резная медная плита",
+      "kind": "block"
+    },
+    {
+      "id": "weathered_cut_copper_stairs",
+      "name": "Состаренные резные медные ступеньки",
+      "kind": "block"
+    },
+    {
+      "id": "weathered_lightning_rod",
+      "name": "Состаренный громоотвод",
+      "kind": "block"
+    },
+    {
+      "id": "weeping_vines",
+      "name": "Плакучая лоза",
+      "kind": "block"
+    },
+    {
+      "id": "wet_sponge",
+      "name": "Мокрая губка",
+      "kind": "block"
+    },
+    {
+      "id": "wheat",
+      "name": "Пшеница",
+      "kind": "block"
+    },
+    {
+      "id": "wheat_seeds",
+      "name": "Семена пшеницы",
+      "kind": "item"
+    },
+    {
+      "id": "white_banner",
+      "name": "Белый флаг",
+      "kind": "block"
+    },
+    {
+      "id": "white_bed",
+      "name": "Белая кровать",
+      "kind": "block"
+    },
+    {
+      "id": "white_bundle",
+      "name": "Белый мешок",
+      "kind": "item"
+    },
+    {
+      "id": "white_candle",
+      "name": "Белая свеча",
+      "kind": "block"
+    },
+    {
+      "id": "white_carpet",
+      "name": "Белый ковёр",
+      "kind": "block"
+    },
+    {
+      "id": "white_concrete",
+      "name": "Белый бетон",
+      "kind": "block"
+    },
+    {
+      "id": "white_concrete_powder",
+      "name": "Белый сухой бетон",
+      "kind": "block"
+    },
+    {
+      "id": "white_concrete_slab",
+      "name": "Белая бетонная плита",
+      "kind": "block"
+    },
+    {
+      "id": "white_concrete_stairs",
+      "name": "Белые бетонные ступеньки",
+      "kind": "block"
+    },
+    {
+      "id": "white_cushion",
+      "name": "Белая подушка",
+      "kind": "item"
+    },
+    {
+      "id": "white_dye",
+      "name": "Белый краситель",
+      "kind": "item"
+    },
+    {
+      "id": "white_glazed_terracotta",
+      "name": "Белая глазурованная керамика",
+      "kind": "block"
+    },
+    {
+      "id": "white_harness",
+      "name": "Белая упряжь",
+      "kind": "item"
+    },
+    {
+      "id": "white_shulker_box",
+      "name": "Белый шалкеровый ящик",
+      "kind": "block"
+    },
+    {
+      "id": "white_stained_glass",
+      "name": "Белое стекло",
+      "kind": "block"
+    },
+    {
+      "id": "white_stained_glass_pane",
+      "name": "Белая стеклянная панель",
+      "kind": "block"
+    },
+    {
+      "id": "white_terracotta",
+      "name": "Белая керамика",
+      "kind": "block"
+    },
+    {
+      "id": "white_tulip",
+      "name": "Белый тюльпан",
+      "kind": "block"
+    },
+    {
+      "id": "white_wool",
+      "name": "Белая шерсть",
+      "kind": "block"
+    },
+    {
+      "id": "white_wool_slab",
+      "name": "Белая шерстяная плита",
+      "kind": "block"
+    },
+    {
+      "id": "white_wool_stairs",
+      "name": "Белые шерстяные ступеньки",
+      "kind": "block"
+    },
+    {
+      "id": "wild_armor_trim_smithing_template",
+      "name": "Кузнечный шаблон",
+      "kind": "item"
+    },
+    {
+      "id": "wildflowers",
+      "name": "Полевые цветы",
+      "kind": "block"
+    },
+    {
+      "id": "wind_charge",
+      "name": "Заряд ветра",
+      "kind": "item"
+    },
+    {
+      "id": "witch_spawn_egg",
+      "name": "Яйцо призыва ведьмы",
+      "kind": "item"
+    },
+    {
+      "id": "wither_rose",
+      "name": "Визерская роза",
+      "kind": "block"
+    },
+    {
+      "id": "wither_skeleton_skull",
+      "name": "Череп визер-скелета",
+      "kind": "block"
+    },
+    {
+      "id": "wither_skeleton_spawn_egg",
+      "name": "Яйцо призыва визер-скелета",
+      "kind": "item"
+    },
+    {
+      "id": "wither_spawn_egg",
+      "name": "Яйцо призыва визера",
+      "kind": "item"
+    },
+    {
+      "id": "wolf_armor",
+      "name": "Волчья броня",
+      "kind": "item"
+    },
+    {
+      "id": "wolf_spawn_egg",
+      "name": "Яйцо призыва волка",
+      "kind": "item"
+    },
+    {
+      "id": "wooden_axe",
+      "name": "Деревянный топор",
+      "kind": "item"
+    },
+    {
+      "id": "wooden_hoe",
+      "name": "Деревянная мотыга",
+      "kind": "item"
+    },
+    {
+      "id": "wooden_pickaxe",
+      "name": "Деревянная кирка",
+      "kind": "item"
+    },
+    {
+      "id": "wooden_shovel",
+      "name": "Деревянная лопата",
+      "kind": "item"
+    },
+    {
+      "id": "wooden_spear",
+      "name": "Деревянное копьё",
+      "kind": "item"
+    },
+    {
+      "id": "wooden_sword",
+      "name": "Деревянный меч",
+      "kind": "item"
+    },
+    {
+      "id": "woodland_mansion_map",
+      "name": "Карта лесного особняка",
+      "kind": "item"
+    },
+    {
+      "id": "writable_book",
+      "name": "Книга и перо",
+      "kind": "item"
+    },
+    {
+      "id": "written_book",
+      "name": "Завершённая книга",
+      "kind": "item"
+    },
+    {
+      "id": "yellow_banner",
+      "name": "Жёлтый флаг",
+      "kind": "block"
+    },
+    {
+      "id": "yellow_bed",
+      "name": "Жёлтая кровать",
+      "kind": "block"
+    },
+    {
+      "id": "yellow_bundle",
+      "name": "Жёлтый мешок",
+      "kind": "item"
+    },
+    {
+      "id": "yellow_candle",
+      "name": "Жёлтая свеча",
+      "kind": "block"
+    },
+    {
+      "id": "yellow_carpet",
+      "name": "Жёлтый ковёр",
+      "kind": "block"
+    },
+    {
+      "id": "yellow_concrete",
+      "name": "Жёлтый бетон",
+      "kind": "block"
+    },
+    {
+      "id": "yellow_concrete_powder",
+      "name": "Жёлтый сухой бетон",
+      "kind": "block"
+    },
+    {
+      "id": "yellow_concrete_slab",
+      "name": "Жёлтая бетонная плита",
+      "kind": "block"
+    },
+    {
+      "id": "yellow_concrete_stairs",
+      "name": "Жёлтые бетонные ступеньки",
+      "kind": "block"
+    },
+    {
+      "id": "yellow_cushion",
+      "name": "Жёлтая подушка",
+      "kind": "item"
+    },
+    {
+      "id": "yellow_dye",
+      "name": "Жёлтый краситель",
+      "kind": "item"
+    },
+    {
+      "id": "yellow_glazed_terracotta",
+      "name": "Жёлтая глазурованная керамика",
+      "kind": "block"
+    },
+    {
+      "id": "yellow_harness",
+      "name": "Жёлтая упряжь",
+      "kind": "item"
+    },
+    {
+      "id": "yellow_poplar_leaves",
+      "name": "Жёлтые тополиные листья",
+      "kind": "block"
+    },
+    {
+      "id": "yellow_shulker_box",
+      "name": "Жёлтый шалкеровый ящик",
+      "kind": "block"
+    },
+    {
+      "id": "yellow_stained_glass",
+      "name": "Жёлтое стекло",
+      "kind": "block"
+    },
+    {
+      "id": "yellow_stained_glass_pane",
+      "name": "Жёлтая стеклянная панель",
+      "kind": "block"
+    },
+    {
+      "id": "yellow_terracotta",
+      "name": "Жёлтая керамика",
+      "kind": "block"
+    },
+    {
+      "id": "yellow_wool",
+      "name": "Жёлтая шерсть",
+      "kind": "block"
+    },
+    {
+      "id": "yellow_wool_slab",
+      "name": "Жёлтая шерстяная плита",
+      "kind": "block"
+    },
+    {
+      "id": "yellow_wool_stairs",
+      "name": "Жёлтые шерстяные ступеньки",
+      "kind": "block"
+    },
+    {
+      "id": "zoglin_spawn_egg",
+      "name": "Яйцо призыва зоглина",
+      "kind": "item"
+    },
+    {
+      "id": "zombie_head",
+      "name": "Голова зомби",
+      "kind": "block"
+    },
+    {
+      "id": "zombie_horse_spawn_egg",
+      "name": "Яйцо призыва лошади-зомби",
+      "kind": "item"
+    },
+    {
+      "id": "zombie_nautilus_spawn_egg",
+      "name": "Яйцо призыва наутилуса-зомби",
+      "kind": "item"
+    },
+    {
+      "id": "zombie_spawn_egg",
+      "name": "Яйцо призыва зомби",
+      "kind": "item"
+    },
+    {
+      "id": "zombie_villager_spawn_egg",
+      "name": "Яйцо призыва крестьянина-зомби",
+      "kind": "item"
+    },
+    {
+      "id": "zombified_piglin_spawn_egg",
+      "name": "Яйцо призыва зомбифицированного пиглина",
+      "kind": "item"
+    }
+  ]
+}

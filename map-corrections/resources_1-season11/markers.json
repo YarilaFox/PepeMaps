@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "world": "resources_1",
+  "items": [
+    {
+      "id": "blaze-farm",
+      "name": "Общественная ферма ифритов",
+      "world": "resources_1",
+      "dimension": "nether",
+      "type": "farm",
+      "x": -193,
+      "z": -596,
+      "weight": 4,
+      "description": "Незер (ферма): -193 59 -596. Незер (начало тоннеля): -1 61 4. В тоннеле из полублоков удерживайте правую кнопку мыши с пустой рукой. Правила на табличках у входа. Строители: 15L_o_n_i_k96 и Tafarenk.",
+      "icon": "/icons/minecraft/blaze_rod.svg"
+    },
+    {
+      "id": "blaze-farm-tunnel",
+      "name": "Общественная ферма ифритов (начало тоннеля)",
+      "world": "resources_1",
+      "dimension": "nether",
+      "type": "farm",
+      "x": -1,
+      "z": 4,
+      "weight": 4,
+      "description": "Незер (ферма): -193 59 -596. Незер (начало тоннеля): -1 61 4. В тоннеле из полублоков удерживайте правую кнопку мыши с пустой рукой. Правила на табличках у входа. Строители: 15L_o_n_i_k96 и Tafarenk.",
+      "icon": "/icons/minecraft/blaze_rod.svg"
+    },
+    {
+      "id": "raid-farm",
+      "name": "Ферма рейдов",
+      "world": "resources_1",
+      "dimension": "overworld",
+      "type": "farm",
+      "x": -850,
+      "z": -1100,
+      "weight": 4,
+      "description": "Верхний мир: -850 -1100. Незер: -104 57 -140. Ферма сама добывает зловещие бутылочки. Правила и инструкция на кафедре. Строители: _6eremoTuk_, Ax1_.",
+      "icon": "/icons/minecraft/ominous_bottle.svg"
+    },
+    {
+      "id": "raid-farm-nether",
+      "name": "Ферма рейдов (точка в Незере)",
+      "world": "resources_1",
+      "dimension": "nether",
+      "type": "farm",
+      "x": -104,
+      "z": -140,
+      "weight": 4,
+      "description": "Верхний мир: -850 -1100. Незер: -104 57 -140. Ферма сама добывает зловещие бутылочки. Правила и инструкция на кафедре. Строители: _6eremoTuk_, Ax1_.",
+      "icon": "/icons/minecraft/ominous_bottle.svg"
+    },
+    {
+      "id": "coral-farm",
+      "name": "Ферма кораллов и морской травы",
+      "world": "resources_1",
+      "dimension": "overworld",
+      "type": "farm",
+      "x": -658,
+      "z": 1768,
+      "weight": 4,
+      "description": "Верхний мир: -658 66 1768. Крыша Незера (подход): -82 129 221. Нужна костная мука. Прочитайте правила. Строитель: SandBoxer011_.",
+      "icon": "/icons/minecraft/tube_coral.svg"
+    },
+    {
+      "id": "coral-farm-roof",
+      "name": "Ферма кораллов и морской травы (подход по крыше Незера)",
+      "world": "resources_1",
+      "dimension": "nether",
+      "type": "farm",
+      "x": -82,
+      "z": 221,
+      "weight": 4,
+      "description": "Верхний мир: -658 66 1768. Крыша Незера (подход): -82 129 221. Нужна костная мука. Прочитайте правила. Строитель: SandBoxer011_.",
+      "icon": "/icons/minecraft/tube_coral.svg"
+    },
+    {
+      "id": "guardian-farm-roof",
+      "name": "Ферма опыта и призмарина на стражах (подход по крыше Незера)",
+      "world": "resources_1",
+      "dimension": "nether",
+      "type": "farm",
+      "x": 22,
+      "z": 173,
+      "weight": 4,
+      "description": "Крыша Незера (подход): 22 128 173. Нужны двое: один в Верхнем мире, второй в Незере. Оформление: Ins1Wins1. Строители: Korzh, Vty1ka, Enotegg_, _cherin_, Tuwka_, MorgenStrudel, _Scarrow_, Retoreras, Bo3DyX1201, Kav1nsky4, maxpolyakov161, AlexanderLer, ProstoChel_.",
+      "icon": "/icons/minecraft/prismarine_shard.svg"
+    },
+    {
+      "id": "slime-farm-roof",
+      "name": "Мини-ферма слизи (подход по крыше Незера)",
+      "world": "resources_1",
+      "dimension": "nether",
+      "type": "farm",
+      "x": -145,
+      "z": 268,
+      "weight": 4,
+      "description": "Крыша Незера (подход): -145 268. Малоэффективная ферма на мангровом болоте. Поднимитесь по подмосткам на вершину фермы и стойте там. Строитель: MMIMM00.",
+      "icon": "/icons/minecraft/slime_ball.svg"
+    },
+    {
+      "id": "ice-powder-snow-farm-roof",
+      "name": "Ферма льда и рыхлого снега (подход по крыше Незера)",
+      "world": "resources_1",
+      "dimension": "nether",
+      "type": "farm",
+      "x": 192,
+      "z": -34,
+      "weight": 4,
+      "description": "Крыша Незера (подход): 192 -34. Ручная ферма льда на один шалкер и рыхлого снега на 54 котла. Строитель: Streenley.",
+      "icon": "/icons/minecraft/ice.svg"
+    }
+  ]
+}

@@ -1,5 +1,18 @@
 {
   "version": 1,
   "world": "build_2",
-  "items": []
+  "items": [
+    {
+      "id": "keys-and-subscriptions-roof",
+      "name": "Камера испытаний «Ферма Ключей и Подписок» (подход по крыше Незера)",
+      "world": "build_2",
+      "dimension": "nether",
+      "type": "farm",
+      "x": 147,
+      "z": -190,
+      "weight": 4,
+      "description": "Крыша Незера (подход): 147 128 -190. Перед использованием прочитайте правила. Оформление временное. Строители: _kandrat_, Utdfwehui69, MrKvader.",
+      "icon": "/icons/minecraft/trial_key.svg"
+    }
+  ]
 }
