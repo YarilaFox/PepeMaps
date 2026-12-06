@@ -315,7 +315,7 @@
 
 .pepe-zoom-controls button:hover,
 .pepe-icon-btn:hover,
-.pepe-chip:hover {
+.pepe-chip:not(.pepe-chip--unavailable):hover {
   transform: translateY(-1px);
 }
 
@@ -496,6 +496,23 @@
   cursor: not-allowed;
 }
 
+.pepe-farms-chip {
+  position: relative;
+  display: inline-flex;
+}
+
+.pepe-chip--unavailable {
+  border-color: #cf5c61;
+  background: #611f26;
+  color: #fff4f3;
+  cursor: not-allowed;
+}
+
+.pepe-chip--unavailable:focus-visible {
+  outline: 2px solid #fff4f3;
+  outline-offset: 2px;
+}
+
 .pepe-switch-row {
   display: flex;
   align-items: center;
@@ -576,7 +593,8 @@
   image-rendering: pixelated;
 }
 
-.pepe-contributor-name {
+.pepe-contributor-name,
+.pepe-farms-tooltip {
   position: absolute;
   display: flex;
   align-items: center;
@@ -594,9 +612,52 @@
   white-space: nowrap;
   opacity: 0;
   visibility: hidden;
+}
+
+.pepe-contributor-name {
   pointer-events: none;
   transform: translate(-50%, 4px);
   transition: opacity 0.16s ease, transform 0.16s ease, visibility 0.16s ease;
+}
+
+.pepe-farms-tooltip {
+  transform: translateX(-50%);
+}
+
+.pepe-farms-tooltip::after {
+  /* Keep the tooltip open when the pointer crosses the gap above the chip. */
+  content: "";
+  position: absolute;
+  inset: 100% 0 auto;
+  height: 7px;
+}
+
+.pepe-farms-chip[data-tooltip-dismissed="false"]:hover .pepe-farms-tooltip,
+.pepe-farms-chip[data-tooltip-dismissed="false"] > .pepe-chip:focus-visible + .pepe-farms-tooltip {
+  opacity: 1;
+  visibility: visible;
+}
+
+@media (hover: none) {
+  .pepe-farms-chip {
+    display: inline-grid;
+  }
+
+  .pepe-farms-tooltip {
+    position: static;
+    justify-content: center;
+    padding: 4px 0 0;
+    border: 0;
+    background: none;
+    color: #ffc2c0;
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+  }
+
+  .pepe-farms-tooltip::after {
+    content: none;
+  }
 }
 
 .pepe-contributor-badge {
