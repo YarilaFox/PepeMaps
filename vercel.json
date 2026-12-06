@@ -3,7 +3,8 @@
   "outputDirectory": "dist",
   "git": {
     "deploymentEnabled": {
-      "codex/season11-mp2": false
+      "codex/season11-mp2": false,
+      "fix/farms-temporarily-unavailable": false
     }
   },
   "rewrites": [
