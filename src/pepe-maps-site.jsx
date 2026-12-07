@@ -1496,11 +1496,12 @@ export default function PepeMapsSite() {
   }, [])
 
   const onCopyMarker = useCallback(async (marker) => {
-    const text = `X ${Math.round(marker.x)} Z ${Math.round(marker.z)}`
+    const x = Math.round(marker.x)
+    const z = Math.round(marker.z)
     try {
-      await copyTextToClipboard(text)
+      await copyTextToClipboard(`${x} ${z}`)
       setCopiedMarkerId(marker.id)
-      setCopyMessage(`Скопировано: ${text}`)
+      setCopyMessage(`Скопировано: X ${x} Z ${z}`)
       if (copyTimerRef.current) {
         window.clearTimeout(copyTimerRef.current)
       }
