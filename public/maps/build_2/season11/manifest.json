@@ -217,5 +217,6 @@
       "srcWebp": "",
       "srcPng": "/maps/build_2/season11/tiles/overworld/4_4_x1536_z1536.png"
     }
-  ]
+  ],
+  "edgeMask": "/maps/build_2/season11/edge-mask.svg"
 }

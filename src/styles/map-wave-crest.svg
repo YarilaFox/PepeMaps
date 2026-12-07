@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="shade" x1=".34" y1=".16" x2=".55" y2=".94">
+      <stop stop-color="#000" stop-opacity=".16"/>
+      <stop offset=".52" stop-color="#000" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".58"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#shade)" d="M0 699C349 827 596 746 871 533S1328 341 1600 492V1000H0Z"/>
+</svg>

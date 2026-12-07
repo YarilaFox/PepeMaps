@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="haze" cx="0.76" cy="0.12" r="0.94">
+      <stop stop-color="#fff" stop-opacity=".035"/>
+      <stop offset=".58" stop-color="#000" stop-opacity=".23"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".44"/>
+    </radialGradient>
+    <linearGradient id="ridge" x1="0.31" y1="0.17" x2="0.59" y2="0.78">
+      <stop stop-color="#d9ede4" stop-opacity=".045"/>
+      <stop offset=".48" stop-color="#000" stop-opacity=".08"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".26"/>
+    </linearGradient>
+    <linearGradient id="fold" x1="0.17" y1="0.85" x2="0.86" y2="0.28">
+      <stop stop-color="#000" stop-opacity=".18"/>
+      <stop offset=".54" stop-color="#dfede2" stop-opacity=".055"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".12"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#haze)" d="M0 0h1600v1000H0z"/>
+  <path fill="url(#ridge)" d="M0 190C260 166 333 504 648 524S1135 132 1600 211V1000H0Z"/>
+  <path fill="url(#fold)" d="M0 700C295 772 463 635 731 457S1254 315 1600 563V1000H0Z"/>
+</svg>

@@ -217,5 +217,6 @@
       "srcWebp": "",
       "srcPng": "/maps/farms/season11/tiles/overworld/4_4_x1536_z1536.png"
     }
-  ]
+  ],
+  "edgeMask": "/maps/farms/season11/edge-mask.svg"
 }

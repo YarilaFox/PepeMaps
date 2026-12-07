@@ -181,6 +181,7 @@ function createWorldMeta(tileMeta, manifest) {
   return {
     width: tileMeta.width,
     height: tileMeta.height,
+    edgeMask: readString(manifest.edgeMask),
     minX: tileMeta.minX,
     minZ: tileMeta.minZ,
     focusX,
@@ -247,6 +248,15 @@ function isTileInRect(tile, rect) {
   return tile.right >= rect.left && tile.left <= rect.right && tile.bottom >= rect.top && tile.top <= rect.bottom
 }
 
+function maskMapImage(layer, world, rect) {
+  if (!world.edgeMask) return
+  const element = layer.getElement()
+  const view = rect ? `#svgView(viewBox(${rect.left},${rect.top},${rect.right-rect.left},${rect.bottom-rect.top}))` : ""
+  element.style.maskImage = `url("${world.edgeMask}${view}")`
+  element.style.maskSize = "100% 100%"
+  element.style.maskRepeat = "no-repeat"
+}
+
 function reconcileImageLayers({ map, worldMeta, tiles, visibleRect, layerGroup, entriesRef, queueRef, pane, className, maxRequests }) {
   const entries = entriesRef.current
   const queue = queueRef.current
@@ -305,6 +315,7 @@ function reconcileImageLayers({ map, worldMeta, tiles, visibleRect, layerGroup, 
         }
       })
       layer.addTo(layerGroup)
+      maskMapImage(layer, worldMeta, tile)
     }
   }
   queue.pump()
@@ -313,7 +324,7 @@ function reconcileImageLayers({ map, worldMeta, tiles, visibleRect, layerGroup, 
 function markerToLatLng(marker, worldMeta) {
   const localX = marker.x - worldMeta.minX
   const localZ = marker.z - worldMeta.minZ
-  return toLatLng(localX, localZ, worldMeta)
+  return toLatLng(localX + 0.5, localZ + 0.5, worldMeta)
 }
 
 function getMarkerWeight(marker) {
@@ -411,13 +422,56 @@ function getMarkerAccent(marker) {
   }
 }
 
+function averageWorldAccent(markers, worldId) {
+  const channels = [0, 0, 0]
+  let weight = 0
+  for (const marker of markers) {
+    if (!marker || marker.world !== worldId || marker.disabled) continue
+    let hex = getMarkerAccent(marker).slice(1)
+    if (hex.length === 3) hex = hex.replace(/./g, "$&$&")
+    const alpha = hex.length === 8 ? parseInt(hex.slice(6), 16) / 255 : 1
+    for (let i = 0; i < 3; i++) {
+      channels[i] += alpha * parseInt(hex.slice(2 * i, 2 * i + 2), 16)
+    }
+    weight += alpha
+  }
+  return weight ? `rgb(${channels.map(sum => Math.round(sum / weight)).join(" ")})` : undefined
+}
+
+function ZoomGlyph({ plus = false }) {
+  return (
+    <svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" fill="none">
+      <path d={plus ? "M4 10h12M10 4v12" : "M4 10h12"} stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
+    </svg>
+  )
+}
+
+const markerIconLayout = {
+  className: "pepe-map-marker-host",
+  iconSize: [32, 32],
+  iconAnchor: [16, 16]
+}
+
+function formatMarkerLabel(name) {
+  const title = readString(name)
+  if (title.length <= 36) return escapeHtml(title)
+
+  // An explicit soft layout break lets max-content fit the longer line, not the entire title.
+  const spaces = [...title.matchAll(/\s+/g)]
+  if (!spaces.length) return escapeHtml(title)
+  const middle = title.length / 2
+  const gap = spaces.reduce((best, next) =>
+    Math.abs(next.index - middle) < Math.abs(best.index - middle) ? next : best)
+  return escapeHtml(title.slice(0, gap.index)) + "<br>" + escapeHtml(title.slice(gap.index + gap[0].length))
+}
+
 function createMarkerIcon(marker) {
-  const name = escapeHtml(marker.name)
+  const name = formatMarkerLabel(marker.name)
   const accent = escapeHtml(getMarkerAccent(marker))
   const customIcon = getMarkerIconSource(marker.icon, accent)
   const glyph = customIcon ? `<img src="${customIcon}" alt="" width="18" height="18">` : getMarkerGlyph(marker.type)
   return L.divIcon({
-    className: "pepe-map-marker-host",
+    ...markerIconLayout,
     html: `
       <div class="pepe-map-marker" data-marker-id="${escapeHtml(marker.id || "")}" data-type="${escapeHtml(marker.type || "project")}" style="--marker-accent:${accent}">
         <div class="pepe-map-marker-main">
@@ -425,29 +479,42 @@ function createMarkerIcon(marker) {
           <span class="pepe-map-marker-name">${name}</span>
         </div>
       </div>
-    `,
-    iconSize: [0, 0],
-    iconAnchor: [0, 0]
+    `
   })
 }
 
+function SearchMarkerBadge({ marker }) {
+  const accent = getMarkerAccent(marker)
+  const src = getMarkerIconSource(marker.icon, accent)
+  return (
+    <span className="pepe-search-marker-badge" style={{ "--marker-accent": accent }} aria-hidden="true">
+      {src ? <img src={src} alt="" width="18" height="18" />
+        : <span dangerouslySetInnerHTML={{ __html: getMarkerGlyph(marker.type) }} />}
+    </span>
+  )
+}
+
+const pointPlurals = new Intl.PluralRules("ru")
+
+function clusterTitle(count) {
+  const noun = { one: "точка", few: "точки", many: "точек" }[pointPlurals.select(count)] || "точек"
+  return `${count} ${noun} · приблизить`
+}
+
 function createClusterIcon(cluster) {
-  const count = Math.max(2, Number(cluster?.clusterCount) || 2)
-  const title = count === 1 ? "1 точка" : `${count} точек`
+  const count = cluster.clusterCount
+  const title = clusterTitle(count)
 
   return L.divIcon({
-    className: "pepe-map-marker-host",
+    ...markerIconLayout,
     html: `
-      <div class="pepe-map-marker pepe-map-marker-cluster is-visible" data-type="cluster" data-marker-id="${escapeHtml(cluster.id || "")}" style="--marker-accent:#8dbdff">
+      <div class="pepe-map-marker pepe-map-marker-cluster" data-type="cluster" data-marker-id="${escapeHtml(cluster.id || "")}" style="--marker-accent:#8dbdff">
         <div class="pepe-map-marker-main">
           <span class="pepe-map-marker-count">${count}</span>
           <span class="pepe-map-marker-name">${escapeHtml(title)}</span>
         </div>
-        <div class="pepe-map-marker-copy">Приблизь карту, чтобы раскрыть точки</div>
       </div>
-    `,
-    iconSize: [0, 0],
-    iconAnchor: [0, 0]
+    `
   })
 }
 
@@ -462,14 +529,15 @@ function clusterMarkersForViewport(markers, worldMeta, map, fitZoom) {
   const buckets = new Map()
 
   markers.forEach((marker) => {
-    const point = map.latLngToContainerPoint(marker.latlng || markerToLatLng(marker, worldMeta))
+    // Anchor the grid to the world so panning alone cannot regroup nearby markers.
+    const point = map.project(marker.latlng || markerToLatLng(marker, worldMeta), zoom)
     const bucketKey = `${Math.floor(point.x / gridSize)}:${Math.floor(point.y / gridSize)}`
     const bucket = buckets.get(bucketKey) || []
     bucket.push({ marker, point })
     buckets.set(bucketKey, bucket)
   })
 
-  return Array.from(buckets.values()).map((bucket, index) => {
+  return Array.from(buckets.values()).map((bucket) => {
     if (bucket.length === 1) {
       return {
         kind: "marker",
@@ -482,11 +550,11 @@ function clusterMarkersForViewport(markers, worldMeta, map, fitZoom) {
     const avgZ = Math.round(bucket.reduce((sum, item) => sum + item.marker.z, 0) / bucket.length)
     const avgPointX = bucket.reduce((sum, item) => sum + item.point.x, 0) / bucket.length
     const avgPointY = bucket.reduce((sum, item) => sum + item.point.y, 0) / bucket.length
-    const latlng = map.containerPointToLatLng(L.point(avgPointX, avgPointY))
+    const latlng = map.unproject(L.point(avgPointX, avgPointY), zoom)
 
     return {
       kind: "cluster",
-      id: `cluster:${index}:${bucket.map((item) => item.marker.id).sort().join("|")}`,
+      id: `cluster:${bucket.map((item) => item.marker.id).sort().join("|")}`,
       clusterCount: bucket.length,
       markers: bucket.map((item) => item.marker),
       x: avgX,
@@ -775,6 +843,7 @@ export default function PepeMapsSite() {
   const [showMarkers, setShowMarkers] = useState(true)
   const [isMenuOpen, setIsMenuOpen] = useState(false)
   const [searchQuery, setSearchQuery] = useState("")
+  const searchInputRef = useRef(null)
   const [zoomPercent, setZoomPercent] = useState(100)
   const [viewportToken, setViewportToken] = useState(0)
   const [copiedMarkerId, setCopiedMarkerId] = useState("")
@@ -810,11 +879,12 @@ export default function PepeMapsSite() {
           ...marker,
           localX,
           localZ,
-          latlng: toLatLng(localX, localZ, worldMeta),
+          latlng: markerToLatLng(marker, worldMeta),
           searchText: getSearchText(marker)
         }
       })
   }, [activeDimensionId, activeWorldId, markers, worldMeta])
+  const worldAccent = useMemo(() => averageWorldAccent(markers, activeWorldId), [markers, activeWorldId])
   const visibleMarkers = useMemo(
     () => worldMarkers.filter((marker) => getMarkerWeight(marker) >= markerVisibilityThreshold),
     [markerVisibilityThreshold, worldMarkers]
@@ -1034,7 +1104,7 @@ export default function PepeMapsSite() {
           src: `${tile.src}?v=${encodeURIComponent(assetVersion)}`
         }))
         setManifest({ ...manifestPayload, assetVersion, previewTiles: versionedPreviews })
-        setMarkers(markerItems.filter((marker) => readString(marker?.dimension) === activeDimensionId))
+        setMarkers(markerItems)
       } catch (error) {
         if (!cancelled) {
           setManifest(null)
@@ -1065,7 +1135,7 @@ export default function PepeMapsSite() {
       zoomControl: false,
       preferCanvas: true,
       zoomSnap: 0.05,
-      zoomDelta: 0.3,
+      zoomDelta: 0.65,
       doubleClickZoom: true,
       inertia: true,
       maxBoundsViscosity: 1
@@ -1339,6 +1409,7 @@ export default function PepeMapsSite() {
     layer.on("error", () => setFailedOverviewUrl(overviewUrl))
     layer.addTo(map)
     overviewLayerRef.current = layer
+    maskMapImage(layer, worldMeta)
 
     return () => {
       map.removeLayer(layer)
@@ -1516,7 +1587,7 @@ export default function PepeMapsSite() {
 
       const layer = L.marker(latlng, {
         pane: "markers",
-        keyboard: false,
+        keyboard: true,
         riseOnHover: true,
         zIndexOffset: entry.kind === "cluster" ? 160 : entry.marker.type === "portal" ? 120 : 80,
         icon: entry.kind === "cluster" ? createClusterIcon(entry) : createMarkerIcon(entry.marker)
@@ -1542,6 +1613,9 @@ export default function PepeMapsSite() {
         focusMarker(entry.marker)
       })
       layer.addTo(markerLayerGroup)
+      layer.getElement()?.setAttribute("aria-label", entry.kind === "cluster"
+        ? clusterTitle(entry.clusterCount)
+        : entry.marker.name)
       markerEntriesRef.current.set(entry.id, layer)
       window.requestAnimationFrame(() => {
         const markerNode = layer.getElement()?.querySelector(".pepe-map-marker")
@@ -1613,15 +1687,16 @@ export default function PepeMapsSite() {
   }
 
   const zoomIn = () => {
-    mapRef.current?.zoomIn(0.65)
+    mapRef.current?.zoomIn()
   }
 
   const zoomOut = () => {
-    mapRef.current?.zoomOut(0.65)
+    mapRef.current?.zoomOut()
   }
 
   return (
-    <div className="pepe-app">
+    <div className="pepe-app" style={{ "--world-accent": worldAccent }}>
+      <div className="pepe-wave-backdrop" aria-hidden="true" />
       <div ref={mapHostRef} className="pepe-map-canvas" />
       <div className="pepe-map-vignette" aria-hidden="true" />
 
@@ -1686,8 +1761,8 @@ export default function PepeMapsSite() {
       </div>
 
       <div className="pepe-zoom-controls">
-        <button type="button" onClick={zoomIn} aria-label="Приблизить">+</button>
-        <button type="button" onClick={zoomOut} aria-label="Отдалить">−</button>
+        <button type="button" onClick={zoomIn} aria-label="Приблизить"><ZoomGlyph plus /></button>
+        <button type="button" onClick={zoomOut} aria-label="Отдалить"><ZoomGlyph /></button>
       </div>
 
       <div className={`pepe-search-dock${isMenuOpen ? " is-open" : ""}`}>
@@ -1706,8 +1781,11 @@ export default function PepeMapsSite() {
                       setIsMenuOpen(false)
                     }}
                   >
-                    <span>{marker.name}</span>
-                    <small>X {Math.round(marker.x)} / Z {Math.round(marker.z)}</small>
+                    <SearchMarkerBadge marker={marker} />
+                    <span className="pepe-search-result-text">
+                      <span>{marker.name}</span>
+                      <small>X {Math.round(marker.x)} / Z {Math.round(marker.z)}</small>
+                    </span>
                   </button>
                 ))}
               </div>
@@ -1720,12 +1798,24 @@ export default function PepeMapsSite() {
         <div className="pepe-search-toolbar">
           <form className="pepe-search-bar" onSubmit={onSearchSubmit}>
             <input
+              ref={searchInputRef}
               type="search"
               value={searchQuery}
               onChange={(event) => setSearchQuery(event.target.value)}
               placeholder="Поиск проекта"
               aria-label="Поиск проекта"
             />
+            {searchQuery.length > 0 && (
+              <button type="button" className="pepe-search-clear" aria-label="Очистить поиск"
+                onClick={() => {
+                  setSearchQuery("")
+                  searchInputRef.current?.focus()
+                }}>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="m4 4 8 8m0-8-8 8" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
+                </svg>
+              </button>
+            )}
             <button type="submit" className="pepe-search-submit" aria-label="Найти проект">
               <svg viewBox="0 0 15 15" fill="none" aria-hidden="true">
                 <path fillRule="evenodd" clipRule="evenodd" d="M10 6.5a3.5 3.5 0 1 1-7 0 3.5 3.5 0 0 1 7 0m-.691 3.516a4.5 4.5 0 1 1 .707-.707l2.838 2.837a.5.5 0 0 1-.708.708z" fill="currentColor" />
@@ -1735,6 +1825,8 @@ export default function PepeMapsSite() {
           <button
             type="button"
             className="pepe-icon-btn pepe-menu-btn"
+            aria-controls="pepe-filter-panel"
+            aria-expanded={isMenuOpen}
             onClick={() => setIsMenuOpen((previous) => !previous)}
             aria-label={isMenuOpen ? "Закрыть фильтры" : "Открыть фильтры"}
           >
@@ -1754,8 +1846,8 @@ export default function PepeMapsSite() {
         </div>
 
 
-        {isMenuOpen && (
-          <div className="pepe-filter-panel">
+        <div className="pepe-filter-motion" inert={isMenuOpen ? undefined : ""}>
+          <div className="pepe-filter-panel" id="pepe-filter-panel">
             <div className="pepe-filter-group">
               <span className="pepe-filter-label">Миры:</span>
               <div className="pepe-chip-row">
@@ -1815,7 +1907,7 @@ export default function PepeMapsSite() {
               </div>
             )}
           </div>
-        )}
+        </div>
       </div>
 
       {(mapLoading || mapError || catalogError) && (

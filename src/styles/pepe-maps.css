@@ -26,7 +26,55 @@
   inset: 0;
   width: 100%;
   height: 100%;
-  background: #030403;
+  background: transparent;
+}
+
+.pepe-wave-backdrop {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  background-color: #19251f;
+  background-color: color-mix(in srgb, var(--world-accent, #9bcbbb) 22%, #070b09);
+}
+
+.pepe-wave-backdrop::before,
+.pepe-wave-backdrop::after,
+.pepe-map-canvas::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.pepe-wave-backdrop::before {
+  background: url("./map-waves.svg") center / cover no-repeat;
+}
+
+.pepe-wave-backdrop::after {
+  background: url("./map-wave-crest.svg") center / cover no-repeat;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .pepe-wave-backdrop {
+    transition: background-color 800ms ease-in-out;
+  }
+
+  .pepe-wave-backdrop::after {
+    inset: -4%;
+    animation: pepe-wave-drift 22s ease-in-out infinite alternate;
+  }
+}
+
+@keyframes pepe-wave-drift {
+  from { transform: translate(-2.5%, 2%); }
+  to { transform: translate(2.5%, -2%); }
+}
+
+.pepe-map-canvas::after {
+  background: url("/pepe-brand-icon.svg#backdrop") center / clamp(360px, 36vw, 492px) auto repeat;
+  opacity: 0.075;
 }
 
 .pepe-map-canvas .leaflet-control-container {
@@ -108,7 +156,7 @@
   opacity: 0;
   transition: opacity 0.38s ease;
   image-rendering: pixelated;
-  background: #060706;
+  background: transparent;
 }
 
 .pepe-map-preview.is-loaded,
@@ -303,6 +351,9 @@
 }
 
 .pepe-zoom-controls button {
+  display: grid;
+  place-items: center;
+  padding: 0;
   width: calc(52px * var(--pepe-desktop-scale));
   height: calc(52px * var(--pepe-desktop-scale));
   border-radius: calc(16px * var(--pepe-desktop-scale));
@@ -310,23 +361,32 @@
   font-size: calc(30px * var(--pepe-desktop-scale));
   line-height: 1;
   cursor: pointer;
-  transition: transform 0.18s ease, background 0.18s ease;
+  transition: background-color 0.18s ease;
 }
 
-.pepe-zoom-controls button:hover,
+@media (hover: hover) {
+  .pepe-zoom-controls button:hover {
+    background-color: rgba(48, 50, 48, 0.76);
+  }
+}
+
 .pepe-icon-btn:hover,
 .pepe-chip:hover {
   transform: translateY(-1px);
 }
 
 .pepe-search-dock {
+  --pepe-dock-gap: calc(14px * var(--pepe-desktop-scale));
   position: absolute;
   right: calc(env(safe-area-inset-right, 0px) + (18px * var(--pepe-desktop-scale)));
   bottom: calc(env(safe-area-inset-bottom, 0px) + (18px * var(--pepe-desktop-scale)));
   z-index: 710;
   width: min(calc(390px * var(--pepe-desktop-scale)), calc(100vw - 36px));
   display: grid;
-  gap: calc(14px * var(--pepe-desktop-scale));
+}
+
+.pepe-search-dock > .pepe-search-results + .pepe-search-toolbar {
+  margin-block-start: var(--pepe-dock-gap);
 }
 
 .pepe-search-toolbar {
@@ -408,6 +468,34 @@
   height: 24px;
 }
 
+.pepe-search-bar {
+  grid-auto-flow: column;
+  grid-auto-columns: auto;
+}
+
+.pepe-search-bar input::-webkit-search-cancel-button {
+  -webkit-appearance: none;
+  display: none;
+}
+
+.pepe-search-clear {
+  align-self: center;
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: #d8e2d1;
+  cursor: pointer;
+}
+
+.pepe-search-clear:is(:hover, :focus-visible) {
+  color: white;
+}
+
 .pepe-filter-panel,
 .pepe-search-results,
 .pepe-status-card,
@@ -419,17 +507,49 @@
   box-shadow: 0 18px 40px rgba(0, 0, 0, 0.24);
 }
 
-.pepe-filter-panel,
 .pepe-search-results {
   animation: pepe-panel-in 0.26s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
+.pepe-filter-motion {
+  --pepe-filter-transition: 0.26s cubic-bezier(0.22, 1, 0.36, 1);
+  display: flow-root;
+  block-size: 0;
+}
+
+.pepe-search-dock.is-open > .pepe-filter-motion {
+  block-size: auto;
+}
+
+@supports (interpolate-size: allow-keywords) {
+  .pepe-filter-motion {
+    interpolate-size: allow-keywords;
+    transition: block-size var(--pepe-filter-transition);
+  }
+}
+
 .pepe-filter-panel {
   display: grid;
+  margin-block-start: var(--pepe-dock-gap);
   gap: 16px;
   padding: 18px;
   border-radius: 24px;
   transform-origin: bottom right;
+  opacity: 0;
+  transform: translateY(14px) scale(0.97);
+  transition: opacity var(--pepe-filter-transition), transform var(--pepe-filter-transition);
+}
+
+.pepe-search-dock.is-open .pepe-filter-panel {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pepe-filter-motion,
+  .pepe-filter-panel {
+    transition: none;
+  }
 }
 
 .pepe-filter-group {
@@ -633,7 +753,9 @@
 
 .pepe-search-result {
   display: grid;
-  gap: 4px;
+  grid-template-columns: 32px minmax(0, 1fr);
+  align-items: center;
+  gap: 10px;
   width: 100%;
   padding: 14px 16px;
   border: 0;
@@ -648,6 +770,29 @@
 .pepe-search-result small {
   color: rgba(235, 239, 230, 0.58);
   font-size: 12px;
+}
+
+.pepe-search-result-text {
+  display: grid;
+  gap: 4px;
+  overflow-wrap: anywhere;
+}
+
+.pepe-search-marker-badge {
+  width: 32px;
+  height: 32px;
+  display: grid;
+  place-items: center;
+  border-radius: 6px;
+  background: var(--marker-accent);
+  background: color-mix(in srgb, var(--marker-accent) 85%, transparent);
+  color: #101611;
+}
+
+.pepe-search-marker-badge :is(img, svg, span) {
+  display: block;
+  width: 18px;
+  height: 18px;
 }
 
 .pepe-search-empty,
@@ -712,202 +857,126 @@
 }
 
 .pepe-map-marker-host {
-  pointer-events: none;
-  width: 0 !important;
-  height: 0 !important;
-  display: block;
-  line-height: 0;
-  overflow: visible !important;
-}
-
-.pepe-map-marker-host .leaflet-marker-icon,
-.pepe-map-marker-host .leaflet-div-icon {
   background: transparent;
   border: 0;
+  overflow: visible;
+  pointer-events: none;
 }
 
 .pepe-map-marker {
   --marker-accent: #dceada;
   position: absolute;
-  left: 0;
-  bottom: 0;
-  display: inline-flex;
-  flex-direction: column;
-  align-items: flex-start;
-  justify-content: flex-start;
-  width: max-content;
-  max-width: 240px;
-  min-height: 0;
-  padding: 8px 12px 16px;
-  color: #f4f5ef;
-  pointer-events: auto;
-  cursor: pointer;
-  overflow: visible;
-  isolation: isolate;
-  box-sizing: border-box;
-  opacity: 0;
-  transform: translate3d(-50%, 8px, 0) scale(0.96);
-  transform-origin: center bottom;
-  transition:
-    opacity 0.22s ease,
-    transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
-  will-change: transform, opacity;
-  contain: layout paint style;
-}
-
-.pepe-map-marker.is-visible {
-  opacity: 1;
-  transform: translate3d(-50%, 0, 0) scale(1);
-}
-
-.pepe-map-marker.is-hiding {
-  opacity: 0;
-  transform: translate3d(-50%, 10px, 0) scale(0.94);
-}
-
-.pepe-map-marker:hover,
-.pepe-map-marker.is-copied {
-  transform: translate3d(-50%, -1px, 0);
-}
-
-.pepe-map-marker::before {
-  content: "";
-  position: absolute;
-  inset: 0 0 10px 0;
-  width: 100%;
-  height: auto;
-  z-index: 0;
-  pointer-events: none;
-  background: rgba(25, 25, 25, 0.88);
-  border-radius: 14px;
-  box-shadow:
-    inset 0 0 0 2px var(--marker-accent),
-    0 0 0 1px rgba(255, 255, 255, 0.04);
-  filter: drop-shadow(0 12px 18px rgba(0, 0, 0, 0.28));
-}
-
-.pepe-map-marker::after {
-  content: "";
-  position: absolute;
+  top: 50%;
   left: 50%;
-  bottom: 2px;
-  width: 0;
-  height: 0;
-  transform: translateX(-50%);
-  border-left: 9px solid transparent;
-  border-right: 9px solid transparent;
-  border-top: 10px solid var(--marker-accent);
-  z-index: 1;
+  width: 32px;
+  height: 32px;
+  transform: translate(-50%, -50%);
+  opacity: 0;
   pointer-events: none;
-  filter: drop-shadow(0 8px 10px rgba(0, 0, 0, 0.22));
+  cursor: pointer;
+  transition: opacity 0.22s ease;
 }
 
-.pepe-map-marker-main,
-.pepe-map-marker-copy {
-  position: relative;
-  z-index: 2;
-  width: auto;
-  max-width: 100%;
-  box-sizing: border-box;
+.pepe-map-marker.is-visible:not(.is-hiding) {
+  opacity: 1;
+  pointer-events: auto;
 }
 
 .pepe-map-marker-main {
+  --marker-inset-y: calc(50% - 16px);
+  --marker-inset-end: calc(100% - 32px);
+  --marker-label-clip: 100%;
+  --marker-radius: 6px;
+  --marker-motion: 300ms cubic-bezier(.37, 0, .26, 1);
+  position: absolute;
+  top: 50%;
+  left: 0;
+  transform: translateY(-50%);
   display: flex;
   align-items: center;
-  justify-content: flex-start;
-  gap: 8px;
-  width: 100%;
-  max-width: 100%;
-  min-width: 0;
-  color: #f4f5ef;
-  transform: translateY(0);
-  transition: opacity 0.18s ease, transform 0.18s ease;
-  text-align: left;
-  box-sizing: border-box;
+  width: max-content;
+  min-height: 32px;
+  color: #101611;
+  pointer-events: none;
 }
 
-.pepe-map-marker-icon {
-  width: 18px;
-  height: 18px;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  color: var(--marker-accent);
-  flex: 0 0 18px;
-  flex-shrink: 0;
+.pepe-map-marker-main::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: var(--marker-inset-y) var(--marker-inset-end) var(--marker-inset-y) 0;
+  border: 1px solid #101611;
+  border-radius: var(--marker-radius);
+  background: var(--marker-accent);
+  background: color-mix(in srgb, var(--marker-accent) 85%, transparent);
+  transition: inset var(--marker-motion), border-radius var(--marker-motion);
+}
+
+/* The painted surface is the hit area. Clip the label, never the 1px border. */
+.pepe-map-marker.is-visible:not(.is-hiding) .pepe-map-marker-main::before {
+  pointer-events: auto;
+}
+
+.pepe-map-marker-icon,
+.pepe-map-marker-count {
+  display: grid;
+  place-items: center;
+  flex: 0 0 32px;
+  width: 32px;
+  height: 32px;
 }
 
 .pepe-map-marker-icon svg,
 .pepe-map-marker-icon img {
   width: 18px;
   height: 18px;
-}
-
-.pepe-map-marker-icon img {
   object-fit: contain;
 }
 
+.pepe-map-marker-count {
+  font: 700 11px/1 "Onest", "Manrope", sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+
 .pepe-map-marker-name {
-  flex: 1 1 auto;
+  box-sizing: border-box;
   min-width: 0;
+  max-width: min(310px, calc(100vw - 32px));
+  padding: 4px 10px 4px 0;
+  overflow: hidden;
   white-space: normal;
-  word-break: normal;
-  overflow-wrap: break-word;
-  width: auto;
-  max-width: 100%;
-  font-family: "Onest", "Manrope", sans-serif;
-  font-size: 13px;
-  line-height: 1.1;
-  color: #f4f5ef;
+  overflow-wrap: anywhere;
+  font: 500 13px/16px "Onest", "Manrope", sans-serif;
+  opacity: 0;
+  clip-path: inset(0 var(--marker-label-clip) 0 0);
+  transition: opacity 160ms ease, clip-path var(--marker-motion);
+}
+
+.pepe-map-marker.is-visible:not(.is-hiding):is(:hover, :focus-visible, .is-copied) .pepe-map-marker-name,
+.pepe-map-marker-host:focus-visible .pepe-map-marker.is-visible:not(.is-hiding) .pepe-map-marker-name {
+  transition-delay: 45ms, 0ms;
+  opacity: 1;
 }
 
 .pepe-map-marker-copy {
-  display: block;
-  margin-top: 2px;
-  font-size: 10px;
-  line-height: 1.15;
-  color: rgba(241, 244, 236, 0.7);
-  opacity: 0;
-  max-height: 0;
-  transform: translateY(8px);
-  overflow: hidden;
-  transition:
-    max-height 0.22s cubic-bezier(0.22, 1, 0.36, 1) 0.04s,
-    opacity 0.16s ease 0s,
-    transform 0.18s ease 0s;
-  pointer-events: none;
-  white-space: normal;
-  text-align: left;
-  will-change: transform, opacity;
+  display: none;
 }
 
-.pepe-map-marker:hover .pepe-map-marker-copy,
-.pepe-map-marker.is-copied .pepe-map-marker-copy {
-  opacity: 1;
-  max-height: 32px;
-  transform: translateY(0);
-  transition-delay: 0s, 0.12s, 0.12s;
+.pepe-map-marker:is(:hover, :focus-visible, .is-copied) .pepe-map-marker-main,
+.pepe-map-marker-host:focus-visible .pepe-map-marker-main {
+  --marker-inset-y: 0px;
+  --marker-inset-end: 0px;
+  --marker-label-clip: 0%;
+  --marker-radius: 8px;
 }
 
-.pepe-map-marker-cluster {
-  min-width: 108px;
-  max-width: 180px;
-}
-
-.pepe-map-marker-count {
-  min-width: 20px;
-  height: 20px;
-  padding: 0 6px;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  border-radius: 999px;
-  background: rgba(255, 255, 255, 0.14);
-  color: #f7f8f2;
-  font-family: "Onest", "Manrope", sans-serif;
-  font-size: 11px;
-  line-height: 1;
-  flex: 0 0 auto;
+@media (prefers-reduced-motion: reduce) {
+  .pepe-map-marker,
+  .pepe-map-marker-main,
+  .pepe-map-marker-main::before,
+  .pepe-map-marker-name {
+    transition: none;
+  }
 }
 
 @keyframes pepe-panel-in {
@@ -980,11 +1049,11 @@
   }
 
   .pepe-search-dock {
+    --pepe-dock-gap: 10px;
     width: clamp(180px, calc(100vw - 112px - env(safe-area-inset-left, 0px) - env(safe-area-inset-right, 0px)), 320px);
     max-width: calc(100vw - 112px - env(safe-area-inset-left, 0px) - env(safe-area-inset-right, 0px));
     right: calc(env(safe-area-inset-right, 0px) + 12px);
     bottom: calc(env(safe-area-inset-bottom, 0px) + 12px);
-    gap: 10px;
   }
 
   .pepe-topbar {

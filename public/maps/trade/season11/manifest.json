@@ -89,5 +89,6 @@
       "srcWebp": "",
       "srcPng": "/maps/trade/season11/tiles/overworld/2_2_x512_z512.png"
     }
-  ]
+  ],
+  "edgeMask": "/maps/trade/season11/edge-mask.svg"
 }
