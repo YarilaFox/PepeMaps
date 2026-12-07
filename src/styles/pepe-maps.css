@@ -1,10 +1,19 @@
 .pepe-app {
   --pepe-desktop-scale: 0.75;
+  --control-size: calc(72px * var(--pepe-desktop-scale));
+  --control-radius: calc(16px * var(--pepe-desktop-scale));
+  --control-bg: rgba(14, 18, 15, 0.68);
+  --control-hover: rgba(48, 50, 48, 0.76);
+  --brand-open-size: calc(438px * var(--pepe-desktop-scale));
+  --zoom-size: 40px;
+  --zoom-inset: 13px;
+  --zoom-gap: 6px;
   position: relative;
   width: 100vw;
   height: 100dvh;
   min-height: 100dvh;
-  overflow: hidden;
+  /* Focusing a search result must not scroll the map's viewport. */
+  overflow: clip;
   background:
     radial-gradient(circle at top left, rgba(87, 133, 76, 0.18), transparent 28%),
     radial-gradient(circle at bottom right, rgba(34, 51, 26, 0.24), transparent 34%),
@@ -17,6 +26,9 @@
 @media (min-width: 2000px) {
   .pepe-app {
     --pepe-desktop-scale: calc(0.75 * 1.25);
+    --zoom-size: 50px;
+    --zoom-inset: 17px;
+    --zoom-gap: 8px;
   }
 }
 
@@ -184,17 +196,17 @@
   align-items: flex-start;
   justify-content: flex-start;
   gap: 0;
-  width: calc(360px * var(--pepe-desktop-scale));
-  min-width: calc(80px * var(--pepe-desktop-scale));
-  max-width: calc(360px * var(--pepe-desktop-scale));
+  width: var(--brand-open-size);
+  min-width: var(--control-size);
+  max-width: var(--brand-open-size);
   max-height: calc(200px * var(--pepe-desktop-scale));
-  min-height: calc(80px * var(--pepe-desktop-scale));
+  min-height: var(--control-size);
   padding: calc(10px * var(--pepe-desktop-scale));
   border: 1px solid rgba(255, 255, 255, 0.12);
-  border-radius: 22px;
-  background: rgba(14, 18, 15, 0.58);
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
+  border-radius: var(--control-radius);
+  background: var(--control-bg);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
   overflow: hidden;
   box-shadow: 0 18px 44px rgba(0, 0, 0, 0.28);
   transition:
@@ -203,35 +215,31 @@
     max-height 0.34s cubic-bezier(0.22, 1, 0.36, 1) 0.08s,
     padding 0.34s cubic-bezier(0.22, 1, 0.36, 1) 0.08s,
     background 0.24s ease,
-    border-color 0.24s ease,
-    transform 0.24s ease;
+    border-color 0.24s ease;
 }
 
 .pepe-brand-card:not(:hover):not(:focus-within) {
-  width: calc(80px * var(--pepe-desktop-scale));
-  min-width: calc(80px * var(--pepe-desktop-scale));
-  min-height: calc(80px * var(--pepe-desktop-scale));
-  max-width: calc(80px * var(--pepe-desktop-scale));
-  max-height: calc(80px * var(--pepe-desktop-scale));
+  width: var(--control-size);
+  min-width: var(--control-size);
+  min-height: var(--control-size);
+  max-width: var(--control-size);
+  max-height: var(--control-size);
   padding: calc(10px * var(--pepe-desktop-scale));
   justify-content: flex-start;
   overflow: hidden;
 }
 
 .pepe-brand-card:focus-within {
-  width: calc(360px * var(--pepe-desktop-scale));
-  min-width: calc(360px * var(--pepe-desktop-scale));
-  max-width: calc(360px * var(--pepe-desktop-scale));
-  background: rgba(14, 18, 15, 0.8);
-  border-color: rgba(255, 255, 255, 0.18);
-  transform: translateY(-1px);
+  width: var(--brand-open-size);
+  min-width: var(--brand-open-size);
+  max-width: var(--brand-open-size);
   transition-delay: 0s, 0s, 0s, 0s;
 }
 
 .pepe-brand-icon {
   position: absolute;
-  top: calc(12px * var(--pepe-desktop-scale) - 1px);
-  left: calc(12px * var(--pepe-desktop-scale) - 1px);
+  top: calc((var(--control-size) - 56px * var(--pepe-desktop-scale)) / 2 - 1px);
+  left: calc((var(--control-size) - 56px * var(--pepe-desktop-scale)) / 2 - 1px);
   flex: 0 0 calc(56px * var(--pepe-desktop-scale));
   width: calc(56px * var(--pepe-desktop-scale));
   height: calc(56px * var(--pepe-desktop-scale));
@@ -247,11 +255,9 @@
 }
 
 .pepe-brand-copy {
-  flex: 0 0 calc(239px * var(--pepe-desktop-scale));
-  width: calc(239px * var(--pepe-desktop-scale));
+  flex: 1 1 auto;
   height: auto;
-  min-width: calc(239px * var(--pepe-desktop-scale));
-  max-width: calc(239px * var(--pepe-desktop-scale));
+  min-width: 0;
   max-height: calc(180px * var(--pepe-desktop-scale));
   visibility: hidden;
   opacity: 0;
@@ -284,12 +290,9 @@
 
 @media (hover: hover) and (pointer: fine) {
   .pepe-brand-card:hover {
-    width: calc(360px * var(--pepe-desktop-scale));
-    min-width: calc(360px * var(--pepe-desktop-scale));
-    max-width: calc(360px * var(--pepe-desktop-scale));
-    background: rgba(14, 18, 15, 0.8);
-    border-color: rgba(255, 255, 255, 0.18);
-    transform: translateY(-1px);
+    width: var(--brand-open-size);
+    min-width: var(--brand-open-size);
+    max-width: var(--brand-open-size);
     transition-delay: 0s, 0s, 0s, 0s;
   }
 
@@ -304,15 +307,76 @@
 .pepe-brand-title {
   display: block;
   font-family: "Unbounded", "Onest", sans-serif;
-  font-size: 18px;
+  font-size: 1.75rem;
+  font-weight: 700;
   line-height: 1.1;
+}
+
+@media (forced-colors: none) {
+  .pepe-brand-card {
+    --brand-foil: url("./brand-foil.svg") left center / 135% 100% no-repeat;
+  }
+
+  @supports (background-clip: text) or (-webkit-background-clip: text) {
+    .pepe-brand-title {
+      width: max-content;
+      background: var(--brand-foil);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+  }
+
+  @supports (mask-image: url("")) or (-webkit-mask-image: url("")) {
+    .pepe-brand-icon::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: var(--brand-foil);
+      -webkit-mask: url("/pepe-brand-icon.svg") center / contain no-repeat;
+      mask: url("/pepe-brand-icon.svg") center / contain no-repeat;
+    }
+    .pepe-brand-icon svg { visibility: hidden; }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .pepe-brand-icon {
+        -webkit-mask: url("/pepe-brand-icon.svg") center / contain no-repeat;
+        mask: url("/pepe-brand-icon.svg") center / contain no-repeat;
+      }
+
+      .pepe-brand-icon::before {
+        right: -50%;
+        background-size: 100% 100%;
+        -webkit-mask: none;
+        mask: none;
+        animation: pepe-brand-icon-foil 4.8s ease-in-out infinite alternate;
+      }
+    }
+  }
+}
+
+@media (min-width: 861px) and (prefers-reduced-motion: no-preference) and (forced-colors: none) {
+  .pepe-brand-card:is(:hover, :focus-within) .pepe-brand-title {
+    background-size: 150% 114%;
+    animation: pepe-brand-foil 4.8s ease-in-out infinite alternate;
+  }
+}
+
+@keyframes pepe-brand-icon-foil {
+  from { transform: translateX(0); }
+  to { transform: translateX(-33.333%); }
+}
+
+@keyframes pepe-brand-foil {
+  from { background-position: 0% 15%; }
+  to { background-position: 100% 85%; }
 }
 
 .pepe-brand-meta {
   display: block;
   margin-top: 6px;
   font-family: "Unbounded", "Onest", sans-serif;
-  font-size: 13px;
+  font-size: 0.875rem;
   line-height: 1.2;
 }
 
@@ -320,10 +384,10 @@
   display: block;
   margin-top: 8px;
   max-width: 230px;
-  color: rgba(236, 240, 233, 0.9);
-  font-size: 0.875rem;
-  font-weight: 450;
-  line-height: 1.4;
+  color: #b8bcb9;
+  font-size: 0.75rem;
+  font-weight: 400;
+  line-height: 1.42;
 }
 
 .pepe-brand-note a {
@@ -333,17 +397,17 @@
 
 .pepe-zoom-controls {
   position: absolute;
-  left: calc(env(safe-area-inset-left, 0px) + (18px * var(--pepe-desktop-scale)));
-  bottom: calc(env(safe-area-inset-bottom, 0px) + (18px * var(--pepe-desktop-scale)));
+  left: calc(env(safe-area-inset-left, 0px) + var(--zoom-inset));
+  bottom: calc(env(safe-area-inset-bottom, 0px) + var(--zoom-inset));
   z-index: 700;
   display: grid;
-  gap: calc(10px * var(--pepe-desktop-scale));
+  gap: var(--zoom-gap);
 }
 
 .pepe-zoom-controls button,
 .pepe-icon-btn {
   border: 1px solid rgba(255, 255, 255, 0.12);
-  background: rgba(14, 18, 15, 0.68);
+  background: var(--control-bg);
   color: #f5f5ef;
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
@@ -354,8 +418,8 @@
   display: grid;
   place-items: center;
   padding: 0;
-  width: calc(52px * var(--pepe-desktop-scale));
-  height: calc(52px * var(--pepe-desktop-scale));
+  width: var(--zoom-size);
+  height: var(--zoom-size);
   border-radius: calc(16px * var(--pepe-desktop-scale));
   font-family: "Onest", "Manrope", sans-serif;
   font-size: calc(30px * var(--pepe-desktop-scale));
@@ -365,12 +429,12 @@
 }
 
 @media (hover: hover) {
-  .pepe-zoom-controls button:hover {
-    background-color: rgba(48, 50, 48, 0.76);
+  .pepe-zoom-controls button:hover,
+  .pepe-menu-btn:hover {
+    background-color: var(--control-hover);
   }
 }
 
-.pepe-icon-btn:hover,
 .pepe-chip:hover {
   transform: translateY(-1px);
 }
@@ -385,13 +449,9 @@
   display: grid;
 }
 
-.pepe-search-dock > .pepe-search-results + .pepe-search-toolbar {
-  margin-block-start: var(--pepe-dock-gap);
-}
-
 .pepe-search-toolbar {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) calc(71px * var(--pepe-desktop-scale));
+  grid-template-columns: minmax(0, 1fr) var(--control-size);
   gap: calc(12px * var(--pepe-desktop-scale));
 }
 
@@ -402,7 +462,7 @@
   gap: calc(10px * var(--pepe-desktop-scale));
   padding: calc(10px * var(--pepe-desktop-scale));
   border: 1px solid rgba(255, 255, 255, 0.12);
-  border-radius: calc(20px * var(--pepe-desktop-scale));
+  border-radius: var(--control-radius);
   background: rgba(14, 18, 15, 0.68);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
@@ -426,15 +486,15 @@
 }
 
 .pepe-icon-btn {
-  width: calc(71px * var(--pepe-desktop-scale));
-  height: calc(71px * var(--pepe-desktop-scale));
-  border-radius: calc(16px * var(--pepe-desktop-scale));
+  width: var(--control-size);
+  height: var(--control-size);
+  border-radius: var(--control-radius);
   padding: 0;
   display: inline-flex;
   align-items: center;
   justify-content: center;
   cursor: pointer;
-  transition: transform 0.18s ease, background 0.18s ease;
+  transition: background-color 0.18s ease;
 }
 
 .pepe-icon-btn svg {
@@ -507,8 +567,34 @@
   box-shadow: 0 18px 40px rgba(0, 0, 0, 0.24);
 }
 
-.pepe-search-results {
-  animation: pepe-panel-in 0.26s cubic-bezier(0.22, 1, 0.36, 1) both;
+.pepe-search-results-motion {
+  --pepe-search-transition: 0.26s cubic-bezier(0.22, 1, 0.36, 1);
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: grid-template-rows var(--pepe-search-transition),
+    opacity var(--pepe-search-transition), visibility 0s 0.26s;
+}
+
+.pepe-search-results-motion.is-visible {
+  grid-template-rows: 1fr;
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transition-delay: 0s;
+}
+
+.pepe-search-results-clip {
+  min-block-size: 0;
+  overflow: hidden;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pepe-search-results-motion {
+    transition: none;
+  }
 }
 
 .pepe-filter-motion {
@@ -533,10 +619,9 @@
   margin-block-start: var(--pepe-dock-gap);
   gap: 16px;
   padding: 18px;
-  border-radius: 24px;
-  transform-origin: bottom right;
+  border-radius: var(--control-radius) var(--control-radius) 24px 24px;
   opacity: 0;
-  transform: translateY(14px) scale(0.97);
+  transform: translateY(14px);
   transition: opacity var(--pepe-filter-transition), transform var(--pepe-filter-transition);
 }
 
@@ -736,8 +821,9 @@
 }
 
 .pepe-search-results {
+  margin-block-end: var(--pepe-dock-gap);
   padding: 16px;
-  border-radius: 24px;
+  border-radius: 12px;
 }
 
 .pepe-search-results-head {
@@ -749,6 +835,7 @@
 .pepe-search-results-list {
   display: grid;
   gap: 10px;
+  margin-inline: -5px;
 }
 
 .pepe-search-result {
@@ -759,7 +846,7 @@
   width: 100%;
   padding: 14px 16px;
   border: 0;
-  border-radius: 18px;
+  border-radius: 8px;
   background: rgba(10, 12, 9, 0.72);
   color: #f8fbf4;
   text-align: left;
@@ -993,18 +1080,20 @@
 
 @media (max-width: 860px) {
   .pepe-app {
+    --control-size: 56px;
+    --control-radius: 14px;
     min-height: 100dvh;
   }
 
   .pepe-brand-card,
   .pepe-brand-card:not(:hover):not(:focus-within),
   .pepe-brand-card:focus-within {
-    width: 60px;
-    height: 60px;
-    min-width: 60px;
-    min-height: 60px;
-    max-width: 60px;
-    max-height: 60px;
+    width: var(--control-size);
+    height: var(--control-size);
+    min-width: var(--control-size);
+    min-height: var(--control-size);
+    max-width: var(--control-size);
+    max-height: var(--control-size);
     padding: 8px;
     justify-content: flex-start;
     align-items: flex-start;
@@ -1012,8 +1101,8 @@
   }
 
   .pepe-brand-icon {
-    top: 7px;
-    left: 7px;
+    top: 5px;
+    left: 5px;
   }
 
   .pepe-brand-copy {
@@ -1083,7 +1172,7 @@
   .pepe-search-bar,
   .pepe-filter-search {
     padding: 8px 10px;
-    border-radius: 18px;
+    border-radius: var(--control-radius);
     gap: 8px;
   }
 
@@ -1117,5 +1206,41 @@
     transform: none;
     white-space: normal;
     text-align: center;
+  }
+}
+
+@media (max-width: 860px), (hover: none) and (pointer: coarse) {
+  .pepe-wave-backdrop::after,
+  .pepe-map-actions,
+  .pepe-map-overview.is-loaded,
+  .pepe-brand-icon::before,
+  .pepe-brand-card:is(:hover, :focus-within) .pepe-brand-title,
+  .pepe-season-shimmer {
+    animation: none;
+  }
+
+  .pepe-map-overview.is-loaded {
+    opacity: 1;
+  }
+
+  .pepe-wave-backdrop,
+  .pepe-map-action,
+  .pepe-map-preview,
+  .pepe-map-tile,
+  .pepe-brand-card,
+  .pepe-brand-copy,
+  .pepe-zoom-controls button,
+  .pepe-icon-btn,
+  .pepe-search-results-motion,
+  .pepe-filter-motion,
+  .pepe-filter-panel,
+  .pepe-chip,
+  .pepe-switch-ui,
+  .pepe-switch-ui span,
+  .pepe-contributor-name,
+  .pepe-map-marker,
+  .pepe-map-marker-main::before,
+  .pepe-map-marker-name {
+    transition: none;
   }
 }

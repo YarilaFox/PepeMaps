@@ -327,6 +327,23 @@ function markerToLatLng(marker, worldMeta) {
   return toLatLng(localX + 0.5, localZ + 0.5, worldMeta)
 }
 
+const staticMapMotion = () => window.matchMedia(
+  "(max-width: 860px), (hover: none) and (pointer: coarse), (prefers-reduced-motion: reduce)"
+).matches
+
+function focusMapFeature(map, center, zoom) {
+  const targetZoom = Math.min(zoom, map.getMaxZoom())
+  const distance = map.project(center).distanceTo(map.project(map.getCenter()))
+  const viewports = distance / Math.max(1, map.getSize().x, map.getSize().y)
+  const zoomSteps = Math.abs(targetZoom - map.getZoom())
+  if (viewports < 0.001 && zoomSteps < 0.001) return
+
+  map.flyTo(center, targetZoom, {
+    animate: !staticMapMotion(),
+    duration: Math.min(0.9, 0.32 + 0.22 * viewports + 0.10 * zoomSteps)
+  })
+}
+
 function getMarkerWeight(marker) {
   return clampNumeric(marker?.weight, 1, 10, 8)
 }
@@ -907,6 +924,13 @@ export default function PepeMapsSite() {
       .slice(0, SEARCH_RESULTS_LIMIT)
   }, [normalizedQuery, worldMarkers])
   const searchHasQuery = normalizedQuery.length > 0
+  const lastSearchResultsRef = useRef([])
+  const displayedSearchResults = searchHasQuery ? searchResults : lastSearchResultsRef.current
+
+  useEffect(() => {
+    if (searchHasQuery) lastSearchResultsRef.current = searchResults
+  }, [searchHasQuery, searchResults])
+
   const statusWorldLabel = readString(activeWorld?.label) || "Мир"
 
   useEffect(() => {
@@ -983,7 +1007,7 @@ export default function PepeMapsSite() {
           mapRef.current?.flyTo(
             markerToLatLng(minecraftUrlState, worldMetaRef.current),
             Math.max(mapRef.current.getZoom(), fitZoomRef.current + 1.35),
-            { duration: 0.55 }
+            { animate: !staticMapMotion(), duration: 0.55 }
           )
         }
       }
@@ -1137,7 +1161,10 @@ export default function PepeMapsSite() {
       zoomSnap: 0.05,
       zoomDelta: 0.65,
       doubleClickZoom: true,
-      inertia: true,
+      inertia: !staticMapMotion(),
+      zoomAnimation: !staticMapMotion(),
+      fadeAnimation: !staticMapMotion(),
+      markerZoomAnimation: !staticMapMotion(),
       maxBoundsViscosity: 1
     })
     map.setView([0, 0], 0, { animate: false })
@@ -1476,11 +1503,8 @@ export default function PepeMapsSite() {
       return
     }
 
-    map.flyTo(
-      markerToLatLng(marker, worldMeta),
-      Math.max(map.getZoom(), (fitZoomRef.current || map.getZoom()) + 1.65),
-      { animate: true, duration: 0.65 }
-    )
+    const baseZoom = Math.max(map.getZoom(), fitZoomRef.current + 1.65)
+    focusMapFeature(map, markerToLatLng(marker, worldMeta), map.getScaleZoom(1.25, baseZoom))
   }, [worldMeta])
 
   const focusCluster = useCallback((cluster) => {
@@ -1489,10 +1513,7 @@ export default function PepeMapsSite() {
       return
     }
 
-    map.flyTo(cluster.latlng, Math.min(map.getZoom() + 1.2, map.getMaxZoom()), {
-      animate: true,
-      duration: 0.55
-    })
+    focusMapFeature(map, cluster.latlng, map.getZoom() + 1.2)
   }, [])
 
   const onCopyMarker = useCallback(async (marker) => {
@@ -1597,20 +1618,12 @@ export default function PepeMapsSite() {
         if (event.originalEvent) {
           L.DomEvent.stop(event.originalEvent)
         }
+        if (event.originalEvent?.detail > 1) return
         if (entry.kind === "cluster") {
           focusCluster(entry)
           return
         }
         onCopyMarker(entry.marker)
-      })
-      layer.on("dblclick", (event) => {
-        if (event.originalEvent) {
-          L.DomEvent.stop(event.originalEvent)
-        }
-        if (entry.kind === "cluster") {
-          focusCluster(entry)
-          return
-        }
         focusMarker(entry.marker)
       })
       layer.addTo(markerLayerGroup)
@@ -1688,11 +1701,11 @@ export default function PepeMapsSite() {
   }
 
   const zoomIn = () => {
-    mapRef.current?.zoomIn()
+    mapRef.current?.zoomIn(undefined, { animate: !staticMapMotion() })
   }
 
   const zoomOut = () => {
-    mapRef.current?.zoomOut()
+    mapRef.current?.zoomOut(undefined, { animate: !staticMapMotion() })
   }
 
   return (
@@ -1751,7 +1764,7 @@ export default function PepeMapsSite() {
               PepeMaps
             </span>
             <span className="pepe-brand-meta">
-              <span className="pepe-season-shimmer">{catalog.season || "11"} Сезон</span> / {statusWorldLabel}
+              <span className="pepe-season-shimmer">{catalog.season || "11"} Сезон</span> | {statusWorldLabel}
             </span>
             <span className="pepe-brand-note">
               Данный проект не является официальной частью сети серверов{" "}
@@ -1767,34 +1780,39 @@ export default function PepeMapsSite() {
       </div>
 
       <div className={`pepe-search-dock${isMenuOpen ? " is-open" : ""}`}>
-        {searchHasQuery && (
-          <div className="pepe-search-results">
-            <div className="pepe-search-results-head">Найденные проекты:</div>
-            {searchResults.length > 0 ? (
-              <div className="pepe-search-results-list">
-                {searchResults.map((marker) => (
-                  <button
-                    key={marker.id}
-                    type="button"
-                    className="pepe-search-result"
-                    onClick={() => {
-                      focusMarker(marker)
-                      setIsMenuOpen(false)
-                    }}
-                  >
-                    <SearchMarkerBadge marker={marker} />
-                    <span className="pepe-search-result-text">
-                      <span>{marker.name}</span>
-                      <small>X {Math.round(marker.x)} / Z {Math.round(marker.z)}</small>
-                    </span>
-                  </button>
-                ))}
-              </div>
-            ) : (
-              <p className="pepe-search-empty">Ничего не найдено</p>
-            )}
+        <div
+          className={`pepe-search-results-motion${searchHasQuery ? " is-visible" : ""}`}
+          inert={searchHasQuery ? undefined : ""}
+        >
+          <div className="pepe-search-results-clip">
+            <div className="pepe-search-results">
+              <div className="pepe-search-results-head">Найденные проекты:</div>
+              {displayedSearchResults.length > 0 ? (
+                <div className="pepe-search-results-list">
+                  {displayedSearchResults.map((marker) => (
+                    <button
+                      key={marker.id}
+                      type="button"
+                      className="pepe-search-result"
+                      onClick={() => {
+                        focusMarker(marker)
+                        setIsMenuOpen(false)
+                      }}
+                    >
+                      <SearchMarkerBadge marker={marker} />
+                      <span className="pepe-search-result-text">
+                        <span>{marker.name}</span>
+                        <small>X {Math.round(marker.x)} | Z {Math.round(marker.z)}</small>
+                      </span>
+                    </button>
+                  ))}
+                </div>
+              ) : (
+                <p className="pepe-search-empty">Ничего не найдено</p>
+              )}
+            </div>
           </div>
-        )}
+        </div>
 
         <div className="pepe-search-toolbar">
           <form className="pepe-search-bar" onSubmit={onSearchSubmit}>

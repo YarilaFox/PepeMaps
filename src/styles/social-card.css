@@ -1,0 +1,87 @@
+@import "./brand-font.css";
+
+body { margin: 0; }
+
+.season-card {
+  --unit: min(1vw, 1.9vh);
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  place-items: center;
+  height: 100vh;
+  height: 100dvh;
+  color: #f5f8ee;
+  background: url("./map-wave-crest.svg") center / cover,
+    url("./map-waves.svg") center / cover, #354a33;
+  font-family: Unbounded, sans-serif;
+  text-decoration: none;
+}
+
+.season-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: url("/pepe-brand-icon.svg#backdrop") center / calc(40 * var(--unit)) auto repeat;
+  opacity: .07;
+}
+
+.season-card__brand {
+  display: flex;
+  align-items: flex-start;
+  gap: calc(2.6 * var(--unit));
+}
+
+.season-card__brand img {
+  width: calc(11 * var(--unit));
+  height: auto;
+}
+
+.season-card__copy { display: grid; gap: calc(1.25 * var(--unit)); }
+.season-card__copy :is(h1, p) { margin: 0; }
+.season-card__copy h1 {
+  font-size: calc(8.4 * var(--unit));
+  font-weight: 700;
+  line-height: 1;
+}
+.season-card__copy h1 a { color: inherit; text-decoration: none; }
+
+@supports (background-clip: text) {
+  .season-card__copy h1 a {
+    background: url("./brand-foil.svg") center / 100% 100% no-repeat;
+    background-clip: text;
+    color: transparent;
+  }
+}
+
+.season-card__season {
+  width: max-content;
+  color: #91efe2;
+  font-size: calc(5.5 * var(--unit));
+  font-weight: 700;
+  line-height: 1;
+}
+
+@supports (background-clip: text) {
+  .season-card__season {
+    background: linear-gradient(105deg, #54d9d0, #e8fffc 28%, #7be9dc 50%, #fff 72%, #54d9d0) 50% / 240% 100%;
+    background-clip: text;
+    color: transparent;
+  }
+}
+
+@media (min-width: 861px) and (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .season-card__season { animation: season-light 5s ease-in-out infinite alternate; }
+}
+@keyframes season-light { from { background-position: 0% 50%; } to { background-position: 100% 50%; } }
+
+.season-card__copy .season-card__note {
+  max-width: calc(58 * var(--unit));
+  margin-top: calc(1.4 * var(--unit));
+  color: #b8bcb9;
+  font-size: max(10px, calc(1.85 * var(--unit)));
+  font-weight: 400;
+  line-height: 1.45;
+}
+.season-card__note a { color: inherit; }
+.season-card a:focus-visible { outline: 2px solid white; outline-offset: 3px; }

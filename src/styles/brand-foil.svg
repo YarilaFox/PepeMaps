@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 56" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="metal" x2="1" y2=".14">
+      <stop stop-color="#fafff4"/>
+      <stop offset=".28" stop-color="#fff"/>
+      <stop offset=".51" stop-color="#4f907c"/>
+      <stop offset=".71" stop-color="#fff"/>
+      <stop offset="1" stop-color="#edfcef"/>
+    </linearGradient>
+    <linearGradient id="water">
+      <stop stop-color="#037e8c"/>
+      <stop offset=".32" stop-color="#40b8ac"/>
+      <stop offset=".57" stop-color="#226542"/>
+      <stop offset=".81" stop-color="#0099ac"/>
+      <stop offset="1" stop-color="#327e52"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#metal)" d="M0 0h320v56H0z"/>
+  <path fill="url(#water)" d="M0 10Q76 24 139 17T320 20v9q-68-10-159-2T0 22z"/>
+  <path fill="#eca449" d="M0 24q75 7 142 2t178 5v2q-97-8-178-4T0 27z"/>
+  <path fill="url(#water)" d="M0 36q83 7 159 1t161 2v7q-90-5-162-2T0 40z"/>
+</svg>
