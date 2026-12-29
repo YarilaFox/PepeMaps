@@ -3,6 +3,19 @@
   "world": "trade",
   "items": [
     {
+      "id": "spawn",
+      "color": "#8ee17b",
+      "icon": "/icons/minecraft/spawn_mansion.svg",
+      "name": "Спавн",
+      "world": "trade",
+      "dimension": "overworld",
+      "type": "project",
+      "x": 0,
+      "z": 0,
+      "weight": 10,
+      "description": "Спавн в центре мира."
+    },
+    {
       "id": "books",
       "name": "Книги",
       "world": "trade",

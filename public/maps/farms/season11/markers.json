@@ -3,6 +3,19 @@
   "world": "farms",
   "items": [
     {
+      "id": "spawn",
+      "color": "#8ee17b",
+      "icon": "/icons/minecraft/spawn_mansion.svg",
+      "name": "Спавн",
+      "world": "farms",
+      "dimension": "overworld",
+      "type": "project",
+      "x": 0,
+      "z": 0,
+      "weight": 10,
+      "description": "Спавн в центре мира."
+    },
+    {
       "id": "spawner-complex-roof",
       "name": "Комплекс ферм на спавнерах (подход по крыше Незера)",
       "world": "farms",
