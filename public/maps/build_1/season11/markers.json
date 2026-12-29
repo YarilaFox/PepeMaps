@@ -1,5 +1,19 @@
 {
   "version": 1,
   "world": "build_1",
-  "items": []
+  "items": [
+    {
+      "id": "spawn",
+      "color": "#8ee17b",
+      "icon": "/icons/minecraft/spawn_mansion.svg",
+      "name": "Спавн",
+      "world": "build_1",
+      "dimension": "overworld",
+      "type": "project",
+      "x": 0,
+      "z": 0,
+      "weight": 10,
+      "description": "Спавн в центре мира."
+    }
+  ]
 }

@@ -3,6 +3,19 @@
   "world": "build_2",
   "items": [
     {
+      "id": "spawn",
+      "color": "#8ee17b",
+      "icon": "/icons/minecraft/spawn_mansion.svg",
+      "name": "Спавн",
+      "world": "build_2",
+      "dimension": "overworld",
+      "type": "project",
+      "x": 0,
+      "z": 0,
+      "weight": 10,
+      "description": "Спавн в центре мира."
+    },
+    {
       "id": "keys-and-subscriptions-roof",
       "name": "Камера испытаний «Ферма Ключей и Подписок» (подход по крыше Незера)",
       "world": "build_2",
